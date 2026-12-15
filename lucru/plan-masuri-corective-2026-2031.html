@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>plan-masuri-corective-2026-2031</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Google+Sans+Code:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+/* Tier 2 Balanced · Humanities & Education · Newsreader + Plus Jakarta Sans + Google Sans Code · Crisp White (#FFFFFF) + Cool Slate Mist (#F3F5F8) + Deep Navy (#1E3A8A) · 0px radius */
+
+:root {
+  --paper: #FFFFFF;
+  --band: #F3F5F8;
+  --ink: #10141D;
+  --ink2: #2B3240;
+  --mute: #4B5563;
+  --hair: #DCE1E8;
+  --accent: #1D4ED8;
+  --accent-text: #1E3A8A;
+  --pad-x: clamp(24px, 7vw, 96px);
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html {
+  background: var(--paper);
+  color: var(--ink);
+  -webkit-font-smoothing: antialiased;
+}
+
+body {
+  margin: 0;
+  padding: 56px var(--pad-x) 88px;
+  font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+  color: var(--ink2);
+  background: var(--paper);
+}
+
+main {
+  max-width: 1440px;
+  margin-inline: auto;
+}
+
+.doc-top {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 16px 32px;
+  font-size: 14px;
+  color: var(--mute);
+  padding-bottom: 20px;
+  border-bottom: 1px solid var(--hair);
+  margin-bottom: 32px;
+}
+
+.doc-top strong {
+  color: var(--ink);
+  font-weight: 600;
+}
+
+h1 {
+  font-family: 'Newsreader', Georgia, serif;
+  font-weight: 400;
+  font-size: clamp(40px, 5vw, 68px);
+  line-height: 1.06;
+  letter-spacing: -0.02em;
+  color: var(--ink);
+  margin: 0 0 18px;
+  text-wrap: pretty;
+}
+
+.deck {
+  max-width: 74ch;
+  font-size: 17.5px;
+  line-height: 1.55;
+  color: var(--ink2);
+  margin: 0 0 28px;
+}
+
+.anacec-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px 24px;
+  padding: 16px 0;
+  border-top: 1px solid var(--hair);
+  border-bottom: 2px solid var(--ink);
+  margin-bottom: 36px;
+}
+
+.anacec-bar a {
+  color: var(--accent-text);
+  font-weight: 600;
+  text-decoration: none;
+  font-size: 15px;
+}
+
+.anacec-bar a:hover {
+  text-decoration: underline;
+}
+
+.anacec-note {
+  font-size: 13.5px;
+  color: var(--mute);
+}
+
+.metrics-strip {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 24px;
+  padding: 8px 0 28px;
+  border-bottom: 1px solid var(--hair);
+  margin-bottom: 48px;
+}
+
+.metric-val {
+  font-family: 'Newsreader', Georgia, serif;
+  font-size: 44px;
+  line-height: 1;
+  color: var(--accent-text);
+  margin-bottom: 6px;
+}
+
+.metric-lbl {
+  font-size: 13.5px;
+  color: var(--mute);
+  line-height: 1.35;
+}
+
+.table-wrap {
+  width: 100%;
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  border-top: 2px solid var(--ink);
+  font-size: 14.5px;
+  line-height: 1.55;
+}
+
+thead th {
+  font-family: 'Google Sans Code', monospace;
+  font-size: 12px;
+  font-weight: 500;
+  text-align: left;
+  color: var(--ink);
+  padding: 12px 14px 12px 0;
+  border-bottom: 1px solid var(--ink);
+  vertical-align: bottom;
+}
+
+tbody td {
+  padding: 16px 14px 16px 0;
+  border-bottom: 1px solid var(--hair);
+  vertical-align: top;
+  color: var(--ink2);
+}
+
+tbody td:last-child, thead th:last-child {
+  padding-right: 0;
+}
+
+tr.group-row td {
+  background: var(--band);
+  color: var(--ink);
+  font-weight: 600;
+  font-size: 14px;
+  padding: 11px 14px;
+  border-top: 1px solid var(--hair);
+  border-bottom: 1px solid var(--hair);
+}
+
+.col-std {
+  width: 16%;
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.col-src {
+  width: 24%;
+}
+
+.col-act {
+  width: 30%;
+}
+
+.col-per {
+  width: 13%;
+}
+
+.col-resp {
+  width: 17%;
+  font-size: 13.5px;
+}
+
+.kind-tag {
+  display: inline-block;
+  font-family: 'Google Sans Code', monospace;
+  font-size: 12px;
+  font-weight: 500;
+  margin-bottom: 4px;
+}
+
+.badge-aria {
+  color: #991B1B;
+}
+
+.badge-rec {
+  color: var(--accent-text);
+}
+
+.cell-p {
+  margin: 0;
+}
+
+.approvals {
+  margin-top: 56px;
+  padding-top: 28px;
+  border-top: 2px solid var(--ink);
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+  font-size: 13.5px;
+  color: var(--ink2);
+}
+
+.approvals p {
+  margin: 0 0 8px;
+}
+
+.approvals strong {
+  color: var(--ink);
+}
+
+footer {
+  margin-top: 56px;
+  padding-top: 20px;
+  border-top: 1px solid var(--hair);
+  font-size: 13.5px;
+  color: var(--mute);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+@media screen and (max-width: 900px) {
+  .metrics-strip {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .approvals {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media print {
+  @page { size: A4; margin: 12mm 8mm; background: var(--paper, #fff); }
+  :root { --pad-x: 4mm; }
+  html, body { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  body { margin: 0 !important; padding: 0 var(--pad-x) !important; }
+  *:not(.img-wrap) { overflow: visible !important; }
+  * { white-space: normal !important; }
+  section, .sec, .sec-s { margin-top: 32px !important; }
+  table { display: table !important; width: 100% !important; max-width: 100% !important; table-layout: auto !important; border-collapse: collapse; font-size: 12px; }
+  thead { display: table-header-group; }
+  tfoot { display: table-row-group; }
+  th, td { overflow-wrap: break-word; padding: 6px 8px !important; }
+  img, svg { max-width: 100% !important; max-height: 185mm; height: auto; }
+  pre, code { white-space: pre-wrap !important; overflow-wrap: break-word; }
+  tr, li, dt, dd, img, svg, figure, blockquote, pre, article, section > div > div, section > div:has(> h2:last-child, > h3:last-child) { break-inside: avoid; }
+  h1, h2, h3, h4, h5, h6, dt, :first-child:has(+ h2, + h3, + h4) { break-after: avoid; break-inside: avoid; }
+  p { orphans: 3; widows: 3; }
+  main > :last-child, section:last-child, ol:last-child, ul:last-child, li:last-child { margin-bottom: 0 !important; }
+}
+</style>
+</head>
+<body>
+<main>
+  <div class="doc-top">
+    <div>Instituția de învățământ <strong>Universitatea de Stat „Alecu Russo” din Bălți</strong> · <strong>Catedra de slavistică</strong></div>
+    <div>Aprobat: <strong>Rector Natalia GAȘIȚOI</strong></div>
+  </div>
+
+  <h1>Plan de măsuri corective, <span style="white-space:nowrap;">2026–2031</span></h1>
+  <p class="deck">Elaborat în baza ariilor de îmbunătățire obligatorii și a recomandărilor formulate de Comisia de evaluare externă a calității în vederea acreditării programului de studii superioare de master <strong>Didactica limbii și literaturii ruse</strong> (90 și 120 de credite ECTS).</p>
+
+  <div class="anacec-bar">
+    <span class="anacec-note">Document de referință ANACEC (raport / decizie de evaluare externă):</span>
+    <a href="https://drive.google.com/file/d/1hJl9HRzbOJvnM8jtQ74vgsaAB0czewAH/view?usp=sharing" target="_blank" rel="noopener noreferrer">Deschide documentul ANACEC pe Google Drive ↗</a>
+  </div>
+
+  <div class="metrics-strip">
+    <div>
+      <div class="metric-val">23</div>
+      <div class="metric-lbl">măsuri planificate în total</div>
+    </div>
+    <div>
+      <div class="metric-val">4</div>
+      <div class="metric-lbl">arii de îmbunătățire obligatorii</div>
+    </div>
+    <div>
+      <div class="metric-val">19</div>
+      <div class="metric-lbl">recomandări ale comisiei</div>
+    </div>
+    <div>
+      <div class="metric-val">5</div>
+      <div class="metric-lbl">standarde de acreditare vizate</div>
+    </div>
+  </div>
+
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th class="col-std">Standard de acreditare</th>
+          <th class="col-src">Arie obligatorie / Recomandare</th>
+          <th class="col-act">Acțiuni corective planificate</th>
+          <th class="col-per">Perioada</th>
+          <th class="col-resp">Responsabil</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr class="group-row"><td colspan="5">Standard 1 · Politici pentru asigurarea calității</td></tr><tr>
+      <td class="col-std">1. Politici pentru asigurarea calității 1.2.2. Organizarea, aplicarea și eficacitatea sistemului intern de asigurare a calității</td>
+      <td class="col-src"><span class="kind-tag badge-rec">RECOMANDARE</span><p class="cell-p">1. Consolidarea parteneriatelor cu agenții externe de evaluare și cu universități europene pentru schimb de bune practici.</p></td>
+      <td class="col-act">Examinarea acordurilor și contactelor existente, selectarea unui partener relevant și organizarea unei activități de schimb de experiență, în format online sau în cadrul unei activități instituționale deja planificate, dacă partenerul confirmă; consemnarea principalelor practici prezentate.</td>
+      <td class="col-per">Anual.</td>
+      <td class="col-resp">Catedra de slavistică; coordonatorul programului; Departamentul de Relații Internaționale; CEAC a Facultății de Litere</td>
+    </tr><tr>
+      <td class="col-std">1. Politici pentru asigurarea calității 1.2.2. Organizarea, aplicarea și eficacitatea sistemului intern de asigurare a calității</td>
+      <td class="col-src"><span class="kind-tag badge-rec">RECOMANDARE</span><p class="cell-p">2. Publicarea pe pagina web a universității a rapoartelor de autoevaluare și evaluare externă a programului de studii, a planurilor de măsuri rezultate ca urmare a evaluărilor, a deciziilor ANACEC/altor agenții de evaluare externă și MEC pentru a le face accesibile publicului.</p></td>
+      <td class="col-act">Plasarea pe pagina web a USARB și pe pagina Catedrei de Slavistică a raportului de evaluare externă, a deciziei ANACEC, a Ordinului MEC nr. 1008 din 25.05.2026, a prezentului Plan de măsuri corective și a raportului de progres privind implementarea Planului.</td>
+      <td class="col-per">Noiembrie 2026.</td>
+      <td class="col-resp">Catedra de slavistică; coordonatorul programului; Departamentul de Tehnologii Informaționale (DTI); Departamentul de Management al Calității (DMC)</td>
+    </tr><tr>
+      <td class="col-std">1.2.3. Internaționalizarea programului de studii</td>
+      <td class="col-src"><span class="kind-tag badge-aria">ARIE OBLIGATORIE</span><p class="cell-p">1. Implicarea studenților în activități internaționale prin participarea lor la conferințe, proiecte.</p></td>
+      <td class="col-act">Includerea în Planul anual de activitate al Catedrei a participării studenților la conferințe, proiecte și mobilități; informarea masteranzilor despre oportunitățile existente și oferirea de sprijin metodologic studenților care depun candidaturile; publicarea articolelor științifice ale masteranzilor împreună cu conducătorii științifici în culegeri de articole științifice internaționale.</td>
+      <td class="col-per">Planificare anuală; informare la începutul fiecărui an universitar și la apariția oportunităților.</td>
+      <td class="col-resp">Catedra de slavistică; coordonatorul programului; Departamentul de Relații Internaționale</td>
+    </tr><tr>
+      <td class="col-std">1.2.4. Mobilitatea academică</td>
+      <td class="col-src"><span class="kind-tag badge-aria">ARIE OBLIGATORIE</span><p class="cell-p">2. Dezvoltarea competențelor lingvistice prin cursuri obligatorii de limbi străine (engleză, franceză, germană) pentru studenți și cadre didactice, ca premisă pentru mobilități.</p></td>
+      <td class="col-act">Consultarea masteranzilor și a cadrelor didactice privind necesitățile de formare lingvistică; în baza rezultatelor, coordonarea cu Catedra de Filologie Engleză și Germană și Centrul de Formare Profesională Continuă în vederea organizării cursurilor de limbi străine cu persoanele interesate.</td>
+      <td class="col-per">Consultare anuală; planificarea cursurilor pentru semestrul următor.</td>
+      <td class="col-resp">Catedra de slavistică; Catedra de Filologie Engleză și Germană; Centrul de Formare Profesională Continuă; decanatul Facultății de Litere</td>
+    </tr><tr>
+      <td class="col-std">1.2.4. Mobilitatea academică</td>
+      <td class="col-src"><span class="kind-tag badge-aria">ARIE OBLIGATORIE</span><p class="cell-p">3. Creșterea mobilităților (cadre didactice și studenți) pentru participarea la stagii de predare, cercetare și studiu în universități partenere.</p></td>
+      <td class="col-act">Prezentarea masteranzilor și cadrelor didactice a oportunităților de mobilitate existente; sprijinirea persoanelor interesate la pregătirea dosarelor și consemnarea mobilităților și a recunoașterii rezultatelor efectiv realizate.</td>
+      <td class="col-per">Informare anuală; documentare după fiecare mobilitate realizată.</td>
+      <td class="col-resp">Catedra de slavistică; coordonatorul programului; Departamentul de Relații Internaționale</td>
+    </tr><tr class="group-row"><td colspan="5">Standard 3 · Învățarea, predarea și evaluarea centrate pe student</td></tr><tr>
+      <td class="col-std">3. Învățarea, predarea și evaluarea centrate pe student 3.1.1. Organizarea și desfășurarea procesului de predare-învățare</td>
+      <td class="col-src"><span class="kind-tag badge-rec">RECOMANDARE</span><p class="cell-p">Consolidarea mecanismelor de monitorizare sistematică a activității individuale a studenților prin instrumente digitale și platforme educaționale.</p></td>
+      <td class="col-act">Actualizarea pe Moodle a sarcinilor de studiu individual și a termenelor pentru disciplinele programului; verificarea completării acestora și transmiterea feedbackului studenților care solicită îndrumare.</td>
+      <td class="col-per">Actualizare la începutul fiecărui an universitar; verificare anuală.</td>
+      <td class="col-resp">Titularii disciplinelor; coordonatorul programului; CEAC a Facultății de Litere</td>
+    </tr><tr>
+      <td class="col-std">3.1.2. Centrarea pe student a metodelor de predare-învățare</td>
+      <td class="col-src"><span class="kind-tag badge-rec">RECOMANDARE</span><p class="cell-p">Consolidarea utilizării metodelor interactive și participative de predare–învățare, orientate spre dezvoltarea gândirii critice și a competențelor de analiză pedagogică ale studenților.</p></td>
+      <td class="col-act">Includerea în planificarea fiecărei discipline a unei metode interactive sau participative potrivite obiectivelor cursului și aplicarea acesteia în activitatea didactică; discutarea exemplelor la ședința Catedrei.</td>
+      <td class="col-per">Planificare la începutul anului universitar; discutare anuală.</td>
+      <td class="col-resp">Titularii disciplinelor; coordonatorul programului; CEAC a Facultății de Litere</td>
+    </tr><tr>
+      <td class="col-std">3.1.3. Utilizarea instrumentelor TIC în procesul de predare-învățare-evaluare</td>
+      <td class="col-src"><span class="kind-tag badge-rec">RECOMANDARE</span><p class="cell-p">Extinderea utilizării instrumentelor digitale interactive în activitățile de predare-învățare-evaluare, în vederea stimulării participării active a studenților și a dezvoltării competențelor digitale.</p></td>
+      <td class="col-act">Utilizarea, în cadrul fiecărei discipline, a cel puțin unei activități digitale interactive pe parcursul anului universitar, cu instrumentele deja disponibile pe Moodle sau pe platformele instituționale.</td>
+      <td class="col-per">Cel puțin o activitate pe disciplină în fiecare an universitar.</td>
+      <td class="col-resp">Titularii disciplinelor; coordonatorul programului; CEAC a Facultății de Litere</td>
+    </tr><tr>
+      <td class="col-std">3.2.2. Acorduri de colaborare pentru realizarea stagiilor de practică</td>
+      <td class="col-src"><span class="kind-tag badge-rec">RECOMANDARE</span><p class="cell-p">Consolidarea colaborării cu instituțiile partenere prin organizarea activităților comune de formare metodologică și schimb de bune practici în domeniul didacticii limbii și literaturii ruse</p></td>
+      <td class="col-act">Organizarea activităților comune de formare metodologică și schimb de bune practici în domeniul didacticii limbii și literaturii ruse cu instituțiile partenere.</td>
+      <td class="col-per">Anual, după realizarea stagiului de practică pedagogică.</td>
+      <td class="col-resp">Catedra de slavistică; responsabilii stagiilor de practică; mentorii din instituțiile partenere</td>
+    </tr><tr>
+      <td class="col-std">3.3.1. Organizarea procesului de evaluare a rezultatelor academice</td>
+      <td class="col-src"><span class="kind-tag badge-rec">RECOMANDARE</span><p class="cell-p">Consolidarea utilizării instrumentelor digitale în procesul de evaluare formativă și monitorizarea continuă a progresului academic al studenților.</p></td>
+      <td class="col-act">Aplicarea, în fiecare disciplină, a unei activități formative prin Moodle sau alt instrument digital deja disponibil; comunicarea criteriilor și a unui feedback scurt studentului.</td>
+      <td class="col-per">Cel puțin o activitate în fiecare an universitar; analiză anuală.</td>
+      <td class="col-resp">Titularii disciplinelor; coordonatorul programului; CEAC a Facultății de Litere</td>
+    </tr><tr>
+      <td class="col-std">3.3.2. Organizarea procesului de evaluare a stagiilor de practică</td>
+      <td class="col-src"><span class="kind-tag badge-rec">RECOMANDARE</span><p class="cell-p">1. Consolidarea mecanismelor de feedback din partea mentorilor din instituțiile de practică în vederea îmbunătățirii procesului de evaluare a competențelor profesionale ale studenților.</p></td>
+      <td class="col-act">Utilizarea unei fișe comune, concise, pentru colectarea feedbackului mentorilor după stagiile de practică și discutarea concluziilor cu responsabilii stagiilor.</td>
+      <td class="col-per">După stagiile planificate; sinteză anuală.</td>
+      <td class="col-resp">Catedra de slavistică; responsabilii stagiilor de practică; mentorii din instituțiile partenere</td>
+    </tr><tr>
+      <td class="col-std">3.3.2. Organizarea procesului de evaluare a stagiilor de practică</td>
+      <td class="col-src"><span class="kind-tag badge-rec">RECOMANDARE</span><p class="cell-p">2. Valorificarea rezultatelor evaluării stagiilor de practică în procesul de actualizare a conținuturilor curriculare și a strategiilor de formare profesională.</p></td>
+      <td class="col-act">Examinarea rezultatelor evaluării stagiilor și a feedbackului mentorilor; formularea unei propuneri de modificare curriculară numai dacă analiza arată că este necesară.</td>
+      <td class="col-per">Anual, înaintea planificării anului universitar următor.</td>
+      <td class="col-resp">Catedra de slavistică; coordonatorul programului; responsabilii stagiilor de practică</td>
+    </tr><tr class="group-row"><td colspan="5">Standard 4 · Admiterea, evoluția, recunoașterea și dobândirea de certificări</td></tr><tr>
+      <td class="col-std">4. Admiterea, evoluția, recunoașterea și dobândirea de certificări de către student 4.2.1. Promovabilitatea studenților</td>
+      <td class="col-src"><span class="kind-tag badge-rec">RECOMANDARE</span><p class="cell-p">1. Consolidarea mecanismelor de monitorizare timpurie a riscului de abandon, prin identificarea studenților cu rezultate academice scăzute sau cu un număr mare de absențe la activități didactice încă din primul semestru.</p></td>
+      <td class="col-act">Examinarea rezultatelor academice și a absențelor pe baza evidențelor existente; contactarea studenților identificați în risc și informarea lor despre sprijinul disponibil.</td>
+      <td class="col-per">La sfârșitul fiecărui semestru.</td>
+      <td class="col-resp">Coordonatorul programului; tutorii de an; titularii disciplinelor</td>
+    </tr><tr>
+      <td class="col-std">4. Admiterea, evoluția, recunoașterea și dobândirea de certificări de către student 4.2.1. Promovabilitatea studenților</td>
+      <td class="col-src"><span class="kind-tag badge-rec">RECOMANDARE</span><p class="cell-p">2. Extinderea activităților de consiliere academică și mentorat, prin implicarea tutorilor de an și a cadrelor didactice în organizarea unor sesiuni regulate de consiliere individuală sau de grup.</p></td>
+      <td class="col-act">Utilizarea graficului existent al consultațiilor și oferirea de consiliere individuală sau de grup studenților care solicită sprijin ori sunt identificați în risc; consemnarea participării fără detalii confidențiale.</td>
+      <td class="col-per">Pe parcursul fiecărui semestru, la solicitare sau după identificarea unei dificultăți.</td>
+      <td class="col-resp">Coordonatorul programului; tutorii de an; titularii disciplinelor</td>
+    </tr><tr class="group-row"><td colspan="5">Standard 6 · Resurse de învățare și sprijin pentru student</td></tr><tr>
+      <td class="col-std">6. Resurse de învățare și sprijin pentru student 6.2.1. Existența și dotarea spațiilor educaționale și de cercetare</td>
+      <td class="col-src"><span class="kind-tag badge-rec">RECOMANDARE</span><p class="cell-p">Organizarea mai multor evenimente interuniversitare studențești și interinstituționale pentru o mai bună vizibilizare a dotărilor, oportunităților și avantajelor pe care le pune USARB la dispoziția studenților.</p></td>
+      <td class="col-act">Diversificarea și intensificarea activităților interuniversitare și interinstituționale organizate de USARB pentru studenți și elevi, prin organizarea de conferințe studențești, concursuri, ateliere tematice și evenimente de promovare în cadrul Centrului NORTEK și Centrului rus cu implicarea instituțiilor partenere și prezentarea infrastructurii, a resurselor educaționale și a oportunităților oferite de universitate.</td>
+      <td class="col-per">Anual.</td>
+      <td class="col-resp">Catedra de slavistică; Facultatea de Litere; Centrul de Resurse pentru Studenți și Ghidare în Carieră; Centrul rus</td>
+    </tr><tr class="group-row"><td colspan="5">Standard 9 · Monitorizare continuă și evaluare periodică a programelor</td></tr><tr>
+      <td class="col-std">9. Monitorizare continuă și evaluare periodică a programelor 9.1.2. Monitorizarea proceselor de predare-învățare-evaluare</td>
+      <td class="col-src"><span class="kind-tag badge-rec">RECOMANDARE</span><p class="cell-p">1. Consolidarea mecanismelor de prevenire a fraudelor academice prin utilizarea sistemelor digitale de verificare a plagiatului și instruirea studenților în etica academică.</p></td>
+      <td class="col-act">Organizarea pentru studenți a sesiunilor de instruire în domeniul eticii și integrității academice; Verificarea obligatorie a tezelor de master prin sistemul digital antiplagiat.</td>
+      <td class="col-per">Informare o dată pe an, la începutul anului universitar; verificarea lucrărilor conform regulilor instituționale anual.</td>
+      <td class="col-resp">Catedra de slavistică; coordonatorul programului; titularii disciplinelor; DMC</td>
+    </tr><tr>
+      <td class="col-std">9. Monitorizare continuă și evaluare periodică a programelor 9.1.2. Monitorizarea proceselor de predare-învățare-evaluare</td>
+      <td class="col-src"><span class="kind-tag badge-rec">RECOMANDARE</span><p class="cell-p">2. Asigurarea transparenței decizionale prin comunicarea clară către studenți, cadre didactice și angajatori a rezultatelor monitorizării și a măsurilor adoptate.</p></td>
+      <td class="col-act">Prezentarea concluziilor monitorizării procesului de predare-învățare-evaluare și a măsurilor adoptate la ședința Catedrei; transmiterea informațiilor relevante studenților și angajatorilor prin canalele instituționale existente.</td>
+      <td class="col-per">Anual.</td>
+      <td class="col-resp">Catedra de slavistică; coordonatorul programului; CEAC a Facultății de Litere; DMC</td>
+    </tr><tr>
+      <td class="col-std">9.1.3. Existența și aplicarea procedurilor de autoevaluare a programului de studii</td>
+      <td class="col-src"><span class="kind-tag badge-rec">RECOMANDARE</span><p class="cell-p">Implicarea absolvenților și angajatorilor în procesul de autoevaluare, pentru a obține o perspectivă mai largă asupra relevanței programului.</p></td>
+      <td class="col-act">Transmiterea unui chestionar scurt absolvenților și angajatorilor și utilizarea răspunsurilor în autoevaluarea programului; invitarea reprezentanților interesați la discutarea rezultatelor.</td>
+      <td class="col-per">Anual.</td>
+      <td class="col-resp">Catedra de slavistică; coordonatorul programului; CEAC a Facultății de Litere; DMC</td>
+    </tr><tr>
+      <td class="col-std">9.1.4. Evaluarea programului de studii de către studenți, absolvenți, angajatori și alți beneficiari</td>
+      <td class="col-src"><span class="kind-tag badge-rec">RECOMANDARE</span><p class="cell-p">Asigurarea transparenței rezultatelor evaluării prin comunicarea clară către studenți, absolvenți și angajatori a concluziilor și măsurilor implementate.</p></td>
+      <td class="col-act">Comunicarea rezultatelor evaluării și a măsurilor implementate părților interesate prin canalele de comunicare existente.</td>
+      <td class="col-per">Anual.</td>
+      <td class="col-resp">Catedra de slavistică; CEAC a Facultății de Litere; DMC; DTI</td>
+    </tr><tr>
+      <td class="col-std">9.2.1. Mecanisme de evidență a angajării și a evoluției absolvenților în câmpul muncii la programul de studii</td>
+      <td class="col-src"><span class="kind-tag badge-rec">RECOMANDARE</span><p class="cell-p">Crearea unui mecanism de urmărire longitudinală pentru a evalua evoluția carierei absolvenților pe termen mediu și lung.</p></td>
+      <td class="col-act">Aplicarea chestionarelor de urmărire a parcursului profesional al absolvenților la 1, 3 și 5 ani de la absolvire și analiza rezultatelor în ședința catedrei.</td>
+      <td class="col-per">Anual.</td>
+      <td class="col-resp">Centrul de Resurse pentru Studenți și Ghidare în Carieră; Catedra de slavistică; coordonatorul programului</td>
+    </tr><tr>
+      <td class="col-std">9.2.2. Activități de orientare profesională și competitivitatea absolvenților pe piața muncii</td>
+      <td class="col-src"><span class="kind-tag badge-rec">RECOMANDARE</span><p class="cell-p">1. Organizarea de târguri de carieră și networking cu angajatori locali.</p></td>
+      <td class="col-act">Participarea reprezentanților programului de studii la târgul de cariere organizat de USARB; invitarea angajatorilor relevanți pentru didactica limbii și literaturii ruse și facilitarea interacțiunii acestora cu studenții pentru informarea privind oportunitățile de angajare, cerințele pieței muncii și perspectivele profesionale.</td>
+      <td class="col-per">Anual, conform calendarului Centrului de Resurse pentru Studenți și Ghidare în Carieră.</td>
+      <td class="col-resp">Centrul de Resurse pentru Studenți și Ghidare în Carieră; Catedra de slavistică; Facultatea de Litere</td>
+    </tr><tr>
+      <td class="col-std">9.2.2. Activități de orientare profesională și competitivitatea absolvenților pe piața muncii</td>
+      <td class="col-src"><span class="kind-tag badge-rec">RECOMANDARE</span><p class="cell-p">2. Organizarea de webinare tematice cu absolvenți de succes, pentru a inspira și ghida studenții actuali.</p></td>
+      <td class="col-act">Organizarea unui webinar anual cu un absolvent care activează în domeniu, folosind platforma instituțională existentă; discuția va include experiența profesională și competențele solicitate.</td>
+      <td class="col-per">Anual, în semestrul II.</td>
+      <td class="col-resp">Catedra de slavistică; Centrul de Resurse pentru Studenți și Ghidare în Carieră</td>
+    </tr><tr>
+      <td class="col-std">9.2.2. Activități de orientare profesională și competitivitatea absolvenților pe piața muncii</td>
+      <td class="col-src"><span class="kind-tag badge-aria">ARIE OBLIGATORIE</span><p class="cell-p">4. Lansarea unui program de mentorat absolvenți-studenți, pentru sprijin în tranziția către piața muncii.</p></td>
+      <td class="col-act">Inițierea și derularea programului de mentorat absolvenți-studenți prin implicarea absolvenților instituției care predau limba și literatura rusă, în calitate de mentori pentru studenți, în scopul facilitării tranziției către piața muncii și integrării profesionale.</td>
+      <td class="col-per">Lansare: semestrul II al anului universitar 2026–2027; ulterior, anual, în semestrul II.</td>
+      <td class="col-resp">Catedra de slavistică; coordonatorul programului</td>
+    </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <section class="approvals">
+    <div>
+      <p><strong>Catedra de slavistică</strong></p>
+      <p>Discutat și aprobat la ședința Catedrei de slavistică, proces-verbal nr. 2 din 2.10.2026</p>
+      <p>Șeful Catedrei: Vladimir BRAJUC, dr., conf. univ.</p>
+    </div>
+    <div>
+      <p><strong>Consiliul Facultății de Litere</strong></p>
+      <p>Discutat și aprobat la ședința Consiliului Facultății de Litere, proces-verbal nr. 3 din 10.11.2026</p>
+      <p>Decanul Facultății: Lilia TRINCA, dr., conf. univ.</p>
+    </div>
+    <div>
+      <p><strong>Senatul USARB</strong></p>
+      <p>Discutat și aprobat la ședința Senatului Universității de Stat „Alecu Russo” din Bălți, proces-verbal nr. 4 din 18.11.2026</p>
+      <p>Prim-prorector: Lidia PĂDUREAC, dr., conf. univ.</p>
+    </div>
+  </section>
+
+  <footer>
+    <span>Catedra de slavistică · USARB · Programul de master Didactica limbii și literaturii ruse</span>
+    <span><a href="https://drive.google.com/file/d/1hJl9HRzbOJvnM8jtQ74vgsaAB0czewAH/view?usp=sharing" target="_blank" rel="noopener noreferrer" style="color:var(--accent-text);text-decoration:none;font-weight:600;">Document ANACEC (Google Drive) ↗</a></span>
+  </footer>
+</main>
+</body>
+</html>
