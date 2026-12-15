@@ -137,6 +137,13 @@ h1 {
   color: var(--mute);
 }
 
+.anacec-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px 24px;
+}
+
 .metrics-strip {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
@@ -324,8 +331,11 @@ footer {
   <p class="deck">Разработан на основе обязательных областей улучшения и рекомендаций Комиссии по внешней оценке качества (ANACEC) в рамках аккредитации магистерской программы <strong>«Дидактика русского языка и литературы»</strong> (90 и 120 кредитов ECTS).</p>
 
   <div class="anacec-bar">
-    <span class="anacec-note">Исходный документ ANACEC (отчёт / решение о внешней оценке):</span>
-    <a href="https://drive.google.com/file/d/1hJl9HRzbOJvnM8jtQ74vgsaAB0czewAH/view?usp=sharing" target="_blank" rel="noopener noreferrer">Открыть документ ANACEC на Google Диске ↗</a>
+    <span class="anacec-note">Исходный документ ANACEC и официальная публикация:</span>
+    <div class="anacec-links">
+      <a href="https://drive.google.com/file/d/1hJl9HRzbOJvnM8jtQ74vgsaAB0czewAH/view?usp=sharing" target="_blank" rel="noopener noreferrer">Открыть документ ANACEC ↗</a>
+      <a href="https://usarb.md/evaluare-externa/" target="_blank" rel="noopener noreferrer">Размещён на сайте USARB ↗</a>
+    </div>
   </div>
 
   <div class="metrics-strip">
