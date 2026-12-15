@@ -54,12 +54,26 @@ h1 {
   text-wrap: pretty;
 }
 
+main {
+  max-width: 1440px;
+  margin-inline: auto;
+}
+
 .deck {
-  max-width: 66ch;
+  max-width: 72ch;
   font-size: 18px;
-  line-height: 1.55;
+  line-height: 1.5;
   color: var(--ink2);
   margin: 0 0 28px;
+}
+
+.deck-org, .deck-sub {
+  display: block;
+}
+
+.deck-sub {
+  color: var(--mute);
+  margin-top: 4px;
 }
 
 .jump-nav {
@@ -146,8 +160,8 @@ table {
   width: 100%;
   border-collapse: collapse;
   border-top: 2px solid var(--ink);
-  font-size: 14.5px;
-  line-height: 1.5;
+  font-size: 15.5px;
+  line-height: 1.55;
 }
 
 thead th {
@@ -294,7 +308,10 @@ footer {
 <body>
 <main>
   <h1>Tematica tezelor, <span style="white-space:nowrap;">2026–2027</span></h1>
-  <p class="deck">Catedra de slavistică, Facultatea de Litere, Universitatea de Stat „Alecu Russo” din Bălți. Registrul anual al temelor tezelor de master, de licență și de an.</p>
+  <p class="deck">
+    <span class="deck-org">Catedra de slavistică, Facultatea de Litere, Universitatea de Stat „Alecu Russo” din Bălți</span>
+    <span class="deck-sub">Registrul anual al temelor tezelor de master, de licență și de an</span>
+  </p>
 
   <nav class="jump-nav" aria-label="Secțiuni">
     <a href="#master">Teze de master (7)</a>
