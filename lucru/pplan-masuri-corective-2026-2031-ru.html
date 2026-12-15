@@ -1,0 +1,525 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>plan-masuri-corective-2026-2031-ru</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Google+Sans+Code:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+/* Tier 2 Balanced · Humanities & Education · Newsreader + Plus Jakarta Sans + Google Sans Code · Crisp White (#FFFFFF) + Cool Slate Mist (#F3F5F8) + Deep Navy (#1E3A8A) · 0px radius */
+
+:root {
+  --paper: #FFFFFF;
+  --band: #F3F5F8;
+  --ink: #10141D;
+  --ink2: #2B3240;
+  --mute: #4B5563;
+  --hair: #DCE1E8;
+  --accent: #1D4ED8;
+  --accent-text: #1E3A8A;
+  --pad-x: clamp(24px, 7vw, 96px);
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html {
+  background: var(--paper);
+  color: var(--ink);
+  -webkit-font-smoothing: antialiased;
+}
+
+body {
+  margin: 0;
+  padding: 56px var(--pad-x) 88px;
+  font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+  color: var(--ink2);
+  background: var(--paper);
+}
+
+main {
+  max-width: 1440px;
+  margin-inline: auto;
+}
+
+.doc-top {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 16px 32px;
+  font-size: 14px;
+  color: var(--mute);
+  padding-bottom: 20px;
+  border-bottom: 1px solid var(--hair);
+  margin-bottom: 32px;
+}
+
+.doc-top strong {
+  color: var(--ink);
+  font-weight: 600;
+}
+
+.lang-switch {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-family: 'Google Sans Code', monospace;
+  font-size: 12.5px;
+}
+
+.lang-switch .lang-cur {
+  color: var(--ink);
+  font-weight: 600;
+}
+
+.lang-switch a {
+  color: var(--accent-text);
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.lang-switch a:hover {
+  text-decoration: underline;
+}
+
+h1 {
+  font-family: 'Newsreader', Georgia, serif;
+  font-weight: 400;
+  font-size: clamp(40px, 5vw, 68px);
+  line-height: 1.06;
+  letter-spacing: -0.02em;
+  color: var(--ink);
+  margin: 0 0 18px;
+  text-wrap: pretty;
+}
+
+.deck {
+  max-width: 74ch;
+  font-size: 17.5px;
+  line-height: 1.55;
+  color: var(--ink2);
+  margin: 0 0 28px;
+}
+
+.anacec-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px 24px;
+  padding: 16px 0;
+  border-top: 1px solid var(--hair);
+  border-bottom: 2px solid var(--ink);
+  margin-bottom: 36px;
+}
+
+.anacec-bar a {
+  color: var(--accent-text);
+  font-weight: 600;
+  text-decoration: none;
+  font-size: 15px;
+}
+
+.anacec-bar a:hover {
+  text-decoration: underline;
+}
+
+.anacec-note {
+  font-size: 13.5px;
+  color: var(--mute);
+}
+
+.metrics-strip {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 24px;
+  padding: 8px 0 28px;
+  border-bottom: 1px solid var(--hair);
+  margin-bottom: 48px;
+}
+
+.metric-val {
+  font-family: 'Newsreader', Georgia, serif;
+  font-size: 44px;
+  line-height: 1;
+  color: var(--accent-text);
+  margin-bottom: 6px;
+}
+
+.metric-lbl {
+  font-size: 13.5px;
+  color: var(--mute);
+  line-height: 1.35;
+}
+
+.table-wrap {
+  width: 100%;
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  border-top: 2px solid var(--ink);
+  font-size: 14.5px;
+  line-height: 1.55;
+}
+
+thead th {
+  font-family: 'Google Sans Code', monospace;
+  font-size: 12px;
+  font-weight: 500;
+  text-align: left;
+  color: var(--ink);
+  padding: 12px 14px 12px 0;
+  border-bottom: 1px solid var(--ink);
+  vertical-align: bottom;
+}
+
+tbody td {
+  padding: 16px 14px 16px 0;
+  border-bottom: 1px solid var(--hair);
+  vertical-align: top;
+  color: var(--ink2);
+}
+
+tbody td:last-child, thead th:last-child {
+  padding-right: 0;
+}
+
+tr.group-row td {
+  background: var(--band);
+  color: var(--ink);
+  font-weight: 600;
+  font-size: 14px;
+  padding: 11px 14px;
+  border-top: 1px solid var(--hair);
+  border-bottom: 1px solid var(--hair);
+}
+
+.col-std {
+  width: 16%;
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.col-src {
+  width: 24%;
+}
+
+.col-act {
+  width: 30%;
+}
+
+.col-per {
+  width: 13%;
+}
+
+.col-resp {
+  width: 17%;
+  font-size: 13.5px;
+}
+
+.kind-tag {
+  display: inline-block;
+  font-family: 'Google Sans Code', monospace;
+  font-size: 12px;
+  font-weight: 500;
+  margin-bottom: 4px;
+}
+
+.badge-aria {
+  color: #991B1B;
+}
+
+.badge-rec {
+  color: var(--accent-text);
+}
+
+.cell-p {
+  margin: 0;
+}
+
+.approvals {
+  margin-top: 56px;
+  padding-top: 28px;
+  border-top: 2px solid var(--ink);
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+  font-size: 13.5px;
+  color: var(--ink2);
+}
+
+.approvals p {
+  margin: 0 0 8px;
+}
+
+.approvals strong {
+  color: var(--ink);
+}
+
+footer {
+  margin-top: 56px;
+  padding-top: 20px;
+  border-top: 1px solid var(--hair);
+  font-size: 13.5px;
+  color: var(--mute);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+@media screen and (max-width: 900px) {
+  .metrics-strip {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .approvals {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media print {
+  @page { size: A4; margin: 12mm 8mm; background: var(--paper, #fff); }
+  :root { --pad-x: 4mm; }
+  html, body { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  body { margin: 0 !important; padding: 0 var(--pad-x) !important; }
+  *:not(.img-wrap) { overflow: visible !important; }
+  * { white-space: normal !important; }
+  section, .sec, .sec-s { margin-top: 32px !important; }
+  table { display: table !important; width: 100% !important; max-width: 100% !important; table-layout: auto !important; border-collapse: collapse; font-size: 12px; }
+  thead { display: table-header-group; }
+  tfoot { display: table-row-group; }
+  th, td { overflow-wrap: break-word; padding: 6px 8px !important; }
+  img, svg { max-width: 100% !important; max-height: 185mm; height: auto; }
+  pre, code { white-space: pre-wrap !important; overflow-wrap: break-word; }
+  tr, li, dt, dd, img, svg, figure, blockquote, pre, article, section > div > div, section > div:has(> h2:last-child, > h3:last-child) { break-inside: avoid; }
+  h1, h2, h3, h4, h5, h6, dt, :first-child:has(+ h2, + h3, + h4) { break-after: avoid; break-inside: avoid; }
+  p { orphans: 3; widows: 3; }
+  main > :last-child, section:last-child, ol:last-child, ul:last-child, li:last-child { margin-bottom: 0 !important; }
+}
+</style>
+</head>
+<body>
+<main>
+  <div class="doc-top">
+    <div>Учебное заведение <strong>Бельцкий государственный университет имени Алеку Руссо</strong> · <strong>Кафедра славистики</strong></div>
+    <div style="display:flex;align-items:center;gap:20px;flex-wrap:wrap;">
+      <span>Утверждено: <strong>Ректор Наталья ГАШИЦОЙ</strong></span>
+      <nav class="lang-switch" aria-label="Язык"><a href="plan-masuri-corective-2026-2031.html">RO</a><span>·</span><span class="lang-cur">RU</span></nav>
+    </div>
+  </div>
+
+  <h1>План корректирующих мер, <span style="white-space:nowrap;">2026–2031</span></h1>
+  <p class="deck">Разработан на основе обязательных областей улучшения и рекомендаций Комиссии по внешней оценке качества (ANACEC) в рамках аккредитации магистерской программы <strong>«Дидактика русского языка и литературы»</strong> (90 и 120 кредитов ECTS).</p>
+
+  <div class="anacec-bar">
+    <span class="anacec-note">Исходный документ ANACEC (отчёт / решение о внешней оценке):</span>
+    <a href="https://drive.google.com/file/d/1hJl9HRzbOJvnM8jtQ74vgsaAB0czewAH/view?usp=sharing" target="_blank" rel="noopener noreferrer">Открыть документ ANACEC на Google Диске ↗</a>
+  </div>
+
+  <div class="metrics-strip">
+    <div>
+      <div class="metric-val">23</div>
+      <div class="metric-lbl">запланированных мероприятий</div>
+    </div>
+    <div>
+      <div class="metric-val">4</div>
+      <div class="metric-lbl">обязательные области улучшения</div>
+    </div>
+    <div>
+      <div class="metric-val">19</div>
+      <div class="metric-lbl">рекомендаций комиссии</div>
+    </div>
+    <div>
+      <div class="metric-val">5</div>
+      <div class="metric-lbl">стандартов аккредитации</div>
+    </div>
+  </div>
+
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th class="col-std">Стандарт аккредитации</th>
+          <th class="col-src">Обязательная область / Рекомендация</th>
+          <th class="col-act">Запланированные корректирующие действия</th>
+          <th class="col-per">Сроки</th>
+          <th class="col-resp">Ответственные</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr class="group-row"><td colspan="5">Раздел 1 · Политика обеспечения качества</td></tr><tr>
+      <td class="col-std">1. Политика обеспечения качества / 1.2.2. Организация, применение и эффективность внутренней системы обеспечения качества</td>
+      <td class="col-src"><span class="kind-tag badge-rec">РЕКОМЕНДАЦИЯ</span><p class="cell-p">1. Укрепление партнёрских связей с внешними агентствами по оценке качества и европейскими университетами для обмена лучшими практиками.</p></td>
+      <td class="col-act">Анализ действующих соглашений и контактов, выбор профильного партнёра и проведение мероприятия по обмену опытом в онлайн-формате или в рамках уже запланированного университетского мероприятия (при подтверждении партнёра); фиксация основных представленных практик.</td>
+      <td class="col-per">Ежегодно.</td>
+      <td class="col-resp">Кафедра славистики; координатор программы; Отдел международных связей; Комиссия по обеспечению качества (CEAC) филологического факультета</td>
+    </tr><tr>
+      <td class="col-std">1. Политика обеспечения качества / 1.2.2. Организация, применение и эффективность внутренней системы обеспечения качества</td>
+      <td class="col-src"><span class="kind-tag badge-rec">РЕКОМЕНДАЦИЯ</span><p class="cell-p">2. Публикация на веб-странице университета отчётов о самооценке и внешней оценке образовательной программы, планов корректирующих мероприятий, решений ANACEC / других агентств и Министерства образования и исследований (MEC) для открытого доступа.</p></td>
+      <td class="col-act">Размещение на веб-сайте USARB и на странице Кафедры славистики отчёта о внешней оценке, решения ANACEC, Приказа MEC № 1008 от 25.05.2026, настоящего Плана корректирующих мер и отчёта о ходе его выполнения.</td>
+      <td class="col-per">Ноябрь 2026 г.</td>
+      <td class="col-resp">Кафедра славистики; координатор программы; Отдел информационных технологий (DTI); Департамент менеджмента качества (DMC)</td>
+    </tr><tr>
+      <td class="col-std">1.2.3. Интернационализация образовательной программы</td>
+      <td class="col-src"><span class="kind-tag badge-aria">ОБЯЗАТЕЛЬНАЯ ОБЛАСТЬ</span><p class="cell-p">1. Вовлечение студентов в международную деятельность через участие в конференциях и проектах.</p></td>
+      <td class="col-act">Включение в Годовой план деятельности кафедры участия студентов в конференциях, проектах и программах мобильности; информирование магистрантов о доступных возможностях и оказание методической поддержки при подаче заявок; совместная публикация научных статей магистрантов и научных руководителей в международных сборниках.</td>
+      <td class="col-per">Ежегодное планирование; информирование в начале каждого учебного года и по мере появления возможностей.</td>
+      <td class="col-resp">Кафедра славистики; координатор программы; Отдел международных связей</td>
+    </tr><tr>
+      <td class="col-std">1.2.4. Академическая мобильность</td>
+      <td class="col-src"><span class="kind-tag badge-aria">ОБЯЗАТЕЛЬНАЯ ОБЛАСТЬ</span><p class="cell-p">2. Развитие языковых компетенций через обязательные курсы иностранных языков (английский, французский, немецкий) для студентов и преподавателей как предпосылка академической мобильности.</p></td>
+      <td class="col-act">Опрос магистрантов и преподавателей о потребностях в языковой подготовке; на основе результатов — координация с Кафедрой английской и немецкой филологии и Центром непрерывного образования для организации курсов иностранных языков для заинтересованных лиц.</td>
+      <td class="col-per">Ежегодный опрос; планирование курсов на следующий семестр.</td>
+      <td class="col-resp">Кафедра славистики; Кафедра английской и немецкой филологии; Центр непрерывного образования; деканат филологического факультета</td>
+    </tr><tr>
+      <td class="col-std">1.2.4. Академическая мобильность</td>
+      <td class="col-src"><span class="kind-tag badge-aria">ОБЯЗАТЕЛЬНАЯ ОБЛАСТЬ</span><p class="cell-p">3. Расширение академической мобильности (преподавателей и студентов) для участия в стажировках по преподаванию, исследованиям и обучению в университетах-партнёрах.</p></td>
+      <td class="col-act">Информирование магистрантов и преподавателей о действующих программах мобильности; помощь заинтересованным лицам в подготовке досье, а также учёт фактически реализованных мобильностей и признания их результатов.</td>
+      <td class="col-per">Ежегодное информирование; документальная фиксация после каждой реализованной мобильности.</td>
+      <td class="col-resp">Кафедра славистики; координатор программы; Отдел международных связей</td>
+    </tr><tr class="group-row"><td colspan="5">Раздел 3 · Обучение, преподавание и оценивание, ориентированные на студента</td></tr><tr>
+      <td class="col-std">3. Обучение, преподавание и оценивание, ориентированные на студента / 3.1.1. Организация и проведение учебного процесса</td>
+      <td class="col-src"><span class="kind-tag badge-rec">РЕКОМЕНДАЦИЯ</span><p class="cell-p">Укрепление механизмов систематического мониторинга индивидуальной работы студентов с помощью цифровых инструментов и образовательных платформ.</p></td>
+      <td class="col-act">Обновление на платформе Moodle заданий для самостоятельной работы и сроков их выполнения по дисциплинам программы; проверка выполнения и предоставление обратной связи студентам, запрашивающим консультацию.</td>
+      <td class="col-per">Обновление в начале каждого учебного года; ежегодная проверка.</td>
+      <td class="col-resp">Преподаватели дисциплин; координатор программы; CEAC филологического факультета</td>
+    </tr><tr>
+      <td class="col-std">3.1.2. Ориентация методов преподавания и обучения на студента</td>
+      <td class="col-src"><span class="kind-tag badge-rec">РЕКОМЕНДАЦИЯ</span><p class="cell-p">Усиление применения интерактивных и партисипативных методов преподавания и обучения, направленных на развитие критического мышления и навыков педагогического анализа.</p></td>
+      <td class="col-act">Включение в планирование каждой дисциплины одного интерактивного или партисипативного метода, соответствующего целям курса, и его применение в учебной работе; обсуждение примеров на заседании кафедры.</td>
+      <td class="col-per">Планирование в начале учебного года; ежегодное обсуждение.</td>
+      <td class="col-resp">Преподаватели дисциплин; координатор программы; CEAC филологического факультета</td>
+    </tr><tr>
+      <td class="col-std">3.1.3. Использование ИКТ-инструментов в процессе преподавания, обучения и оценивания</td>
+      <td class="col-src"><span class="kind-tag badge-rec">РЕКОМЕНДАЦИЯ</span><p class="cell-p">Расширение использования интерактивных цифровых инструментов в учебном процессе для стимулирования активного участия студентов и развития цифровых компетенций.</p></td>
+      <td class="col-act">Проведение в рамках каждой дисциплины как минимум одного интерактивного цифрового задания в течение учебного года с использованием инструментов, уже доступных в Moodle или на институциональных платформах.</td>
+      <td class="col-per">Не менее одного мероприятия по дисциплине в каждый учебный год.</td>
+      <td class="col-resp">Преподаватели дисциплин; координатор программы; CEAC филологического факультета</td>
+    </tr><tr>
+      <td class="col-std">3.2.2. Договоры о сотрудничестве для проведения педагогической практики</td>
+      <td class="col-src"><span class="kind-tag badge-rec">РЕКОМЕНДАЦИЯ</span><p class="cell-p">Укрепление сотрудничества с учреждениями-партнёрами путём проведения совместных мероприятий по методической подготовке и обмену лучшими практиками в области дидактики русского языка и литературы.</p></td>
+      <td class="col-act">Организация совместных методических семинаров и мероприятий по обмену опытом в области дидактики русского языка и литературы с учреждениями-партнёрами.</td>
+      <td class="col-per">Ежегодно, после завершения педагогической практики.</td>
+      <td class="col-resp">Кафедра славистики; руководители педагогической практики; менторы из учреждений-партнёров</td>
+    </tr><tr>
+      <td class="col-std">3.3.1. Организация процесса оценивания академических результатов</td>
+      <td class="col-src"><span class="kind-tag badge-rec">РЕКОМЕНДАЦИЯ</span><p class="cell-p">Расширение применения цифровых инструментов в процессе формативного оценивания и непрерывного мониторинга академического прогресса студентов.</p></td>
+      <td class="col-act">Проведение по каждой дисциплине одного формативного задания через Moodle или иной доступный цифровой инструмент; сообщение студентам критериев оценивания и краткой обратной связи.</td>
+      <td class="col-per">Не менее одного мероприятия в каждый учебный год; ежегодный анализ.</td>
+      <td class="col-resp">Преподаватели дисциплин; координатор программы; CEAC филологического факультета</td>
+    </tr><tr>
+      <td class="col-std">3.3.2. Организация процесса оценивания педагогической практики</td>
+      <td class="col-src"><span class="kind-tag badge-rec">РЕКОМЕНДАЦИЯ</span><p class="cell-p">1. Укрепление механизмов обратной связи со стороны менторов из баз практики для совершенствования оценки профессиональных компетенций студентов.</p></td>
+      <td class="col-act">Использование единой краткой анкеты (листа отзыва) для сбора обратной связи от менторов после завершения практики и обсуждение итогов с руководителями практики.</td>
+      <td class="col-per">После запланированных стажировок; ежегодное обобщение.</td>
+      <td class="col-resp">Кафедра славистики; руководители практики; менторы из учреждений-партнёров</td>
+    </tr><tr>
+      <td class="col-std">3.3.2. Организация процесса оценивания педагогической практики</td>
+      <td class="col-src"><span class="kind-tag badge-rec">РЕКОМЕНДАЦИЯ</span><p class="cell-p">2. Использование результатов оценки педагогической практики при обновлении содержания куррикулума и стратегий профессиональной подготовки.</p></td>
+      <td class="col-act">Анализ результатов оценивания практики и отзывов менторов; подготовка предложений по изменению куррикулума только в том случае, если анализ выявит такую необходимость.</td>
+      <td class="col-per">Ежегодно, до планирования следующего учебного года.</td>
+      <td class="col-resp">Кафедра славистики; координатор программы; руководители практики</td>
+    </tr><tr class="group-row"><td colspan="5">Раздел 4 · Приём, академическая траектория, признание и сертификация</td></tr><tr>
+      <td class="col-std">4. Приём, академическая траектория, признание и получение сертификатов / 4.2.1. Успеваемость и сохранность контингента</td>
+      <td class="col-src"><span class="kind-tag badge-rec">РЕКОМЕНДАЦИЯ</span><p class="cell-p">1. Укрепление механизмов раннего выявления риска отчисления — идентификация студентов с низкой успеваемостью или большим числом пропусков уже с первого семестра.</p></td>
+      <td class="col-act">Анализ академической успеваемости и посещаемости на основе имеющихся ведомостей; связь со студентами группы риска и информирование их о доступной поддержке.</td>
+      <td class="col-per">В конце каждого семестра.</td>
+      <td class="col-resp">Координатор программы; кураторы (тьюторы) курсов; преподаватели дисциплин</td>
+    </tr><tr>
+      <td class="col-std">4. Приём, академическая траектория, признание и получение сертификатов / 4.2.1. Успеваемость и сохранность контингента</td>
+      <td class="col-src"><span class="kind-tag badge-rec">РЕКОМЕНДАЦИЯ</span><p class="cell-p">2. Расширение академического консультирования и менторства с привлечением тьюторов и преподавателей к проведению регулярных индивидуальных и групповых консультаций.</p></td>
+      <td class="col-act">Использование действующего графика консультаций и проведение индивидуальных или групповых встреч со студентами, обратившимися за поддержкой или попавшими в группу риска; фиксация факта участия без конфиденциальных деталей.</td>
+      <td class="col-per">В течение каждого семестра, по запросу или после выявления трудностей.</td>
+      <td class="col-resp">Координатор программы; кураторы (тьюторы) курсов; преподаватели дисциплин</td>
+    </tr><tr class="group-row"><td colspan="5">Раздел 6 · Учебные ресурсы и поддержка студентов</td></tr><tr>
+      <td class="col-std">6. Учебные ресурсы и поддержка студентов / 6.2.1. Наличие и оснащение учебных и исследовательских помещений</td>
+      <td class="col-src"><span class="kind-tag badge-rec">РЕКОМЕНДАЦИЯ</span><p class="cell-p">Организация большего числа межуниверситетских студенческих и межинституциональных мероприятий для лучшей популяризации ресурсов, возможностей и преимуществ, которые USARB предоставляет студентам.</p></td>
+      <td class="col-act">Расширение и активизация межуниверситетских мероприятий USARB для студентов и школьников: проведение студенческих конференций, конкурсов, тематических мастерских и презентаций в рамках центра NORTEK и Русского центра с участием партнёрских учреждений и демонстрацией инфраструктуры и образовательных ресурсов университета.</td>
+      <td class="col-per">Ежегодно.</td>
+      <td class="col-resp">Кафедра славистики; филологический факультет; Центр ресурсов для студентов и профориентации; Русский центр</td>
+    </tr><tr class="group-row"><td colspan="5">Раздел 9 · Непрерывный мониторинг и периодическая оценка программ</td></tr><tr>
+      <td class="col-std">9. Непрерывный мониторинг и периодическая оценка программ / 9.1.2. Мониторинг процессов преподавания, обучения и оценивания</td>
+      <td class="col-src"><span class="kind-tag badge-rec">РЕКОМЕНДАЦИЯ</span><p class="cell-p">1. Укрепление механизмов предотвращения академического мошенничества через использование цифровых систем проверки на плагиат и обучение студентов академической этике.</p></td>
+      <td class="col-act">Проведение для студентов обучающих сессий по академической этике и добросовестности; обязательная проверка магистерских диссертаций через цифровую систему антиплагиата.</td>
+      <td class="col-per">Информирование раз в год в начале учебного года; ежегодная проверка работ согласно регламенту.</td>
+      <td class="col-resp">Кафедра славистики; координатор программы; преподаватели дисциплин; DMC</td>
+    </tr><tr>
+      <td class="col-std">9. Непрерывный мониторинг и периодическая оценка программ / 9.1.2. Мониторинг процессов преподавания, обучения и оценивания</td>
+      <td class="col-src"><span class="kind-tag badge-rec">РЕКОМЕНДАЦИЯ</span><p class="cell-p">2. Обеспечение прозрачности решений путём чёткого информирования студентов, преподавателей и работодателей о результатах мониторинга и принятых мерах.</p></td>
+      <td class="col-act">Представление итогов мониторинга учебного процесса и принятых мер на заседании кафедры; передача релевантной информации студентам и работодателям через действующие университетские каналы.</td>
+      <td class="col-per">Ежегодно.</td>
+      <td class="col-resp">Кафедра славистики; координатор программы; CEAC филологического факультета; DMC</td>
+    </tr><tr>
+      <td class="col-std">9.1.3. Наличие и применение процедур самооценки программы</td>
+      <td class="col-src"><span class="kind-tag badge-rec">РЕКОМЕНДАЦИЯ</span><p class="cell-p">Вовлечение выпускников и работодателей в процесс самооценки для получения более широкого взгляда на востребованность программы.</p></td>
+      <td class="col-act">Рассылка краткой анкеты выпускникам и работодателям и использование полученных ответов в отчёте о самооценке программы; приглашение заинтересованных представителей на обсуждение результатов.</td>
+      <td class="col-per">Ежегодно.</td>
+      <td class="col-resp">Кафедра славистики; координатор программы; CEAC филологического факультета; DMC</td>
+    </tr><tr>
+      <td class="col-std">9.1.4. Оценка программы студентами, выпускниками, работодателями и другими бенефициарами</td>
+      <td class="col-src"><span class="kind-tag badge-rec">РЕКОМЕНДАЦИЯ</span><p class="cell-p">Обеспечение открытости результатов оценки через ясное информирование студентов, выпускников и работодателей о выводах и внедрённых мерах.</p></td>
+      <td class="col-act">Доведение результатов оценки и предпринятых мер до заинтересованных сторон через существующие каналы коммуникации.</td>
+      <td class="col-per">Ежегодно.</td>
+      <td class="col-resp">Кафедра славистики; CEAC филологического факультета; DMC; DTI</td>
+    </tr><tr>
+      <td class="col-std">9.2.1. Механизмы учёта трудоустройства и карьерного роста выпускников программы</td>
+      <td class="col-src"><span class="kind-tag badge-rec">РЕКОМЕНДАЦИЯ</span><p class="cell-p">Создание механизма лонгитюдного отслеживания для оценки карьерного роста выпускников в среднесрочной и долгосрочной перспективе.</p></td>
+      <td class="col-act">Проведение анкетирования выпускников через 1, 3 и 5 лет после окончания обучения для отслеживания профессионального пути и анализ результатов на заседании кафедры.</td>
+      <td class="col-per">Ежегодно.</td>
+      <td class="col-resp">Центр ресурсов для студентов и профориентации; Кафедра славистики; координатор программы</td>
+    </tr><tr>
+      <td class="col-std">9.2.2. Профориентация и конкурентоспособность выпускников на рынке труда</td>
+      <td class="col-src"><span class="kind-tag badge-rec">РЕКОМЕНДАЦИЯ</span><p class="cell-p">1. Организация ярмарок вакансий и нетворкинга с местными работодателями.</p></td>
+      <td class="col-act">Участие представителей программы в ярмарке карьеры USARB; приглашение профильных работодателей в области дидактики русского языка и литературы и организация их общения со студентами по вопросам трудоустройства и требований рынка труда.</td>
+      <td class="col-per">Ежегодно, по календарю Центра ресурсов для студентов и профориентации.</td>
+      <td class="col-resp">Центр ресурсов для студентов и профориентации; Кафедра славистики; филологический факультет</td>
+    </tr><tr>
+      <td class="col-std">9.2.2. Профориентация и конкурентоспособность выпускников на рынке труда</td>
+      <td class="col-src"><span class="kind-tag badge-rec">РЕКОМЕНДАЦИЯ</span><p class="cell-p">2. Проведение тематических вебинаров с успешными выпускниками для мотивации и ориентирования нынешних студентов.</p></td>
+      <td class="col-act">Проведение ежегодного вебинара с выпускником, работающим по специальности, на действующей платформе университета; обсуждение профессионального опыта и востребованных компетенций.</td>
+      <td class="col-per">Ежегодно, во II семестре.</td>
+      <td class="col-resp">Кафедра славистики; Центр ресурсов для студентов и профориентации</td>
+    </tr><tr>
+      <td class="col-std">9.2.2. Профориентация и конкурентоспособность выпускников на рынке труда</td>
+      <td class="col-src"><span class="kind-tag badge-aria">ОБЯЗАТЕЛЬНАЯ ОБЛАСТЬ</span><p class="cell-p">4. Запуск программы менторства «выпускники — студенты» для поддержки при выходе на рынок труда.</p></td>
+      <td class="col-act">Запуск и проведение программы менторства «выпускники — студенты» с привлечением выпускников, преподающих русский язык и литературу, в качестве наставников для студентов с целью облегчения перехода к трудовой деятельности и профессиональной интеграции.</td>
+      <td class="col-per">Запуск: II семестр 2026–2027 уч. года; далее — ежегодно во II семестре.</td>
+      <td class="col-resp">Кафедра славистики; координатор программы</td>
+    </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <section class="approvals">
+    <div>
+      <p><strong>Кафедра славистики</strong></p>
+      <p>Обсуждено и утверждено на заседании Кафедры славистики, протокол № 2 от 2.10.2026</p>
+      <p>Заведующий кафедрой: Владимир БРАЖУК, д-р, конференциар унив.</p>
+    </div>
+    <div>
+      <p><strong>Совет филологического факультета</strong></p>
+      <p>Обсуждено и утверждено на заседании Совета филологического факультета, протокол № 3 от 10.11.2026</p>
+      <p>Декан факультета: Лилия ТРИНКА, д-р, конференциар унив.</p>
+    </div>
+    <div>
+      <p><strong>Сенат USARB</strong></p>
+      <p>Обсуждено и утверждено на заседании Сената БГУ им. Алеку Руссо, протокол № 4 от 18.11.2026</p>
+      <p>Первый проректор по учебной работе: Лидия ПЭДУРЯК, д-р, конференциар унив.</p>
+    </div>
+  </section>
+
+  <footer>
+    <span>Кафедра славистики · USARB · Магистерская программа «Дидактика русского языка и литературы»</span>
+    <span><a href="https://drive.google.com/file/d/1hJl9HRzbOJvnM8jtQ74vgsaAB0czewAH/view?usp=sharing" target="_blank" rel="noopener noreferrer" style="color:var(--accent-text);text-decoration:none;font-weight:600;">Документ ANACEC (Google Диск) ↗</a></span>
+  </footer>
+</main>
+</body>
+</html>

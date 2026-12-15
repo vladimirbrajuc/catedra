@@ -64,6 +64,29 @@ main {
   font-weight: 600;
 }
 
+.lang-switch {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-family: 'Google Sans Code', monospace;
+  font-size: 12.5px;
+}
+
+.lang-switch .lang-cur {
+  color: var(--ink);
+  font-weight: 600;
+}
+
+.lang-switch a {
+  color: var(--accent-text);
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.lang-switch a:hover {
+  text-decoration: underline;
+}
+
 h1 {
   font-family: 'Newsreader', Georgia, serif;
   font-weight: 400;
@@ -287,7 +310,10 @@ footer {
 <main>
   <div class="doc-top">
     <div>Instituția de învățământ <strong>Universitatea de Stat „Alecu Russo” din Bălți</strong> · <strong>Catedra de slavistică</strong></div>
-    <div>Aprobat: <strong>Rector Natalia GAȘIȚOI</strong></div>
+    <div style="display:flex;align-items:center;gap:20px;flex-wrap:wrap;">
+      <span>Aprobat: <strong>Rector Natalia GAȘIȚOI</strong></span>
+      <nav class="lang-switch" aria-label="Limbă"><span class="lang-cur">RO</span><span>·</span><a href="plan-masuri-corective-2026-2031-ru.html">RU</a></nav>
+    </div>
   </div>
 
   <h1>Plan de măsuri corective, <span style="white-space:nowrap;">2026–2031</span></h1>
