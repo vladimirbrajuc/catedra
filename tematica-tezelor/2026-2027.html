@@ -295,17 +295,138 @@ footer {
   gap: 12px;
 }
 
-@media screen and (max-width: 760px) {
+
+.nav-arrows {
+  position: fixed;
+  right: 20px;
+  bottom: 24px;
+  z-index: 100;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.nav-arrow {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 30px;
+  background: transparent;
+  border: none;
+  color: var(--ink2);
+  text-decoration: none;
+  opacity: 0.48;
+  transition: opacity 0.2s ease, transform 0.2s ease, color 0.15s ease;
+}
+
+.nav-arrow:hover {
+  opacity: 1;
+  color: var(--link-hover);
+  text-decoration: none;
+}
+
+.nav-arrow.is-hidden {
+  opacity: 0;
+  pointer-events: none;
+  transform: translateY(4px);
+}
+
+.nav-arrow svg {
+  width: 24px;
+  height: 24px;
+  fill: currentColor;
+}
+
+@media screen and (min-width: 861px) and (max-width: 1120px) {
+  body {
+    padding: 48px 32px 80px;
+  }
+  thead th, tbody td {
+    padding: 16px 12px;
+  }
+}
+
+@media screen and (max-width: 860px) {
+  body {
+    padding: 36px 18px 76px;
+  }
   .metrics-strip {
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 18px;
+    margin-bottom: 44px;
   }
-  .col-student, .col-topic, .col-coord {
+  .sec {
+    margin-top: 48px;
+  }
+  .table-wrap {
+    overflow-x: visible;
+  }
+  table, thead, tbody, tr, td {
+    display: block;
+    width: 100%;
+  }
+  thead {
+    display: none;
+  }
+  tbody tr {
+    padding: 18px 0;
+    border-bottom: 1.5px solid var(--rule);
+  }
+  tbody tr.group-row {
+    padding: 0;
+    border-bottom: none;
+    margin-top: 12px;
+  }
+  tbody tr.group-row td {
+    padding: 11px 14px;
+  }
+  tbody td {
+    padding: 0;
+    border-bottom: none;
+  }
+  tbody td:last-child {
+    padding-right: 0;
+  }
+  .col-num {
     width: auto;
+    margin-bottom: 2px;
+  }
+  .col-student {
+    width: auto;
+    font-size: 17px;
+    margin-bottom: 12px;
+  }
+  .col-topic {
+    width: auto;
+    margin-bottom: 14px;
+  }
+  .col-coord {
+    width: auto;
+    padding-top: 10px;
+    border-top: 1px dashed var(--hair);
+    font-size: 14px;
+  }
+  .col-coord::before {
+    content: "Coordonator: ";
+    font-family: 'Google Sans Code', monospace;
+    font-size: 11.5px;
+    color: var(--mute);
+    font-weight: 500;
+  }
+  .coord-title {
+    display: inline;
+    margin-top: 0;
+    margin-left: 6px;
+  }
+  .nav-arrows {
+    right: 12px;
+    bottom: 16px;
   }
 }
 
 @media print {
+  .nav-arrows { display: none !important; }
   @page { size: A4; margin: 12mm 8mm; background: var(--paper, #fff); }
   :root { --pad-x: 4mm; }
   html, body { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
@@ -326,7 +447,7 @@ footer {
 }
 </style>
 </head>
-<body>
+<body id="top">
 <main>
   <h1>Tematica tezelor, <span style="white-space:nowrap;">2026–2027</span></h1>
   <p class="deck">
@@ -486,5 +607,43 @@ footer {
     <span>slavistica@usarb.md · str. Pușkin 38, corp. III, sala 373</span>
   </footer>
 </main>
+<div id="bottom"></div>
+<nav class="nav-arrows" aria-label="Navigare în pagină">
+  <a id="nav-up" class="nav-arrow is-hidden" href="#top" title="Înapoi sus" aria-label="Înapoi sus">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><polygon points="12,6.5 4,14.5 4,17.2 12,9.2 20,17.2 20,14.5"/></svg>
+  </a>
+  <a id="nav-down" class="nav-arrow" href="#bottom" title="Jos" aria-label="Jos">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><polygon points="12,17.5 4,9.5 4,6.8 12,14.8 20,6.8 20,9.5"/></svg>
+  </a>
+</nav>
+<script>
+(function () {
+  var up = document.getElementById('nav-up');
+  var down = document.getElementById('nav-down');
+  if (!up || !down) return;
+
+  function updateArrows() {
+    var scrollTop = window.scrollY || document.documentElement.scrollTop || 0;
+    var winH = window.innerHeight || document.documentElement.clientHeight || 0;
+    var docH = document.documentElement.scrollHeight || 0;
+
+    if (scrollTop > 180) {
+      up.classList.remove('is-hidden');
+    } else {
+      up.classList.add('is-hidden');
+    }
+
+    if (scrollTop + winH >= docH - 120) {
+      down.classList.add('is-hidden');
+    } else {
+      down.classList.remove('is-hidden');
+    }
+  }
+
+  window.addEventListener('scroll', updateArrows, { passive: true });
+  window.addEventListener('resize', updateArrows, { passive: true });
+  updateArrows();
+})();
+</script>
 </body>
 </html>
