@@ -54,7 +54,8 @@ main {
 .doc-top {
   display: flex;
   flex-wrap: wrap;
-  justify-content: space-between;
+  justify-content: flex-end;
+  text-align: right;
   gap: 16px 32px;
   font-size: 14px;
   color: var(--mute);
@@ -117,7 +118,8 @@ h1 {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  justify-content: space-between;
+  justify-content: flex-end;
+  text-align: right;
   gap: 12px 24px;
   padding: 16px 0;
   border-top: 1px solid var(--hair);
@@ -282,6 +284,20 @@ tr.group-row td {
   color: var(--ink);
 }
 
+footer a {
+  color: var(--link);
+  font-weight: 600;
+  text-decoration: none;
+  transition: color 0.15s ease;
+}
+
+footer a:hover {
+  color: var(--link-hover);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+}
+
 footer {
   margin-top: 56px;
   padding-top: 20px;
@@ -290,7 +306,8 @@ footer {
   color: var(--mute);
   display: flex;
   flex-wrap: wrap;
-  justify-content: space-between;
+  justify-content: flex-end;
+  text-align: right;
   gap: 12px;
 }
 
@@ -663,8 +680,7 @@ footer {
   </section>
 
   <footer>
-    <span>Кафедра славистики · USARB · Магистерская программа «Дидактика русского языка и литературы»</span>
-    <span><a href="https://drive.google.com/file/d/1hJl9HRzbOJvnM8jtQ74vgsaAB0czewAH/view?usp=sharing" target="_blank" rel="noopener noreferrer" style="color:var(--accent-text);text-decoration:none;font-weight:600;">Документ ANACEC (Google Диск) ↗</a></span>
+    <span>USARB · Кафедра славистики · Магистерская программа «Дидактика русского языка и литературы (90/120)»</span>
   </footer>
 </main>
 <div id="bottom"></div>
