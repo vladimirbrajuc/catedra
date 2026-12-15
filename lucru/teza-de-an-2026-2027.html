@@ -8,18 +8,35 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Google+Sans+Code:wght@400;500&family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
 <style>
-/* Tier 2 Balanced · Humanities & Education · Answer-first editorial table layout · Instrument Serif + Plus Jakarta Sans + Google Sans Code · Crisp Gallery White (#FFFFFF) + Deep Cobalt (#1E3A8A) · 0px radius · 3 open tables + 1px hairlines */
+/* Tier 2 Balanced · Humanities & Education · Answer-first editorial table layout · Instrument Serif + Plus Jakarta Sans + Google Sans Code · Crisp Gallery White (#FFFFFF) + Swiss 3-Tone Monochrome (#F5F5F5 / #EAEAEA / #1A1A1A) · 0px radius · 3 open tables + 1px hairlines */
 
 :root {
-  --paper: #FFFFFF;
-  --band: #F4F6F9;
-  --ink: #111318;
-  --ink2: #2D333F;
-  --mute: #4B5563;
-  --hair: #DCE1E8;
-  --accent: #1D4ED8;
-  --accent-text: #1E3A8A;
-  --pad-x: clamp(24px, 8vw, 104px);
+  --paper: #FAFAFA;
+  --band: #F0F0EF;
+  --ink: #191A1A;
+  --ink2: #2E3030;
+  --mute: #5E6362;
+  --hair: #E3E4E3;
+  --rule: #C5C7C6;
+  --accent: #7A1F33;
+  --accent-text: #7A1F33;
+  --link: #166935;
+  --link-hover: #0E4723;
+  --pad-x: clamp(24px, 8vw, 112px);
+}
+
+a {
+  color: var(--link);
+  font-weight: 500;
+  text-decoration: none;
+  transition: color 0.15s ease;
+}
+
+a:hover {
+  color: var(--link-hover);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
 }
 
 *, *::before, *::after {
@@ -48,7 +65,7 @@ h1 {
   font-size: clamp(48px, 6.2vw, 84px);
   line-height: 1.04;
   letter-spacing: -0.02em;
-  color: var(--ink);
+  color: var(--accent-text);
   margin: 0 0 20px;
   text-wrap: pretty;
 }
@@ -71,7 +88,7 @@ main {
   grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 24px;
   padding: 24px 0;
-  border-top: 2px solid var(--ink);
+  border-top: 1.5px solid var(--rule);
   border-bottom: 1px solid var(--hair);
   margin-bottom: 64px;
 }
@@ -119,9 +136,9 @@ h2 {
 table {
   width: 100%;
   border-collapse: collapse;
-  border-top: 2px solid var(--ink);
+  border-top: 1.5px solid var(--rule);
   font-size: 15.5px;
-  line-height: 1.55;
+  line-height: 1.6;
 }
 
 thead th {
@@ -130,20 +147,21 @@ thead th {
   font-weight: 500;
   text-align: left;
   color: var(--ink);
-  padding: 12px 14px 12px 0;
-  border-bottom: 1px solid var(--ink);
+  background: var(--band);
+  padding: 14px 18px;
+  border-bottom: 1px solid var(--rule);
   vertical-align: bottom;
 }
 
 tbody td {
-  padding: 16px 14px 16px 0;
+  padding: 24px 18px;
   border-bottom: 1px solid var(--hair);
   vertical-align: top;
   color: var(--ink2);
 }
 
 tbody td:last-child, thead th:last-child {
-  padding-right: 0;
+  padding-right: 18px;
 }
 
 .col-num {
@@ -181,8 +199,8 @@ tbody td:last-child, thead th:last-child {
 }
 
 .lang-line + .lang-line {
-  margin-top: 6px;
-  padding-top: 6px;
+  margin-top: 10px;
+  padding-top: 10px;
   border-top: 1px dashed var(--hair);
 }
 
