@@ -171,7 +171,7 @@
     color: var(--mute);
   }
 
-  /* Confidentiality Note */
+  /* Confidentiality & Callout Bands */
   .note-band {
     margin-top: 28px;
     padding: 18px 24px;
@@ -184,6 +184,24 @@
 
   .note-band strong {
     color: var(--ink);
+  }
+
+  .sub-band {
+    margin-top: 28px;
+    padding: 20px 24px;
+    background: var(--band);
+    border-top: 2px solid var(--ink);
+  }
+
+  .sub-band h3 {
+    margin-bottom: 8px;
+  }
+
+  .sub-band p {
+    margin: 0;
+    font-size: 14.5px;
+    line-height: 1.6;
+    color: var(--ink2);
   }
 
   /* Sections */
@@ -234,6 +252,36 @@
     margin: 0 0 24px;
     max-width: 78ch;
     color: var(--ink2);
+  }
+
+  /* 2-Column Sample Grid */
+  .sample-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px;
+  }
+
+  .insight-card {
+    background: var(--band);
+    border-top: 2px solid var(--ink);
+    padding: 24px;
+  }
+
+  .insight-card p {
+    margin: 0;
+    font-size: 15px;
+    line-height: 1.62;
+    color: var(--ink2);
+  }
+
+  .quote-inline {
+    display: block;
+    margin-top: 10px;
+    padding-left: 14px;
+    border-left: 2px solid var(--accent);
+    font-family: 'Lora', Georgia, serif;
+    font-style: italic;
+    color: var(--ink);
   }
 
   /* Legend */
@@ -473,36 +521,6 @@
     margin-right: 6px;
   }
 
-  /* Insights 3-Column Grid */
-  .insights-grid {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 24px;
-  }
-
-  .insight-card {
-    background: var(--band);
-    border-top: 2px solid var(--ink);
-    padding: 24px;
-  }
-
-  .insight-card p {
-    margin: 0;
-    font-size: 14.5px;
-    line-height: 1.6;
-    color: var(--ink2);
-  }
-
-  .quote-inline {
-    display: block;
-    margin-top: 10px;
-    padding-left: 12px;
-    border-left: 2px solid var(--accent);
-    font-family: 'Lora', Georgia, serif;
-    font-style: italic;
-    color: var(--ink);
-  }
-
   /* Resolution Box */
   .resolution-box {
     background: var(--band);
@@ -582,7 +600,7 @@
     .kpi-strip {
       grid-template-columns: repeat(2, 1fr);
     }
-    .insights-grid {
+    .sample-grid {
       grid-template-columns: 1fr;
     }
     table.brand-table thead th,
@@ -684,6 +702,7 @@
     }
     .kpi-card,
     .insight-card,
+    .sub-band,
     .resolution-box,
     .note-band {
       break-inside: avoid;
@@ -707,9 +726,9 @@
   </header>
 
   <nav class="toc-nav" aria-label="Разделы отчёта">
-    <a href="#blocks">1. Итоги по 5 блокам</a>
-    <a href="#criteria">2. Все 13 критериев</a>
-    <a href="#sample">3. Структура выборки и выводы</a>
+    <a href="#sample">1. Охват и выборка</a>
+    <a href="#blocks">2. Итоги по 5 блокам</a>
+    <a href="#criteria">3. Все 13 критериев</a>
     <a href="#resolution">4. Проект решения</a>
   </nav>
 
@@ -733,19 +752,41 @@
   </div>
 
   <div class="note-band">
-    <strong>Принцип конфиденциальности:</strong> в соответствии с регламентом Отдела менеджмента качества индивидуальные отчёты являются конфиденциальными и направляются каждому преподавателю лично. На данной странице и на заседании кафедры славистики результаты представлены в обобщённом обезличенном виде.
+    <strong>Принцип конфиденциальности:</strong> в соответствии с регламентом Отдела менеджмента качества индивидуальные отчёты являются конфиденциальными и направляются каждому преподавателю лично. На данной странице и на заседании кафедры славистики результаты представлены в обобщённом обезличенном виде; частные вопросы при необходимости обсуждаются индивидуально.
   </div>
 
-  <!-- SECTION 1: 5 BLOCKS -->
-  <section id="blocks">
+  <!-- SECTION 1: SAMPLE & METHODOLOGY -->
+  <section id="sample">
     <div class="sec-head">
       <div>
         <span class="sec-num">Раздел 01</span>
-        <h2>Сводные результаты по пяти блокам анкеты DMC</h2>
+        <h2>Охват и методологические особенности выборки</h2>
       </div>
     </div>
 
-    <p class="sec-lead">По всем пяти содержательным блокам анкеты доля положительных оценок превышает 96%, достигая максимума в организации учебной деятельности (98,7%), отношениях «преподаватель — студент» (98,5%) и прозрачности оценивания (98,5%).</p>
+    <div class="sample-grid">
+      <div class="insight-card">
+        <h3>Масштаб кафедральной сводки</h3>
+        <p>В отчёт вошли данные по <strong>семи преподавателям</strong> кафедры славистики, по дисциплинам которых во втором семестре поступили заполненные анкеты. Всего собрано <strong>102 анкеты</strong> по <strong>22 учебным курсам</strong> (17 наименований дисциплин). При 13 критериях в каждом опроснике совокупный массив составил <strong>1 326 оценок</strong>.</p>
+      </div>
+
+      <div class="insight-card">
+        <h3>Циклы обучения и факультеты</h3>
+        <p>Все <strong>102 анкеты (100%)</strong> поступили исключительно от студентов <strong>I цикла (лиценциат)</strong>: 89 анкет с факультета словесности и 13 анкет с факультета педагогических наук, психологии и искусств (по дисциплине «Дидактика русского языка»). От студентов <strong>II цикла (магистратура)</strong> в отчётах DMC за второй семестр анкет нет — этот пробел частично компенсирует внутренняя анкета кафедры (вопрос 3 повестки).</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 2: 5 BLOCKS & DEPARTMENT RANGE -->
+  <section id="blocks">
+    <div class="sec-head">
+      <div>
+        <span class="sec-num">Раздел 02</span>
+        <h2>Общие итоги по кафедре и по пяти блокам анкеты DMC</h2>
+      </div>
+    </div>
+
+    <p class="sec-lead">Из 1 326 выставленных оценок <strong>97,6% (1 294) являются положительными</strong>: 88,7% — высшая оценка «Всегда» и 8,9% — «Довольно часто». Критические оценки составляют 2,4%, варианты уклонения от ответа не выбраны ни разу. По всем пяти блокам положительный показатель превышает 96%.</p>
 
     <div class="legend" aria-label="Условные обозначения шкалы оценок">
       <span class="legend-item"><span class="swatch" style="background: var(--bar-always);"></span>Всегда (<em>Întotdeauna</em>)</span>
@@ -884,18 +925,23 @@
         </tr>
       </tbody>
     </table>
+
+    <div class="sub-band">
+      <h3>Ровный высокий уровень по индивидуальным отчётам (92,3% – 100%)</h3>
+      <p><strong>Четверо из семи преподавателей</strong> получили <strong>100% положительных оценок</strong> без единого критического отзыва (причём в двух отчётах зафиксирован абсолютный максимум — 100% «Всегда» по всем 13 критериям). По наиболее массовому массиву (30 анкет на двух факультетах) получено <strong>97,4%</strong> положительных оценок при полном отсутствии отметок «Никогда». В двух оставшихся отчётах (<strong>94,9%</strong> и <strong>92,3%</strong>) единичные оценки «Никогда» носят характер статистического выброса (малая выборка в одном случае и единичная анкета, где вариант «Никогда» проставлен по всем 13 пунктам подряд, — в другом).</p>
+    </div>
   </section>
 
-  <!-- SECTION 2: ALL 13 CRITERIA -->
+  <!-- SECTION 3: ALL 13 CRITERIA & OPEN QUESTION -->
   <section id="criteria">
     <div class="sec-head">
       <div>
-        <span class="sec-num">Раздел 02</span>
-        <h2>Детализация по всем 13 критериям оценки (N = 102)</h2>
+        <span class="sec-num">Раздел 03</span>
+        <h2>Детализация по 13 критериям: сильные стороны и зоны внимания (N = 102)</h2>
       </div>
     </div>
 
-    <p class="sec-lead">Используйте фильтр по блокам для быстрого разбора отдельных параметров во время обсуждения. Меткой <strong>лидер</strong> отмечены критерии с результатом 99,0% положительных оценок; меткой <strong>фокус</strong> — показатели ниже среднего по кафедре (95,1%).</p>
+    <p class="sec-lead">Используйте фильтр по блокам для быстрого разбора отдельных параметров во время обсуждения. Меткой <strong>лидер</strong> отмечены критерии с результатом 99,0% положительных оценок; меткой <strong>фокус</strong> — показатели чуть ниже среднего по кафедре (95,1%).</p>
 
     <div class="filter-bar" role="tablist" aria-label="Фильтр критериев по блокам">
       <button class="filter-btn active" data-block="all" type="button">Все 13 критериев</button>
@@ -1064,43 +1110,23 @@
         <div class="crit-meta"><strong>98,0% позит.</strong>88 / 12 / 1 / 1</div>
       </div>
     </div>
-  </section>
 
-  <!-- SECTION 3: SAMPLE & KEY OBSERVATIONS -->
-  <section id="sample">
-    <div class="sec-head">
-      <div>
-        <span class="sec-num">Раздел 03</span>
-        <h2>Обобщённый профиль выборки и ключевые наблюдения</h2>
-      </div>
-    </div>
-
-    <div class="insights-grid">
-      <div class="insight-card">
-        <h3>Ровный высокий уровень (92,3% – 100%)</h3>
-        <p>Четверо из семи преподавателей получили <strong>100% положительных оценок</strong> без единого критического отзыва (причём в двух отчётах зафиксирован абсолютный максимум — 100% «Всегда» по всем 13 критериям). По наиболее массовому массиву (30 анкет на двух факультетах) получено 97,4% положительных оценок при нуле отметок «Никогда». Единичные оценки «Никогда» в двух оставшихся отчётах (94,9% и 92,3%) носят характер статистического выброса.</p>
-      </div>
-
-      <div class="insight-card">
-        <h3>Охват циклов и факультетов</h3>
-        <p>Все 102 анкеты поступили исключительно от студентов <strong>I цикла (лиценциат)</strong>: 89 анкет с факультета словесности и 13 анкет с факультета педагогических наук, психологии и искусств. От студентов <strong>II цикла (магистратура)</strong> в отчётах DMC за II семестр не зафиксировано ни одной анкеты — этот пробел частично закрывает внутренняя анкета кафедры (вопрос 3 повестки).</p>
-      </div>
-
-      <div class="insight-card">
-        <h3>Открытый вопрос и предложения</h3>
-        <p>Из 102 заполненных анкет только одна содержит письменный комментарий (критических замечаний нет). Низкая активность студентов в текстовом поле снижает диагностическую ценность опроса и требует разъяснительной работы со стороны кураторов.<span class="quote-inline">«Totul este destul de bine și nu necesită îmbunătățire»</span></p>
-      </div>
+    <div class="sub-band">
+      <h3>Низкая активность в открытом вопросе</h3>
+      <p>Из 102 заполненных анкет только одна содержит письменный комментарий (критических замечаний не поступило). Студенты ставят высокие баллы, но почти не формулируют конкретных предложений по модернизации курсов, что снижает диагностическую ценность опроса.<span class="quote-inline">«Totul este destul de bine și nu necesită îmbunătățire» («Всё достаточно хорошо и не требует улучшений»)</span></p>
     </div>
   </section>
 
-  <!-- SECTION 4: RESOLUTION -->
+  <!-- SECTION 4: CONCLUSIONS & RESOLUTION -->
   <section id="resolution">
     <div class="sec-head">
       <div>
         <span class="sec-num">Раздел 04</span>
-        <h2>Предложения в проект решения заседания (Протокол № 3)</h2>
+        <h2>Выводы и предложения в проект решения (Протокол № 3)</h2>
       </div>
     </div>
+
+    <p class="sec-lead">Внешняя студенческая оценка подтверждает высокую репутацию коллектива кафедры славистики, доброжелательную академическую атмосферу и хорошую методическую обеспеченность дисциплин. Два приоритетных направления на следующий цикл — усиление прикладной составляющей в теоретических курсах и вовлечение магистрантов в общеуниверситетское анкетирование.</p>
 
     <div class="resolution-box">
       <ol>
