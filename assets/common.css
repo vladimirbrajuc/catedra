@@ -29,7 +29,7 @@ html {
 body {
   margin: 0;
   padding: 64px var(--pad-x) 88px;
-  font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
   font-size: 16px;
   line-height: 1.6;
   color: var(--ink2);
@@ -56,7 +56,7 @@ a:hover {
 }
 
 h1, h2, h3 {
-  font-family: 'Instrument Serif', Georgia, serif;
+  font-family: 'Lora', Georgia, serif;
   font-weight: 400;
   color: var(--ink);
   text-wrap: pretty;
@@ -95,7 +95,7 @@ h2 {
 }
 
 .metric-val {
-  font-family: 'Instrument Serif', Georgia, serif;
+  font-family: 'Lora', Georgia, serif;
   font-size: 44px;
   line-height: 1;
   color: var(--accent-text);
