@@ -66,6 +66,45 @@ a:hover {
   text-underline-offset: 3px;
 }
 
+.doc-top-bar {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 12px 24px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid var(--hair);
+  margin-bottom: 24px;
+}
+
+.lang-switch {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-family: 'Google Sans Code', monospace;
+  font-size: 12.5px;
+  color: var(--mute);
+  margin-left: auto;
+}
+
+.lang-switch .lang-cur {
+  color: var(--ink);
+  font-weight: 600;
+}
+
+.lang-switch a {
+  color: var(--link);
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.lang-switch a:hover {
+  color: var(--link-hover);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+}
+
 .doc-eyebrow {
   font-family: 'Google Sans Code', monospace;
   font-size: 12.5px;
@@ -541,10 +580,13 @@ footer {
 </head>
 <body id="top">
 <main>
-  <p class="doc-eyebrow">Universitatea de Stat „Alecu Russo” din Bălți · Catedra de slavistică</p>
+  <div class="doc-top-bar">
+    <p class="doc-eyebrow" style="margin:0;">Universitatea de Stat „Alecu Russo” din Bălți · Catedra de slavistică</p>
+    <nav class="lang-switch" aria-label="Limbă"><span class="lang-cur">RO</span><span>·</span><a href="2026-ru.html">RU</a></nav>
+  </div>
   <h1>Raport privind activitatea științifică, 2026</h1>
   <p class="deck">
-    Sinteza anuală a rezultatelor științifice, a publicațiilor (conform standardului MD SM ISO 690:2022), a proiectelor de cercetare, a manifestărilor științifice și a formării continue ale membrilor Catedrei de slavistică.
+    Sinteza anuală a rezultatelor științifice, a publicațiilor, a proiectelor de cercetare, a manifestărilor științifice și a formării continue ale membrilor Catedrei de slavistică.
     <span class="deck-sub">Aprobat la ședința Catedrei de slavistică din 16 decembrie 2026, proces-verbal nr. 3</span>
   </p>
 
@@ -557,7 +599,7 @@ footer {
     <a href="#studenti">Studenți (9)</a>
     <a href="#personal">Personal &amp; Stagii (9)</a>
     <a href="#cooperare">Cooperare</a>
-    <a href="#nota">Notă / Примечание</a>
+    <a href="#nota">Notă</a>
   </nav>
 
   <!-- TOP KPI STRIP -->
@@ -660,12 +702,12 @@ footer {
           <tr><td class="col-student" data-label="Cadru didactic">GORLENCO Fiodor<span class="coord-title">dr., lect. univ.</span></td><td class="col-center" data-label="Publ. 2026">1*</td><td class="col-center" data-label="În curs">—</td><td data-label="Conferințe">1 (RM)</td><td data-label="Stagii">—</td><td data-label="Alte rezultate">Coautor articol 3.2 (Relevanța și calitatea formării universitare, vol. 1)</td></tr>
           <tr><td class="col-student" data-label="Cadru didactic">IGNATENCO Diana<span class="coord-title">dr., lect. univ.</span></td><td class="col-center" data-label="Publ. 2026">5*</td><td class="col-center" data-label="În curs">—</td><td data-label="Conferințe">11 (9 peste hotare, 2 RM)</td><td data-label="Stagii">—</td><td data-label="Alte rezultate">Proiect 050101; co-organizare 4 manifestări; 5 publicații studențești</td></tr>
           <tr><td class="col-student" data-label="Cadru didactic">PARAHONCO Liudmila<span class="coord-title">dr., lect. univ.</span></td><td class="col-center" data-label="Publ. 2026">12</td><td class="col-center" data-label="În curs">—</td><td data-label="Conferințe">10 (8 peste hotare, 2 RM)</td><td data-label="Stagii">—</td><td data-label="Alte rezultate">1 capitol carte colectivă; 1 SCOPUS (Springer); 4 reviste străinătate</td></tr>
-          <tr><td class="col-student" data-label="Cadru didactic">SIROTA Elena<span class="coord-title">dr., conf. univ.</span></td><td class="col-center" data-label="Publ. 2026">4</td><td class="col-center" data-label="În curs">—</td><td data-label="Conferințe">7 (3 peste hotare, 4 RM)</td><td data-label="Stagii">2</td><td data-label="Alte rezultate">Conducător doctorat (1 drd.: Liu Jing); 2 colegii de redacție; 2 stud. conf.</td></tr>
+          <tr><td class="col-student" data-label="Cadru didactic">SIROTA Elena<span class="coord-title">dr., conf. univ.</span></td><td class="col-center" data-label="Publ. 2026">5</td><td class="col-center" data-label="În curs">—</td><td data-label="Conferințe">7 (3 peste hotare, 4 RM)</td><td data-label="Stagii">2</td><td data-label="Alte rezultate">Conducător doctorat (1 drd.: Liu Jing); 2 colegii de redacție; 2 stud. conf.</td></tr>
           <tr><td class="col-student" data-label="Cadru didactic">SUZANSKAIA Tatiana<span class="coord-title">dr., conf. univ.</span></td><td class="col-center" data-label="Publ. 2026">4*</td><td class="col-center" data-label="În curs">1</td><td data-label="Conferințe">1 (RM)</td><td data-label="Stagii">—</td><td data-label="Alte rezultate">Conducător doctorat (1 drd.: Belibova Irina)</td></tr>
         </tbody>
       </table>
     </div>
-    <p class="group-sub" style="margin-top:10px;">* Notă de calcul: articolul comun CIOLANU Liudmila &amp; IGNATENCO Diana (Cernăuți, 2026, rubrica 3.1) este contabilizat în contribuția fiecărui coautor și o singură dată în totalul catedrei (37 de publicații distincte).</p>
+    <p class="group-sub" style="margin-top:10px;">* Notă de calcul: lucrările în coautorat între membrii catedrei — CIOLANU Liudmila &amp; IGNATENCO Diana (Cernăuți, 2026, rubrica 3.1) și GORLENCO Fiodor, SUZANSKAIA Tatiana &amp; DOLGOV Veaceslav (Bălți, 2026, rubrica 3.2) — sunt contabilizate în contribuția fiecărui coautor și o singură dată în totalul catedrei (38 de publicații distincte).</p>
   </section>
 
   <!-- SECTION I: PUBLICATIONS -->
@@ -1114,11 +1156,11 @@ footer {
 
   <!-- NOTE BAND (DISPUTED / VERIFICATION POINTS FOR TODAY'S MEETING) -->
   <aside class="note-band" id="nota">
-    <h3>Notă / Примечание (моменты для уточнения на заседании кафедры)</h3>
-    <p>При сверке индивидуальных отчётов членов кафедры с первичными документами и требованиями шаблона USARB 2026 выявлены следующие моменты, требующие краткого подтверждения перед передачей отчёта в научный отдел:</p>
+    <h3>Notă</h3>
+    <p>În urma verificării rapoartelor individuale ale membrilor catedrei în raport cu documentele primare și cerințele structurii USARB 2026, au fost identificate următoarele aspecte care necesită o scurtă confirmare la ședința catedrei înainte de transmiterea raportului către Secția Știință:</p>
     <ul>
-      <li><strong>Л. Парахонько — дата конференции в университете «Danubius» и публикация № 9:</strong> в индивидуальном отчёте Л. Парахонько конференция <em>International Conference „Romanian as a Foreign Language: Linguistic and Intercultural Perspectives”, Edition I</em> датирована <strong>26.01.2026</strong>, тогда как в материалах проекта EUROTRAD (В. Бражук) эта же конференция указана за <strong>16.01.2026</strong> — необходимо уточнить дату (помечена звёздочкой * в таблице IV). Также при редактуре восстановлено усечённое название и авторство статьи № 9 (Ванкувер, Канада: <em>Conceptualization of Embodiment in Russian Phraseology: A Cognitive-Discursive Perspective</em>) по данным таблицы конференций; публикация в серии <em>Springer SIST, vol. 481</em> (SCOPUS) размещена в рубрике 2.1.</li>
-      <li><strong>В. Долгов — даты и количество часов курса ERASMUS+ MEDIA:</strong> для курса <em>„Protecția proprietății intelectuale în educația digitală”</em> в отчёте В. Долгова указан период <strong>08.06–17.06.2026</strong> и объём <strong>6 ore</strong> (помечено звёздочкой * в таблице VI), тогда как по сертификату USM (проект ERASMUS+ MEDIA, ID 101082889) этот курс проходил <strong>08.07–17.07.2026</strong> в объёме <strong>10 ore</strong> — требуется сверка по сертификату В. Долгова.</li>
+      <li><strong>L. Parahonco — data conferinței de la Universitatea „Danubius” și publicația nr. 9:</strong> în raportul individual al dnei L. Parahonco, conferința <em>International Conference „Romanian as a Foreign Language: Linguistic and Intercultural Perspectives”, Edition I</em> este datată <strong>26.01.2026</strong>, pe când în documentele proiectului EUROTRAD (V. Brajuc) aceeași conferință figurează la data de <strong>16.01.2026</strong> — este necesară confirmarea datei exacte (marcată cu asterisc * în tabelul IV). Totodată, la redactare a fost restabilit titlul complet și paternitatea articolului nr. 9 (Vancouver, Canada: <em>Conceptualization of Embodiment in Russian Phraseology: A Cognitive-Discursive Perspective</em>) după tabelul conferințelor; publicația din seria <em>Springer SIST, vol. 481</em> (SCOPUS) a fost încadrată la rubrica 2.1.</li>
+      <li><strong>V. Dolgov — perioada și numărul de ore ale cursului ERASMUS+ MEDIA:</strong> pentru cursul <em>„Protecția proprietății intelectuale în educația digitală”</em>, în raportul dlui V. Dolgov sunt indicate perioada <strong>08.06–17.06.2026</strong> și volumul de <strong>6 ore</strong> (marcate cu asterisc * în tabelul VI), pe când conform certificatului USM (proiectul ERASMUS+ MEDIA, ID 101082889) cursul s-a desfășurat în perioada <strong>08.07–17.07.2026</strong> cu volumul de <strong>10 ore</strong> — este necesară verificarea după certificatul dlui V. Dolgov.</li>
     </ul>
   </aside>
 

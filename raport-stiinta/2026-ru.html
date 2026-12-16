@@ -1,0 +1,1195 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Отчёт о научной деятельности, 2026 · Кафедра славистики, USARB</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Google+Sans+Code:wght@400;500&family=Inter:wght@400;500;600;700&family=Lora:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+/* USARB Catedra de slavistică · Editorial Brand Style (usarb-slavistics-brand-style) */
+
+:root {
+  --paper: #FAFAFA;
+  --band: #F0F0EF;
+  --ink: #191A1A;
+  --ink2: #2E3030;
+  --mute: #5E6362;
+  --hair: #E3E4E3;
+  --rule: #C5C7C6;
+  --accent: #7A1F33;
+  --accent-text: #7A1F33;
+  --link: #166935;
+  --link-hover: #0E4723;
+  --pad-x: clamp(24px, 8vw, 112px);
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html {
+  background: var(--paper);
+  color: var(--ink);
+  scroll-behavior: smooth;
+  -webkit-font-smoothing: antialiased;
+}
+
+body {
+  margin: 0;
+  padding: 56px var(--pad-x) 88px;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+  color: var(--ink2);
+  background: var(--paper);
+}
+
+main {
+  max-width: 1440px;
+  margin-inline: auto;
+}
+
+a {
+  color: var(--link);
+  font-weight: 500;
+  text-decoration: none;
+  transition: color 0.15s ease;
+  word-break: break-word;
+}
+
+a:hover {
+  color: var(--link-hover);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+}
+
+.doc-top-bar {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 12px 24px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid var(--hair);
+  margin-bottom: 24px;
+}
+
+.lang-switch {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-family: 'Google Sans Code', monospace;
+  font-size: 12.5px;
+  color: var(--mute);
+  margin-left: auto;
+}
+
+.lang-switch .lang-cur {
+  color: var(--ink);
+  font-weight: 600;
+}
+
+.lang-switch a {
+  color: var(--link);
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.lang-switch a:hover {
+  color: var(--link-hover);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+}
+
+.doc-eyebrow {
+  font-family: 'Google Sans Code', monospace;
+  font-size: 12.5px;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--accent-text);
+  margin: 0 0 12px;
+}
+
+h1, h2, h3 {
+  font-family: 'Lora', Georgia, serif;
+  font-weight: 400;
+  color: var(--ink);
+  text-wrap: pretty;
+}
+
+h1 {
+  font-size: clamp(40px, 5.2vw, 72px);
+  line-height: 1.06;
+  letter-spacing: -0.02em;
+  margin: 0 0 16px;
+}
+
+h2 {
+  font-size: clamp(28px, 3vw, 38px);
+  line-height: 1.15;
+  letter-spacing: -0.015em;
+  margin: 0 0 8px;
+}
+
+h3 {
+  font-size: 20px;
+  line-height: 1.3;
+  margin: 0;
+}
+
+.deck {
+  max-width: 78ch;
+  font-size: 17.5px;
+  line-height: 1.55;
+  color: var(--ink2);
+  margin: 0 0 24px;
+}
+
+.deck-sub {
+  display: block;
+  margin-top: 6px;
+  font-size: 14.5px;
+  color: var(--mute);
+}
+
+/* Section jump navigation */
+.toc-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 18px;
+  padding: 14px 0 18px;
+  border-top: 1px solid var(--hair);
+  margin-bottom: 12px;
+  font-size: 14px;
+}
+
+/* Top KPI strip */
+.metrics-strip {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 24px;
+  padding: 26px 0;
+  border-top: 1.5px solid var(--rule);
+  border-bottom: 1px solid var(--hair);
+  margin-bottom: 48px;
+}
+
+.metric-val {
+  font-family: 'Lora', Georgia, serif;
+  font-size: 46px;
+  line-height: 1;
+  color: var(--accent-text);
+  margin-bottom: 8px;
+}
+
+.metric-lbl {
+  font-size: 13.5px;
+  color: var(--ink);
+  font-weight: 500;
+  line-height: 1.35;
+}
+
+.metric-sub {
+  display: block;
+  font-size: 12.5px;
+  color: var(--mute);
+  font-weight: 400;
+  margin-top: 4px;
+}
+
+/* Summary 2-column grid */
+.summary-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 36px;
+  margin-bottom: 48px;
+}
+
+.summary-block h3 {
+  font-size: 22px;
+  margin: 0 0 14px;
+}
+
+.sec {
+  margin-top: 68px;
+}
+
+.group-sub {
+  font-size: 14.5px;
+  color: var(--mute);
+  margin: 0 0 22px;
+}
+
+/* Tables */
+.table-wrap {
+  width: 100%;
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  border-top: 1.5px solid var(--rule);
+  font-size: 15px;
+  line-height: 1.55;
+}
+
+thead th {
+  font-family: 'Google Sans Code', monospace;
+  font-size: 12px;
+  font-weight: 500;
+  text-align: left;
+  color: var(--ink);
+  background: var(--band);
+  padding: 13px 16px;
+  border-bottom: 1px solid var(--rule);
+  vertical-align: bottom;
+}
+
+tbody td {
+  padding: 16px 16px;
+  border-bottom: 1px solid var(--hair);
+  vertical-align: top;
+  color: var(--ink2);
+}
+
+tr.row-total td {
+  background: var(--band);
+  font-weight: 600;
+  color: var(--ink);
+  border-top: 1px solid var(--rule);
+  border-bottom: 1.5px solid var(--rule);
+}
+
+.col-num {
+  width: 44px;
+  font-family: 'Google Sans Code', monospace;
+  font-size: 12.5px;
+  color: var(--mute);
+  white-space: nowrap;
+}
+
+.col-val {
+  width: 72px;
+  text-align: right;
+  font-family: 'Lora', Georgia, serif;
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--accent-text);
+  white-space: nowrap;
+}
+
+.col-val-text {
+  font-weight: 500;
+  color: var(--ink);
+}
+
+.col-center {
+  text-align: center;
+  font-weight: 600;
+  color: var(--ink);
+  white-space: nowrap;
+}
+
+.col-student {
+  font-weight: 600;
+  color: var(--ink);
+  min-width: 175px;
+}
+
+.col-date {
+  font-family: 'Google Sans Code', monospace;
+  font-size: 13px;
+  color: var(--ink);
+  white-space: nowrap;
+}
+
+.coord-title {
+  display: block;
+  font-size: 13px;
+  font-weight: 400;
+  color: var(--mute);
+  margin-top: 2px;
+}
+
+.lang-tag {
+  font-family: 'Google Sans Code', monospace;
+  font-size: 12px;
+  color: var(--accent-text);
+  font-weight: 500;
+}
+
+/* Publications editorial list */
+.pub-group {
+  margin-top: 32px;
+}
+
+.pub-group-head {
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
+  padding: 12px 16px;
+  background: var(--band);
+  border-top: 1px solid var(--rule);
+  border-bottom: 1px solid var(--hair);
+}
+
+.pub-group-head h3 {
+  flex: 1;
+  font-size: 19px;
+}
+
+.pub-count {
+  font-family: 'Google Sans Code', monospace;
+  font-size: 12.5px;
+  color: var(--accent-text);
+  font-weight: 500;
+}
+
+.pub-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  counter-reset: pub-counter;
+}
+
+.pub-list li {
+  counter-increment: pub-counter;
+  position: relative;
+  padding: 15px 16px 15px 46px;
+  border-bottom: 1px solid var(--hair);
+  font-size: 15.5px;
+  line-height: 1.62;
+  color: var(--ink2);
+}
+
+.pub-list li::before {
+  content: counter(pub-counter) ".";
+  position: absolute;
+  left: 16px;
+  top: 16px;
+  font-family: 'Google Sans Code', monospace;
+  font-size: 12.5px;
+  color: var(--mute);
+}
+
+.prose-note {
+  max-width: 78ch;
+  font-size: 15.5px;
+  line-height: 1.65;
+  color: var(--ink2);
+  margin: 0 0 18px;
+}
+
+.coop-list {
+  max-width: 78ch;
+  margin: 0 0 24px;
+  padding-left: 20px;
+  font-size: 15.5px;
+  line-height: 1.65;
+}
+
+.coop-list li + li {
+  margin-top: 10px;
+}
+
+/* Note band (matching site style) */
+.note-band {
+  margin-top: 68px;
+  margin-inline: calc(-1 * var(--pad-x));
+  padding: 36px var(--pad-x);
+  background: var(--band);
+  border-top: 1px solid var(--hair);
+  border-bottom: 1px solid var(--hair);
+}
+
+.note-band h3 {
+  font-size: 26px;
+  margin: 0 0 12px;
+}
+
+.note-band p {
+  max-width: 74ch;
+  margin: 0 0 14px;
+  font-size: 15px;
+  color: var(--ink2);
+}
+
+.note-band ul {
+  max-width: 74ch;
+  margin: 0;
+  padding-left: 20px;
+  font-size: 14.5px;
+  color: var(--ink2);
+}
+
+.note-band li + li {
+  margin-top: 10px;
+}
+
+footer {
+  margin-top: 56px;
+  padding-top: 20px;
+  border-top: 1px solid var(--hair);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 12px;
+  font-size: 13.5px;
+  color: var(--mute);
+}
+
+/* Floating SVG chevron navigation */
+.nav-arrows {
+  position: fixed;
+  right: 20px;
+  bottom: 24px;
+  z-index: 100;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.nav-arrow {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 30px;
+  background: transparent;
+  border: none;
+  color: var(--ink2);
+  text-decoration: none;
+  opacity: 0.48;
+  transition: opacity 0.2s ease, transform 0.2s ease, color 0.15s ease;
+}
+
+.nav-arrow:hover {
+  opacity: 1;
+  color: var(--link-hover);
+  text-decoration: none;
+}
+
+.nav-arrow.is-hidden {
+  opacity: 0;
+  pointer-events: none;
+  transform: translateY(4px);
+}
+
+.nav-arrow svg {
+  width: 24px;
+  height: 24px;
+  fill: currentColor;
+}
+
+/* Landscape tablets */
+@media screen and (min-width: 861px) and (max-width: 1120px) {
+  body {
+    padding: 48px 32px 80px;
+  }
+  .summary-grid {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+  thead th, tbody td {
+    padding: 14px 12px;
+  }
+  .note-band {
+    margin-inline: -32px;
+    padding: 32px;
+  }
+}
+
+/* Phones and portrait tablets */
+@media screen and (max-width: 860px) {
+  body {
+    padding: 36px 18px 76px;
+  }
+  .metrics-strip {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+    margin-bottom: 36px;
+  }
+  .summary-grid {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+  .sec {
+    margin-top: 48px;
+  }
+  .table-wrap {
+    overflow-x: visible;
+  }
+  table, thead, tbody, tr, td {
+    display: block;
+    width: 100%;
+  }
+  thead {
+    display: none;
+  }
+  tbody tr {
+    padding: 16px 0;
+    border-bottom: 1.5px solid var(--rule);
+  }
+  tbody td {
+    padding: 4px 0;
+    border-bottom: none;
+    text-align: left !important;
+  }
+  tbody td[data-label]::before {
+    content: attr(data-label) ": ";
+    font-family: 'Google Sans Code', monospace;
+    font-size: 11.5px;
+    color: var(--mute);
+    font-weight: 500;
+  }
+  .col-num {
+    width: auto;
+    margin-bottom: 2px;
+  }
+  .col-student {
+    min-width: 0;
+    font-size: 16.5px;
+    margin-bottom: 6px;
+  }
+  .note-band {
+    margin-inline: -18px;
+    padding: 28px 18px;
+  }
+  .nav-arrows {
+    right: 12px;
+    bottom: 16px;
+  }
+}
+
+@media print {
+  @page { size: A4; margin: 12mm 8mm; background: #fff; }
+  :root { --pad-x: 4mm; }
+  html, body { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  body { margin: 0 !important; padding: 0 var(--pad-x) !important; }
+  .toc-bar, .nav-arrows { display: none !important; }
+  table { display: table !important; width: 100% !important; font-size: 12px; }
+  thead { display: table-header-group; }
+  th, td { padding: 6px 8px !important; }
+}
+</style>
+</head>
+<body id="top">
+<main>
+  <div class="doc-top-bar">
+    <p class="doc-eyebrow" style="margin:0;">Бельцкий государственный университет имени Алеку Руссо · Кафедра славистики</p>
+    <nav class="lang-switch" aria-label="Язык"><a href="2026.html">RO</a><span>·</span><span class="lang-cur">RU</span></nav>
+  </div>
+  <h1>Отчёт о научной деятельности, 2026</h1>
+  <p class="deck">
+    Годовая сводка научных результатов, публикаций, исследовательских проектов, научных мероприятий и повышения квалификации преподавателей кафедры славистики.
+    <span class="deck-sub">Утверждён на заседании кафедры славистики 16 декабря 2026 года, протокол № 3</span>
+  </p>
+
+  <nav class="toc-bar" aria-label="Разделы отчёта">
+    <a href="#sinteza">Итоги 2026</a>
+    <a href="#publicatii">Публикации (38 + 3)</a>
+    <a href="#proiecte">Проекты (2)</a>
+    <a href="#organizate">Организованные мероприятия (5)</a>
+    <a href="#conferinte">Конференции (53)</a>
+    <a href="#studenti">Студенты (9)</a>
+    <a href="#personal">Кадры и стажировки (9)</a>
+    <a href="#cooperare">Сотрудничество</a>
+    <a href="#nota">Примечание</a>
+  </nav>
+
+  <!-- TOP KPI STRIP -->
+  <section class="metrics-strip" aria-label="Ключевые показатели 2026 года">
+    <div>
+      <div class="metric-val">38</div>
+      <div class="metric-lbl">Публикации преподавателей
+        <span class="metric-sub">+ 3 работы в печати · 1 SCOPUS · 1 коллективная книга</span>
+      </div>
+    </div>
+    <div>
+      <div class="metric-val">53</div>
+      <div class="metric-lbl">Участий в международных конференциях
+        <span class="metric-sub">35 за рубежом · 18 в Республике Молдова</span>
+      </div>
+    </div>
+    <div>
+      <div class="metric-val">2 / 9</div>
+      <div class="metric-lbl">Текущие проекты / Стажировки и мобильности
+        <span class="metric-sub">EUROTRAD (RO–MD) · 050101 (MEC RM) · 2 мобильности в Румынии (26 дней)</span>
+      </div>
+    </div>
+    <div>
+      <div class="metric-val">5 / 9</div>
+      <div class="metric-lbl">Организованные мероприятия / Студенческие публикации
+        <span class="metric-sub">2 междунар. конф. + 3 конкурса · 5 публ. за рубежом + 4 в РМ</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXECUTIVE SUMMARY BREAKDOWN -->
+  <section id="sinteza">
+    <h2>Сводка результатов по разделам отчёта</h2>
+    <p class="group-sub">Итоговые научные показатели к заседанию кафедры славистики 16 декабря 2026 года.</p>
+
+    <div class="summary-grid">
+      <div class="summary-block">
+        <h3>Публикации по рубрикам USARB</h3>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th>Код</th><th>Вид публикации</th><th style="text-align:right">Всего</th></tr>
+            </thead>
+            <tbody>
+          <tr><td class="col-code" data-label="Рубрика">1.2</td><td data-label="Категория">Коллективные монографии и научные книги (с указанием личного вклада)</td><td class="col-val" data-label="Всего">1</td></tr>
+          <tr><td class="col-code" data-label="Рубрика">2.1</td><td data-label="Категория">Статьи в журналах и изданиях, индексируемых в базах данных Web of Science и SCOPUS</td><td class="col-val" data-label="Всего">1</td></tr>
+          <tr><td class="col-code" data-label="Рубрика">2.2</td><td data-label="Категория">Статьи в признанных зарубежных научных журналах</td><td class="col-val" data-label="Всего">5</td></tr>
+          <tr><td class="col-code" data-label="Рубрика">3.1</td><td data-label="Категория">Статьи в сборниках международных научных конференций за рубежом</td><td class="col-val" data-label="Всего">13</td></tr>
+          <tr><td class="col-code" data-label="Рубрика">3.2</td><td data-label="Категория">Статьи в сборниках международных научных конференций в Республике Молдова</td><td class="col-val" data-label="Всего">13</td></tr>
+          <tr><td class="col-code" data-label="Рубрика">3.5</td><td data-label="Категория">Статьи в других зарубежных научных сборниках</td><td class="col-val" data-label="Всего">1</td></tr>
+          <tr><td class="col-code" data-label="Рубрика">3.6</td><td data-label="Категория">Статьи в других научных сборниках (Республика Молдова)</td><td class="col-val" data-label="Всего">1</td></tr>
+          <tr><td class="col-code" data-label="Рубрика">4.1</td><td data-label="Категория">Тезисы международных научных конференций за рубежом</td><td class="col-val" data-label="Всего">3</td></tr>
+          <tr class="row-total"><td class="col-code">—</td><td>Всего опубликованных работ (2026)</td><td class="col-val">38</td></tr>
+          <tr><td class="col-code">В печати</td><td data-label="Категория">Работы, принятые к печати</td><td class="col-val" data-label="Всего">3</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="summary-block">
+        <h3>Сводные показатели по всему отчёту</h3>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th>Показатель</th><th>Итог 2026</th></tr>
+            </thead>
+            <tbody>
+          <tr><td data-label="Показатель">Участие в конференциях (всего / за рубежом / РМ)</td><td class="col-val-text" data-label="Итог 2026">53 (35 за рубежом · 18 в РМ)</td></tr>
+          <tr><td data-label="Показатель">Текущие научные проекты (нац. / двусторонние)</td><td class="col-val-text" data-label="Итог 2026">2 (EUROTRAD RO–MD · 050101 MEC RM)</td></tr>
+          <tr><td data-label="Показатель">Организованные и соорганизованные мероприятия</td><td class="col-val-text" data-label="Итог 2026">5 (2 междунар. конф. · 3 респ. конкурса)</td></tr>
+          <tr><td data-label="Показатель">Студенческая наука (публикации / выступления)</td><td class="col-val-text" data-label="Итог 2026">9 публ. (5 за рубежом, 4 РМ) · 12 докладов</td></tr>
+          <tr><td data-label="Показатель">Стажировки, мобильности и повышение квалификации</td><td class="col-val-text" data-label="Итог 2026">9 (вкл. 2 мобильности в Румынии, 26 дней)</td></tr>
+          <tr><td data-label="Показатель">Научное руководство докторантурой / докторанты</td><td class="col-val-text" data-label="Итог 2026">2 руководителя (Т. Сузанская, Е. Сирота) / 2 докторанта</td></tr>
+          <tr><td data-label="Показатель">Членство в редколлегиях зарубежных журналов</td><td class="col-val-text" data-label="Итог 2026">2 журнала (Е. Сирота)</td></tr>
+          <tr><td data-label="Показатель">Штатный состав кафедры (USARB)</td><td class="col-val-text" data-label="Итог 2026">8 преподавателей (4 д-ра/конф. · 3 д-ра/лект. · 1 ассист.)</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+
+    <h3 style="font-size:22px; margin: 12px 0 14px;">Индивидуальный вклад членов кафедры (2026)</h3>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Преподаватель</th>
+            <th style="text-align:center">Публ. 2026</th>
+            <th style="text-align:center">В печати</th>
+            <th>Конференции</th>
+            <th>Стажировки</th>
+            <th>Прочие результаты</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td class="col-student" data-label="Преподаватель">БРАЖУК Владимир<span class="coord-title">доктор, конференциар унив.</span></td><td class="col-center" data-label="Публ. 2026">7</td><td class="col-center" data-label="В печати">2</td><td data-label="Конференции">9 (6 за рубежом, 3 РМ)</td><td data-label="Стажировки">4 (вкл. 2 мобильности в Румынии, 26 дней)</td><td data-label="Прочие результаты">Проект EUROTRAD; соорганизация конф. в Румынии; сомодерация в Нови-Саде</td></tr>
+          <tr><td class="col-student" data-label="Преподаватель">ЧОЛАНУ Людмила<span class="coord-title">ассистент унив.</span></td><td class="col-center" data-label="Публ. 2026">4*</td><td class="col-center" data-label="В печати">—</td><td data-label="Конференции">9 (7 за рубежом, 2 РМ)</td><td data-label="Стажировки">—</td><td data-label="Прочие результаты">Соорганизация 4 мероприятий; руководство 4 студенческими публикациями</td></tr>
+          <tr><td class="col-student" data-label="Преподаватель">ДОЛГОВ Вячеслав<span class="coord-title">доктор, конференциар унив.</span></td><td class="col-center" data-label="Публ. 2026">3*</td><td class="col-center" data-label="В печати">—</td><td data-label="Конференции">5 (2 за рубежом, 3 РМ)</td><td data-label="Стажировки">3</td><td data-label="Прочие результаты">Руководство 1 студенческим докладом (Interuniversitaria XXII)</td></tr>
+          <tr><td class="col-student" data-label="Преподаватель">ГОРЛЕНКО Фёдор<span class="coord-title">доктор, лектор унив.</span></td><td class="col-center" data-label="Публ. 2026">1*</td><td class="col-center" data-label="В печати">—</td><td data-label="Конференции">1 (РМ)</td><td data-label="Стажировки">—</td><td data-label="Прочие результаты">Соавтор статьи в рубрике 3.2 (Relevanța și calitatea formării universitare, vol. 1)</td></tr>
+          <tr><td class="col-student" data-label="Преподаватель">ИГНАТЕНКО Диана<span class="coord-title">доктор, лектор унив.</span></td><td class="col-center" data-label="Публ. 2026">5*</td><td class="col-center" data-label="В печати">—</td><td data-label="Конференции">11 (9 за рубежом, 2 РМ)</td><td data-label="Стажировки">—</td><td data-label="Прочие результаты">Проект 050101; соорганизация 4 мероприятий; 5 студенческих публикаций</td></tr>
+          <tr><td class="col-student" data-label="Преподаватель">ПАРАХОНЬКО Людмила<span class="coord-title">доктор, лектор унив.</span></td><td class="col-center" data-label="Публ. 2026">12</td><td class="col-center" data-label="В печати">—</td><td data-label="Конференции">10 (8 за рубежом, 2 РМ)</td><td data-label="Стажировки">—</td><td data-label="Прочие результаты">1 глава в коллективной книге; 1 SCOPUS (Springer); 4 зарубежных журнала</td></tr>
+          <tr><td class="col-student" data-label="Преподаватель">СИРОТА Елена<span class="coord-title">доктор, конференциар унив.</span></td><td class="col-center" data-label="Публ. 2026">5</td><td class="col-center" data-label="В печати">—</td><td data-label="Конференции">7 (3 за рубежом, 4 РМ)</td><td data-label="Стажировки">2</td><td data-label="Прочие результаты">Руководитель докторантуры (1 докторант: Лю Цзин); 2 редколлегии; 2 студ. доклада</td></tr>
+          <tr><td class="col-student" data-label="Преподаватель">СУЗАНСКАЯ Татьяна<span class="coord-title">доктор, конференциар унив.</span></td><td class="col-center" data-label="Публ. 2026">4*</td><td class="col-center" data-label="В печати">1</td><td data-label="Конференции">1 (РМ)</td><td data-label="Стажировки">—</td><td data-label="Прочие результаты">Руководитель докторантуры (1 докторант: Белибова Ирина)</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="group-sub" style="margin-top:10px;">* Примечание к расчёту: совместные публикации членов кафедры — Л. Чолану и Д. Игнатенко (Черновцы, 2026, рубрика 3.1), а также Ф. Горленко, Т. Сузанской и В. Долгова (Бельцы, 2026, рубрика 3.2) — учтены в личном вкладе каждого соавтора и один раз в общем итоге кафедры (38 уникальных публикаций).</p>
+  </section>
+
+  <!-- SECTION I: PUBLICATIONS -->
+  <section class="sec" id="publicatii">
+    <h2>I. Список опубликованных научных работ (2026)</h2>
+    <p class="group-sub">Всего: 38 опубликованных научных работ за 2026 год, оформленных по национальному стандарту MD SM ISO 690:2022 (выходные данные приведены на языке оригинала).</p>
+      <div class="pub-group">
+        <div class="pub-group-head">
+          <span class="pub-code">1.2</span>
+          <h3>Коллективные монографии и научные книги (с указанием личного вклада)</h3>
+          <span class="pub-count">1</span>
+        </div>
+        <ol class="pub-list">
+          <li>PARAHONCO, Liudmila. The Semantic Field of “Home” in M. A. Bulgakov’s Novel “The Master and Margarita”. În: <em>Călători și călătorii. Limba și literatura română în contact cu alte culturi (Travelers and Journeys. Romanian Language and Literature in Contact with Other Cultures)</em>. Vol. coord. de Marina Cap-Bun, Florentina Nicolae, Cristina-Valentina Dafinoiu. București: Editura Universitară, 2026, pp. 412–434 (1,4 c.a.). ISBN 978-606-28-2337-5. DOI: <a href="https://doi.org/10.5682/9786062823375" target="_blank" rel="noopener">https://doi.org/10.5682/9786062823375</a>.</li>
+        </ol>
+      </div>
+      <div class="pub-group">
+        <div class="pub-group-head">
+          <span class="pub-code">2.1</span>
+          <h3>Статьи в журналах и изданиях, индексируемых в базах данных Web of Science и SCOPUS</h3>
+          <span class="pub-count">1</span>
+        </div>
+        <ol class="pub-list">
+          <li>PARAHONCO, Alexandr, PARAHONCO, Liudmila. The Design of a Recommendation System for Generating Content. Context of the Sources. Part I. În: <em>Smart Education and e-Learning. KES-SEEL 2025. Smart Innovation, Systems and Technologies</em>. Vol. 481. Cham: Springer, 2026, pp. 30–43 (0,89 c.a.). SCOPUS. DOI: <a href="https://doi.org/10.1007/978-3-032-20458-5_4" target="_blank" rel="noopener">https://doi.org/10.1007/978-3-032-20458-5_4</a>.</li>
+        </ol>
+      </div>
+      <div class="pub-group">
+        <div class="pub-group-head">
+          <span class="pub-code">2.2</span>
+          <h3>Статьи в признанных зарубежных научных журналах</h3>
+          <span class="pub-count">5</span>
+        </div>
+        <ol class="pub-list">
+          <li>BRAJUC, Vladimir. Analysis of the Russian Translation of the Short Story “With Ears on the Back” by Mircea Cărtărescu (from the Collection “Why We Love Women”). În: <em>Didactica Danubiensis</em>, 2026, vol. 6, nr. 1, pp. 174–182 (0,51 c.a.). ISSN 2821-4374, eISSN 3008-2617. Disponibil: <a href="https://dj.univ-danubius.ro/index.php/DD/article/view/3850" target="_blank" rel="noopener">https://dj.univ-danubius.ro/index.php/DD/article/view/3850</a>.</li>
+          <li>PARAHONCO, Alexandr, PARAHONCO, Liudmila. Lexical and Corpus-Based Approaches to the Analysis of the Concept of ‘Mind’: A Comparison of Semantic and Frequency Models Based on the Image of Chatsky in A. S. Griboyedov’s Comedy “Woe from Wit”. În: <em>ACROSS Journal of Interdisciplinary Cross-Border Studies</em>, 2026, vol. 10, nr. 2, pp. 107–126 (0,89 c.a.). ISSN 2602-1463.</li>
+          <li>PARAHONCO, Liudmila. Specifics of the Relationship between the Binary Concepts “Wisdom and Truth” and the Paired, Equivalent Concepts “Wisdom and Truth” in Russian and English Linguistic Consciousness. În: <em>International Journal of Science Academic Research</em>, 2026, vol. 7, nr. 3, pp. 682–692 (0,69 c.a.). ISSN 2582-6425. Disponibil: <a href="http://www.scienceijsar.com" target="_blank" rel="noopener">http://www.scienceijsar.com</a>.</li>
+          <li>ПАРАХОНЬКО, Людмила. Репрезентация антонимических отношений в русских и английских паремиях: структурно-семантический и лингвокогнитивный аспекты. În: <em>CETERIS PARIBUS</em>, 2026, nr. 8, pp. 24–31 (0,5 c.a.). ISSN 2411-717X (Print), ISSN 2712-9470 (Online).</li>
+          <li>ПАРАХОНЬКО, Людмила. Тавтология и плеоназм как механизмы смыслообразования в публицистическом дискурсе. În: <em>COGNITIO RERUM</em>, 2026, nr. 9, pp. 35–42 (0,5 c.a.). ISSN 2412-9489 (Print), ISSN 2542-1026 (Online).</li>
+        </ol>
+      </div>
+      <div class="pub-group">
+        <div class="pub-group-head">
+          <span class="pub-code">3.1</span>
+          <h3>Статьи в сборниках международных научных конференций за рубежом</h3>
+          <span class="pub-count">13</span>
+        </div>
+        <ol class="pub-list">
+          <li>БРАЖУК, Владимир. Метатекстуальность и паратекстуальные стратегии перевода в романе Матея Вишнека «Торговец зачинами романов». În: <em>1st International Online Conference „World Languages, Translation and Culture: ‘A Book within a Book’”: полные тексты докладов конференции (декабрь 2026 г.)</em>. Под ред. Б. Гюнеш, Ш. Рамазановой. [S. l.], 2026, pp. 356–364 (0,51 c.a.). E-ISBN 978-625-5414-26-7.</li>
+          <li>CIOLANU, Liudmila, IGNATENCO, Diana. Становлення ромського народознавства у школах Республіки Молдова: вплив української народознавчої традиції. În: <em>Нова українська школа: від теорії до практики: збірник статей V Міжнародної науково-практичної конференції (м. Чернівці, 5 листопада 2026 р.)</em>. Редкол.: Н. К. Куриш, Т. С. Богачик, А. О. Голєва [и др.]. Чернівці: КЗ «ІППОЧО», 2026, pp. 40–47.</li>
+          <li>DOLGOV, Veaceslav. Міфологема «лабіринт» як одиниця оцінювального етапу засвоєння давньогрецької міфології у виші. În: <em>Collection of Scientific Papers with the Proceedings of the 8th International Scientific and Practical Conference “Modern Perspectives on Global Scientific Solutions” (May 18–20, 2026, Bergen, Norway)</em>. Bergen: European Open Science Space, 2026, pp. 677–681 (0,26 c.a.). ISBN 979-8-89704-959-2 (series). DOI: 10.70286/EOSS-18.05.2026.</li>
+          <li>DOLGOV, Veaceslav. Художня роль бінарної опозиції «гора / долина (місто)» в романі Н. Абгарян «З неба впало три яблука». În: <em>Science in the Era of Globalization: Proceedings of the International Scientific and Practical Conference (May 22–24, 2026)</em>. Zurich: naukainfo.com, 2026, pp. 149–154 (0,27 c.a.). ISBN 978-617-8680-70-1. DOI: 10.64828/conf-125-2026.</li>
+          <li>PARAHONCO, Liudmila. Conceptualization of Embodiment in Russian Phraseology: A Cognitive-Discursive Perspective. În: <em>Innovations of Modern Science and Education: Proceedings of the XIII International Scientific and Practical Conference (September 10–12, 2026, Vancouver, Canada)</em>. Vancouver: Perfect Publishing, 2026, pp. 170–184 (0,88 c.a.). ISBN 978-1-4879-3796-6.</li>
+          <li>PARAHONCO, Liudmila. Parenthetical Constructions in “The Master and Margarita”: A Linguopoetic and Cognitive Analysis within a Text-Centered Educational Approach. În: <em>International Experience in Scientific Research: Proceedings of the VII International Scientific and Practical Conference (February 19–21, 2026, Chicago, USA)</em>. Chicago: BoScience Publisher, 2026, pp. 373–379 (0,44 c.a.). ISBN 978-1-73981-121-1.</li>
+          <li>PARAHONCO, Liudmila. Prospects for the Study of the Gender Aspect in the Artistic Translation of Charlotte Brontë’s Novel “Jane Eyre” in the 19th–20th Centuries. În: <em>International Experience in Scientific Research: Proceedings of the X International Scientific and Practical Conference (May 14–16, 2026, Chicago, USA)</em>. Chicago: BoScience Publisher, 2026, pp. 556–575 (1,25 c.a.). ISBN 978-1-73981-121-1.</li>
+          <li>PARAHONCO, Liudmila. Rendering Russian Cultural Realia in the English Translation of N. V. Gogol’s “Dead Souls”. În: <em>Modern Science: Trends, Challenges, Solutions: Proceedings of the VIII International Scientific and Practical Conference (March 12–14, 2026, Liverpool, United Kingdom)</em>. Liverpool: Cognum Publishing House, 2026, pp. 309–322 (0,88 c.a.). ISBN 978-92-9472-191-4.</li>
+          <li>PARAHONCO, Liudmila. The Semiotics of Parenthesis in K. G. Paustovsky’s Autobiographical Prose: Dictum, Modus, and Polyphony. În: <em>Modern Science: Challenges and Prospects: Proceedings of the I International Scientific and Practical Conference (August 28–30, 2026, London, United Kingdom)</em>. London: Cognum Publishing House, 2026, pp. 213–224 (0,75 c.a.). ISBN 978-92-9472-198-3.</li>
+          <li>ПАРАХОНЬКО, Людмила. Категории добра и зла в художественном дискурсе: когнитивно-аксиологический и лингводидактический аспекты (на материале романа М. А. Булгакова «Мастер и Маргарита»). În: <em>Актуальные проблемы русского языка и методики его преподавания в иностранной аудитории: материалы VIII Международной научно-практической конференции (г. Орёл, 20 марта 2026 г.)</em> [online]. Редкол.: М. И. Бельская, А. А. Логачева, Н. Л. Ермакова [и др.]. Орёл: ОГУ имени И. С. Тургенева, 2026, pp. 318–327 (0,63 c.a.). ISBN 978-5-9929-2086-4.</li>
+          <li>SIROTA, Elena. Роль академика Ф. Ф. Фортунатова в развитии лингвистической теории. În: <em>Четвертые Фортунатовские чтения в Карелии: сборник статей</em>. Петрозаводск: Издательство ПетрГУ, 2026, pp. 8–14. ISBN 978-5-8021-4365-0.</li>
+          <li>SIROTA, Elena. Сопоставление этических концептов «ложь» и «обман» с точки зрения когнитивистики. În: <em>Язык и ментальность в диахронии: сборник научных трудов по итогам V Всероссийского научного семинара для молодых ученых с международным участием</em>. Владимир: Издательство ВлГУ, 2026, pp. 83–91. ISBN 978-5-9984.</li>
+          <li>СУЗАНСКАЯ, Татьяна. Импрессионизм и синестезия в художественной биографии (романе) И. А. Бунина «Жизнь Арсеньева». În: <em>Биографизм в зарубежной литературе: материалы Международной научной конференции XXXVII Пуришевские чтения (г. Москва, 2025)</em>. Под общ. ред. М. А. Дремова. Москва: МПГУ, 2026, pp. 165–173 (0,7 c.a.). ISBN 978-5-4263-1668-3.</li>
+        </ol>
+      </div>
+      <div class="pub-group">
+        <div class="pub-group-head">
+          <span class="pub-code">3.2</span>
+          <h3>Статьи в сборниках международных научных конференций в Республике Молдова</h3>
+          <span class="pub-count">13</span>
+        </div>
+        <ol class="pub-list">
+          <li>BRAJUC, Vladimir. Receptarea literaturii române în Rusia (1991–2024): fenomenul prozei lui Mircea Cărtărescu. În: <em>Probleme de filologie: aspecte teoretice și practice: Materialele Conferinței Științifice Internaționale, ediția a XII-a, 4 decembrie 2025</em>. Bălți: [S. n.], 2026 (CEU US), pp. 108–111 (0,31 c.a.). ISBN 978-9975-50-378-5. Disponibil: <a href="http://riora.usarb.md:4000/items/af5818e2-6d2d-40d1-b311-7141d9b2c40b" target="_blank" rel="noopener">http://riora.usarb.md:4000/items/af5818e2-6d2d-40d1-b311-7141d9b2c40b</a>.</li>
+          <li>БРАЖУК, Владимир. Вина и искупление в рассказе Мирчи Кэртэреску «Со спины уши»: специфика отражения смыслов оригинала в переводе на русский язык. În: <em>Proceedings of the 2nd International Scientific Online Colloquium on Translation and Interpreting Studies (January 24th, 2026, Bălți)</em>. Editors: Angela Cosciug, Ecaterina Foghel. Bălți: CEU US, 2026, pp. 210–216 (0,47 c.a.). ISBN 978-9975-50-385-3. DOI: <a href="https://doi.org/10.62413/cqm.2026.20" target="_blank" rel="noopener">https://doi.org/10.62413/cqm.2026.20</a>.</li>
+          <li>БРАЖУК, Владимир. «Школа для дураков» Саши Соколова: к вопросу об изучении поэтической структуры романа. În: <em>Proceedings of the 1st International Scientific Online Colloquium on Translation and Interpreting Studies (June 21st, 2025, Bălți)</em>. Editors: Angela Cosciug, Ecaterina Foghel. Bălți: CEU US, 2026, pp. 302–321. ISBN 978-9975-50-376-1. DOI: <a href="https://doi.org/10.5281/zenodo.23033468" target="_blank" rel="noopener">https://doi.org/10.5281/zenodo.23033468</a>. Disponibil: <a href="https://ojs.cti.usarb.md/index.php/1/article/view/26" target="_blank" rel="noopener">https://ojs.cti.usarb.md/index.php/1/article/view/26</a>.</li>
+          <li>CIOLANU, Liudmila. Освальд Бургардт або Юрій Клен – самотній лицар літератури. În: <em>Probleme de filologie: aspecte teoretice și practice: Culegere de articole ale Conferinței științifice internaționale, ediția a XII-a, 4 decembrie 2025</em>. Comitetul științific: Valentina Prițcan [et al.]; coordonator: Oxana Chira. Bălți: [S. n.], 2026 (CEU US), pp. 149–155. ISBN 978-9975-50-378-5. Disponibil: <a href="https://usarb.md/wp-content/uploads/2026/06/04.12.2025.-Chira_Volum-2026.pdf" target="_blank" rel="noopener">https://usarb.md/wp-content/uploads/2026/06/04.12.2025.-Chira_Volum-2026.pdf</a>.</li>
+          <li>CIOLANU, Liudmila. Своєрідність конфлікту повісті І. Нечуя-Левицького «Кайдашева сім’я» в українознавчому висвітленні. În: <em>Relevanța și calitatea formării universitare: competențe pentru prezent și viitor european: Materialele Conferinței științifice internaționale, consacrată aniversării de 80 de ani de la fondarea Universității de Stat „Alecu Russo” din Bălți, 3–4 octombrie 2025</em>. Comitetul științific: Natalia Gașițoi (președinte) [et al.]. Bălți: [S. n.], 2026 (CEU US), pp. 92–97. ISBN 978-9975-50-379-2. Disponibil: <a href="http://riora.usarb.md:4000/items/e52513b5-7fd7-48ec-8ebb-2385bddf6b92" target="_blank" rel="noopener">http://riora.usarb.md:4000/items/e52513b5-7fd7-48ec-8ebb-2385bddf6b92</a>.</li>
+          <li>CIOLANU, Liudmila. Українське житло сіл Молдови та його висвітлення на конкурсі «Юний дослідник». În: <em>Научно-образовательное пространство: реалии и перспективы повышения качества образования: сборник статей Международной научно-практической конференции, 7 ноября 2025 г.</em>. Под общ. ред. О. В. Куртевой [и др.]. Комрат: [S. n.], 2026 (A&amp;V Poligraf), pp. 464–468. ISBN 978-9975-83-358-5.</li>
+          <li>ГОРЛЕНКО, Федор, СУЗАНСКАЯ, Татьяна, ДОЛГОВ, Вячеслав. Педагогическая практика магистрантов-филологов как качественно новый этап формирования системы профессиональных компетенций. În: <em>Relevanța și calitatea formării universitare: competențe pentru prezent și viitor european: Materialele Conferinței științifice internaționale, consacrată aniversării de 80 de ani de la fondarea Universității de Stat „Alecu Russo” din Bălți, 3–4 octombrie 2025</em>. Bălți: CEU US, 2026, vol. 1, pp. 82–88. ISBN 978-9975-50-380-8. DOI: <a href="https://doi.org/10.62413/rcfu.v1.15" target="_blank" rel="noopener">https://doi.org/10.62413/rcfu.v1.15</a>.</li>
+          <li>IGNATENCO, Diana. Варіативність ад’єктивів у календарно-обрядовій творчості українців півночі Молдови. În: <em>Relevanța și calitatea formării universitare: competențe pentru prezent și viitor european: Materialele Conferinței științifice internaționale, consacrată aniversării de 80 de ani de la fondarea Universității de Stat „Alecu Russo” din Bălți, 3–4 octombrie 2025</em>. Comitetul științific: Natalia Gașițoi (președinte) [et al.]. Bălți: [S. n.], 2026 (CEU US), pp. 97–102. ISBN 978-9975-50-379-2. Disponibil: <a href="http://riora.usarb.md:4000/items/e52513b5-7fd7-48ec-8ebb-2385bddf6b92" target="_blank" rel="noopener">http://riora.usarb.md:4000/items/e52513b5-7fd7-48ec-8ebb-2385bddf6b92</a>.</li>
+          <li>IGNATENCO, Diana. З перекладацького досвіду інтегрування українців у полікультурне середовище Республіки Молдова. În: <em>Proceedings of the 1st International Scientific Online Colloquium on Translation and Interpreting Studies (June 21st, 2025, Bălți)</em>. Editors: Angela Cosciug, Ecaterina Foghel. Bălți: CEU US, 2026, pp. 489–500. ISBN 978-9975-50-376-1. Disponibil: <a href="https://drive.google.com/file/d/1EjzU9c5JCOZlTdIVakpfo7re7RSROl9j/view" target="_blank" rel="noopener">https://drive.google.com/file/d/1EjzU9c5JCOZlTdIVakpfo7re7RSROl9j/view</a>.</li>
+          <li>IGNATENCO, Diana. Особливості створення художнього образу в українських перекладах поезії Міхая Емінеску «Зірка» („La steaua”). În: <em>Probleme de filologie: aspecte teoretice și practice: Culegere de articole ale Conferinței științifice internaționale, ediția a XII-a, 4 decembrie 2025</em>. Comitetul științific: Valentina Prițcan [et al.]; coordonator: Oxana Chira. Bălți: [S. n.], 2026 (CEU US), pp. 144–149. ISBN 978-9975-50-378-5. Disponibil: <a href="https://usarb.md/wp-content/uploads/2026/06/04.12.2025.-Chira_Volum-2026.pdf" target="_blank" rel="noopener">https://usarb.md/wp-content/uploads/2026/06/04.12.2025.-Chira_Volum-2026.pdf</a>.</li>
+          <li>IGNATENCO, Diana. Роль конкурсу «Юний дослідник» в українській ланці освітньо-виховного процесу Республіки Молдова. În: <em>Научно-образовательное пространство: реалии и перспективы повышения качества образования: сборник статей Международной научно-практической конференции, 7 ноября 2025 г.</em>. Под общ. ред. О. В. Куртевой [и др.]. Комрат: [S. n.], 2026 (A&amp;V Poligraf), pp. 461–464. ISBN 978-9975-83-358-5.</li>
+          <li>SIROTA, Elena. Сопоставительный анализ вербализации концепта «обман» в русской и английской картинах мира. În: <em>Proceedings of the 2nd International Scientific Online Colloquium on Translation and Interpreting Studies (January 24th, 2026, Bălți)</em>. Editors: Angela Cosciug, Ecaterina Foghel. Bălți: CEU US, 2026, pp. 329–338. ISBN 978-9975-50-385-3.</li>
+          <li>СУЗАНСКАЯ, Татьяна. Образы правды и истины в романе-эпопее М. Шолохова «Тихий Дон». În: <em>Proceedings of the 2nd International Scientific Online Colloquium on Translation and Interpreting Studies (January 24th, 2026, Bălți)</em>. Editors: Angela Cosciug, Ecaterina Foghel. Bălți: CEU US, 2026, pp. 205–209. ISBN 978-9975-50-385-3.</li>
+        </ol>
+      </div>
+      <div class="pub-group">
+        <div class="pub-group-head">
+          <span class="pub-code">3.5</span>
+          <h3>Статьи в других зарубежных научных сборниках</h3>
+          <span class="pub-count">1</span>
+        </div>
+        <ol class="pub-list">
+          <li>SIROTA, Elena. Проблема дифференциации аналитических форм и синтаксических сочетаний. În: <em>Новые достижения в области изучения русского языка (2022–2023) [俄语学研究新进展 (2022–2023)]</em>. Глав. ред. Е. Степанов, Хэ Бинци. Чанша: Издательство Хунаньского педагогического университета [湖南师范大学出版社], 2026, pp. 128–137. ISBN 978-7-5648-6306-7.</li>
+        </ol>
+      </div>
+      <div class="pub-group">
+        <div class="pub-group-head">
+          <span class="pub-code">3.6</span>
+          <h3>Статьи в других научных сборниках (Республика Молдова)</h3>
+          <span class="pub-count">1</span>
+        </div>
+        <ol class="pub-list">
+          <li>СУЗАНСКАЯ, Татьяна. «Навстречу вдохновению» (вступительная статья). În: <em>«Литературная беседка»: альманах бельцких писателей</em>. Bălți: [S. n.], 2026 (Tipografia din Bălți), pp. 3–12. ISBN 978-5-86654-924-5.</li>
+        </ol>
+      </div>
+      <div class="pub-group">
+        <div class="pub-group-head">
+          <span class="pub-code">4.1</span>
+          <h3>Тезисы международных научных конференций за рубежом</h3>
+          <span class="pub-count">3</span>
+        </div>
+        <ol class="pub-list">
+          <li>BRAJUC, Vladimir. Metafiction and Urban Absurdity: Translation Strategies in Matei Vișniec’s Novel “Panic Syndrome in the City of Lights”. În: <em>Language, Literature, History, Culture and New Technologies in Education: Programme and Book of Abstracts (3–5 November 2026, Novi Sad)</em>. Ed. by Ivana Ivanić, Virđinija Popović. Novi Sad: Faculty of Philosophy, 2026, p. 76 (0,05 c.a.). ISBN 978-86-6065-995-0. Disponibil: <a href="https://digitalna.ff.uns.ac.rs/sadrzaj/2026/978-86-6065-995-0" target="_blank" rel="noopener">https://digitalna.ff.uns.ac.rs/sadrzaj/2026/978-86-6065-995-0</a>.</li>
+          <li>БРАЖУК, Владимир. Метатекстуальность и паратекстуальные стратегии перевода в романе Матея Вишнека «Торговец зачинами романов» [тезисы]. În: <em>1st International Online Conference „World Languages, Translation and Culture: ‘A Book within a Book’”: тезисы докладов конференции (26–27 сентября 2026 г.)</em>. [S. l.], octombrie 2026, pp. 111–112. E-ISBN 978-625-5471-30-7. Disponibil: <a href="https://zenodo.org/records/23595258" target="_blank" rel="noopener">https://zenodo.org/records/23595258</a>.</li>
+          <li>SIROTA, Elena. Специфика соотношения лингвокультурологического и художественного концептов (на материале концепта «любовь»). În: <em>LIII Международная научная филологическая конференция имени Людмилы Алексеевны Вербицкой, 25–31 марта 2025 года, Санкт-Петербург: сборник тезисов</em>. Санкт-Петербург: СПбГУ, 2026, pp. 1116–1118.</li>
+        </ol>
+      </div>
+
+    <div class="pub-group">
+      <div class="pub-group-head">
+        <span class="pub-code">В печати</span>
+        <h3>Работы, принятые к печати</h3>
+        <span class="pub-count">3</span>
+      </div>
+      <ol class="pub-list">
+          <li>BRAJUC, Vladimir. Hipertextualitatea și strategiile traducerii în limba rusă a romanului „Domnul K. eliberat” de Matei Vișniec. În: <em>Tradiție și inovare în cercetarea științifică, ediția a XV-a: Materialele Conferinței Științifice Internaționale, 9–10 octombrie 2026</em>. Bălți: USARB, 2026 (acceptat spre publicare).</li>
+          <li>БРАЖУК, Владимир. Рецепция румынской литературы в России (1991–2024): феномен прозы Мирчи Кэртэреску. În: <em>Литература в контексте культуры: материалы Международной научной конференции XXXVIII Пуришевские чтения (Москва, 8–10 апреля 2026 г.)</em>. Под общ. ред. М. А. Дремова. Москва: МПГУ, 2026 (0,64 c.a., acceptat spre publicare).</li>
+          <li>СУЗАНСКАЯ, Татьяна. Формирование исследовательских компетенций у студентов-филологов в процессе изучения дидактики литературы. În: <em>Tradiție și inovare în cercetarea științifică, ediția a XV-a: Materialele Conferinței Științifice Internaționale, 9–10 octombrie 2026</em>. Bălți: USARB, 2026 (în curs de apariție).</li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- SECTION II: PROJECTS -->
+  <section class="sec" id="proiecte">
+    <h2>II. Текущие научные проекты</h2>
+    <p class="group-sub">Участие преподавателей кафедры в двусторонних международных и национальных исследовательских проектах (2026).</p>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>№</th>
+            <th>Руководитель / ответственный</th>
+            <th>Участники</th>
+            <th>Название и шифр проекта</th>
+            <th>Финансирующая организация</th>
+            <th>Объём / Договор</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td class="col-num">1.</td><td class="col-student" data-label="Руководитель">КИРА Оксана<span class="coord-title">руководитель партнёрской группы USARB</span></td><td data-label="Участники">4 (БРАЖУК Владимир — главный научный сотрудник)</td><td data-label="Название проекта">«Интеграция посредством перевода (полу)периферийных литератур — Румынии и Республики Молдова — в европейскую культуру (1991–2024)» (EUROTRAD). Шифр РМ: 25.80013.0807.48ROMD; код Румынии: PN-IV-PCB-RO-MD-2024-0038</td><td data-label="Финансирование">ANCD (РМ) / UEFISCDI (Румыния), через USARB</td><td data-label="Объём / Договор">Договор № 7PCBROMD/2025; индивидуальная доля 2026 г. (№ 186 ROMD): 59 520 леев</td></tr>
+          <tr><td class="col-num">2.</td><td class="col-student" data-label="Руководитель">КОЩУГ Анжела<span class="coord-title">руководитель проекта</span></td><td data-label="Участники">7 (ИГНАТЕНКО Диана — научный сотрудник)</td><td data-label="Название проекта">«Исследование рецепции бессарабской и румынской художественной литературы в европейском пространстве посредством перевода». Шифр проекта: 050101</td><td data-label="Финансирование">Министерство образования и исследований Республики Молдова (MEC RM)</td><td data-label="Объём / Договор">—</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- SECTION III: ORGANIZED EVENTS -->
+  <section class="sec" id="organizate">
+    <h2>III. Организованные и соорганизованные научные мероприятия</h2>
+    <p class="group-sub">Международные конференции и республиканские конкурсы, проведённые при участии членов кафедры славистики в 2026 году.</p>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>№</th>
+            <th>Название мероприятия</th>
+            <th>Организаторы и партнёры</th>
+            <th>Место проведения</th>
+            <th>Даты</th>
+            <th>Примечание</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td class="col-num">1.</td><td data-label="Мероприятие"><strong>Международная научная конференция «Интеграция посредством перевода (полу)периферийных литератур — Румынии и Республики Молдова — в европейскую культуру (1991–2024)» (EUROTRAD)</strong></td><td data-label="Организаторы">БРАЖУК Владимир (член оргкомитета), UMFST им. Джордже Эмиля Паладе (Тыргу-Муреш), USARB</td><td data-label="Место проведения">Тыргу-Муреш, Румыния</td><td class="col-date" data-label="Даты">08–09.10.2026</td><td data-label="Примечание">Соорганизация в рамках двустороннего проекта EUROTRAD; рецензирование 7 статей</td></tr>
+          <tr><td class="col-num">2.</td><td data-label="Мероприятие"><strong>Республиканский конкурс «Tânărul cercetător» («Юный исследователь») для учащихся общеобразовательных учреждений, II выпуск</strong></td><td data-label="Организаторы">ИГНАТЕНКО Диана, ЧОЛАНУ Людмила; Центр украинского языка и культуры USARB; MEC RM</td><td data-label="Место проведения">Кишинёв / Бельцы, РМ</td><td class="col-date" data-label="Даты">01–30.10.2026</td><td data-label="Примечание">Продвижение родных языков и межкультурного диалога</td></tr>
+          <tr><td class="col-num">3.</td><td data-label="Мероприятие"><strong>Республиканский конкурс для учащихся и студентов «Очима молоді», VIII выпуск</strong></td><td data-label="Организаторы">ИГНАТЕНКО Диана, ЧОЛАНУ Людмила; Центр украинского языка и культуры USARB; Консульство Украины в мун. Бельцы; «Zapovit – Moștenire»; «Институт Бессарабии» (Черновцы)</td><td data-label="Место проведения">Онлайн (https://ukr.md/)</td><td class="col-date" data-label="Даты">15–30.10.2026</td><td data-label="Примечание">—</td></tr>
+          <tr><td class="col-num">4.</td><td data-label="Мероприятие"><strong>Республиканский конкурс «Юний дослідник», XI выпуск, приуроченный ко Дню украинского языка</strong></td><td data-label="Организаторы">ИГНАТЕНКО Диана, ЧОЛАНУ Людмила; Центр украинского языка и культуры USARB; Консульство Украины в мун. Бельцы; «Zapovit – Moștenire»; «Институт Бессарабии» (Черновцы)</td><td data-label="Место проведения">USARB, Бельцы, РМ</td><td class="col-date" data-label="Даты">30.10.2026</td><td data-label="Примечание">—</td></tr>
+          <tr><td class="col-num">5.</td><td data-label="Мероприятие"><strong>Международная научная конференция «Молдавско-украинские связи: язык, история и культура»</strong></td><td data-label="Организаторы">ИГНАТЕНКО Диана, ЧОЛАНУ Людмила; MEC RM; USARB; Черновицкий национальный университет им. Ю. Федьковича; Ассоциация «Promini»; ИППО Черновицкой области</td><td data-label="Место проведения">USARB, Бельцы, РМ</td><td class="col-date" data-label="Даты">10.12.2026</td><td data-label="Примечание">—</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- SECTION IV: CONFERENCES -->
+  <section class="sec" id="conferinte">
+    <h2>IV. Участие в международных научных конференциях</h2>
+    <p class="group-sub">Всего: 53 участий (35 за рубежом и 18 в Республике Молдова), сгруппированных в алфавитном порядке по фамилиям преподавателей.</p>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>№</th>
+            <th>Преподаватель</th>
+            <th>Конференция и организатор</th>
+            <th>Место и даты</th>
+            <th>Доклад / роль</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td class="col-num">1.</td><td class="col-student" data-label="Преподаватель">БРАЖУК Владимир<span class="coord-title">доктор, конференциар унив.</span></td><td data-label="Конференция">International Conference „Romanian as a Foreign Language: Linguistic and Intercultural Perspectives”, Edition I<span class="coord-title">Международный университет «Danubius» (Галац)</span></td><td data-label="Место и даты"><span class="scope-tag scope-abroad">За рубежом</span> Галац, Румыния (онлайн)<span class="coord-title">16.01.2026</span></td><td data-label="Доклад / роль">Доклад: Analysis of the Russian Translation of the Short Story “With Ears on the Back” by Mircea Cărtărescu</td></tr>
+          <tr><td class="col-num">2.</td><td class="col-student" data-label="Преподаватель">БРАЖУК Владимир<span class="coord-title">доктор, конференциар унив.</span></td><td data-label="Конференция">2nd International Scientific Online Colloquium on Translation and Interpreting Studies «Inter Litteras»<span class="coord-title">Лаборатория LLCT, USARB</span></td><td data-label="Место и даты"><span class="scope-tag scope-rm">РМ</span> Бельцы, РМ (онлайн)<span class="coord-title">24.01.2026</span></td><td data-label="Доклад / роль">Доклад: Вина и искупление в рассказе Мирчи Кэртэреску «Со спины уши»: специфика отражения смыслов оригинала в переводе на русский язык</td></tr>
+          <tr><td class="col-num">3.</td><td class="col-student" data-label="Преподаватель">БРАЖУК Владимир<span class="coord-title">доктор, конференциар унив.</span></td><td data-label="Конференция">Conferința științifică internațională „XXXVIII Пуришевские чтения” („Literatura în contextul culturii”)<span class="coord-title">Universitatea Pedagogică de Stat din Moscova (MPGU)</span></td><td data-label="Место и даты"><span class="scope-tag scope-abroad">За рубежом</span> Москва, Россия (онлайн)<span class="coord-title">08–10.04.2026</span></td><td data-label="Доклад / роль">Доклад: Рецепция румынской литературы в России (1991–2024): феномен прозы Мирчи Кэртэреску</td></tr>
+          <tr><td class="col-num">4.</td><td class="col-student" data-label="Преподаватель">БРАЖУК Владимир<span class="coord-title">доктор, конференциар унив.</span></td><td data-label="Конференция">1st International Online Conference „World Languages, Translation and Culture: ‘A Book within a Book’”<span class="coord-title">Comitetul Internațional de Organizare</span></td><td data-label="Место и даты"><span class="scope-tag scope-abroad">За рубежом</span> Турция (онлайн)<span class="coord-title">26–27.09.2026</span></td><td data-label="Доклад / роль">Доклад: Метатекстуальность и паратекстуальные стратегии перевода в романе Матея Вишнека «Торговец зачинами романов»</td></tr>
+          <tr><td class="col-num">5.</td><td class="col-student" data-label="Преподаватель">БРАЖУК Владимир<span class="coord-title">доктор, конференциар унив.</span></td><td data-label="Конференция">Conferința științifică internațională EUROTRAD „Integrarea prin traducere a literaturilor (semi)periferice”<span class="coord-title">Университет медицины, фармации, наук и технологий им. Дж. Э. Паладе (Тыргу-Муреш); USARB</span></td><td data-label="Место и даты"><span class="scope-tag scope-abroad">За рубежом</span> Тыргу-Муреш, Румыния<span class="coord-title">08–09.10.2026</span></td><td data-label="Доклад / роль">Доклад: Receptarea și strategiile metatextuale în traducerea prozei romanești a lui Matei Vișniec în spațiul lingvistic rus (membru al Comitetului de Organizare)</td></tr>
+          <tr><td class="col-num">6.</td><td class="col-student" data-label="Преподаватель">БРАЖУК Владимир<span class="coord-title">доктор, конференциар унив.</span></td><td data-label="Конференция">Conferința științifică internațională „Tradiție și inovare în cercetarea științifică”, ediția a XV-a<span class="coord-title">Бельцкий государственный университет им. Алеку Руссо (USARB)</span></td><td data-label="Место и даты"><span class="scope-tag scope-rm">РМ</span> Бельцы, РМ<span class="coord-title">09–10.10.2026</span></td><td data-label="Доклад / роль">Доклад: Гипертекстуальность и стратегии перевода в романе Матея Вишнека «Господин К. на воле»</td></tr>
+          <tr><td class="col-num">7.</td><td class="col-student" data-label="Преподаватель">БРАЖУК Владимир<span class="coord-title">доктор, конференциар унив.</span></td><td data-label="Конференция">International Conference „Language, Literature, History, Culture and New Technologies in Education”<span class="coord-title">Нови-Садский университет, философский факультет</span></td><td data-label="Место и даты"><span class="scope-tag scope-abroad">За рубежом</span> Нови-Сад, Сербия (онлайн)<span class="coord-title">05.11.2026</span></td><td data-label="Доклад / роль">Доклад: Metafiction and Urban Absurdity: Translation Strategies in Matei Vișniec’s Novel “Panic Syndrome in the City of Lights”; co-moderarea Secției „Republica Moldova” (5 și 13–14 noiembrie 2026)</td></tr>
+          <tr><td class="col-num">8.</td><td class="col-student" data-label="Преподаватель">БРАЖУК Владимир<span class="coord-title">доктор, конференциар унив.</span></td><td data-label="Конференция">VI Международный научный Костомаровский форум<span class="coord-title">Institutul de Stat al Limbii Ruse „A. S. Pușkin” (sub egida UNESCO)</span></td><td data-label="Место и даты"><span class="scope-tag scope-abroad">За рубежом</span> Москва, Россия (онлайн)<span class="coord-title">18–20.11.2026</span></td><td data-label="Доклад / роль">Онлайн-участие la dezbateri și activități de forum (certificat)</td></tr>
+          <tr><td class="col-num">9.</td><td class="col-student" data-label="Преподаватель">БРАЖУК Владимир<span class="coord-title">доктор, конференциар унив.</span></td><td data-label="Конференция">Conferința științifică internațională „Probleme de filologie: aspecte teoretice și practice”, ediția a XIII-a<span class="coord-title">USARB, Catedra de filologie engleză și germană</span></td><td data-label="Место и даты"><span class="scope-tag scope-rm">РМ</span> Бельцы, РМ<span class="coord-title">03.12.2026</span></td><td data-label="Доклад / роль">Доклад: Discursul totalitar și parabola politică: strategiile traducerii în limba rusă a romanului „Dezordinea preventivă” de Matei Vișniec</td></tr>
+          <tr><td class="col-num">10.</td><td class="col-student" data-label="Преподаватель">ЧОЛАНУ Людмила<span class="coord-title">ассистент унив.</span></td><td data-label="Конференция">IV Всеукраїнська науково-практична конференція з міжнародною участю «Теорія та практика аналізу художнього тексту»<span class="coord-title">Південноукраїнський національний педагогічний університет ім. К. Д. Ушинського</span></td><td data-label="Место и даты"><span class="scope-tag scope-abroad">За рубежом</span> Одесса, Украина (онлайн)<span class="coord-title">20–21.04.2026</span></td><td data-label="Доклад / роль">Секционный доклад: Людина в умовах тоталітаризму у творчості Івана Багряного</td></tr>
+          <tr><td class="col-num">11.</td><td class="col-student" data-label="Преподаватель">ЧОЛАНУ Людмила<span class="coord-title">ассистент унив.</span></td><td data-label="Конференция">ІІІ Міжнародна науково-практична конференція «Мова та література в мультикультурному дискурсі»<span class="coord-title">Луганський національний університет імені Тараса Шевченка</span></td><td data-label="Место и даты"><span class="scope-tag scope-abroad">За рубежом</span> Lubnî, Украина (онлайн)<span class="coord-title">30.04–01.05.2026</span></td><td data-label="Доклад / роль">Секционный доклад: Особливості вивчення української літератури в діаспорі</td></tr>
+          <tr><td class="col-num">12.</td><td class="col-student" data-label="Преподаватель">ЧОЛАНУ Людмила<span class="coord-title">ассистент унив.</span></td><td data-label="Конференция">Дев’яті міжнародні наукові читання пам’яті чл.-кор. НАН України Ю. О. Карпенка<span class="coord-title">Одеський національний університет імені І. І. Мечникова</span></td><td data-label="Место и даты"><span class="scope-tag scope-abroad">За рубежом</span> Одесса, Украина (онлайн)<span class="coord-title">24–25.09.2026</span></td><td data-label="Доклад / роль">Секционный доклад: Рідковживана лексика як поетичний прийом Василя Стуса</td></tr>
+          <tr><td class="col-num">13.</td><td class="col-student" data-label="Преподаватель">ЧОЛАНУ Людмила<span class="coord-title">ассистент унив.</span></td><td data-label="Конференция">Conferința Științifică Internațională „Tradiție și inovare în cercetarea științifică”, ediția a XV-a<span class="coord-title">Бельцкий государственный университет им. Алеку Руссо (USARB)</span></td><td data-label="Место и даты"><span class="scope-tag scope-rm">РМ</span> Бельцы, РМ<span class="coord-title">09–10.10.2026</span></td><td data-label="Доклад / роль">Секционный доклад: Літературний портрет як жанр української лірики 1920-х років</td></tr>
+          <tr><td class="col-num">14.</td><td class="col-student" data-label="Преподаватель">ЧОЛАНУ Людмила<span class="coord-title">ассистент унив.</span></td><td data-label="Конференция">Міжнародна науково-практична конференція «Виховання дітей в Європейському Союзі»<span class="coord-title">Хмельницька гуманітарно-педагогічна академія</span></td><td data-label="Место и даты"><span class="scope-tag scope-abroad">За рубежом</span> Hmelnîțkîi, Украина (онлайн)<span class="coord-title">14.10.2026</span></td><td data-label="Доклад / роль">Пленарный доклад: З досвіду збереження національної свідомості українців у полікультурному середовищі Республіки Молдова</td></tr>
+          <tr><td class="col-num">15.</td><td class="col-student" data-label="Преподаватель">ЧОЛАНУ Людмила<span class="coord-title">ассистент унив.</span></td><td data-label="Конференция">V Міжнародна науково-практична конференція «Нова українська школа: від теорії до практики»<span class="coord-title">КЗ «Інститут післядипломної педагогічної освіти Чернівецької області»</span></td><td data-label="Место и даты"><span class="scope-tag scope-abroad">За рубежом</span> Черновцы, Украина (онлайн)<span class="coord-title">05.11.2026</span></td><td data-label="Доклад / роль">Пленарный доклад: Становлення ромського народознавства у школах Республіки Молдова: вплив української народознавчої традиції</td></tr>
+          <tr><td class="col-num">16.</td><td class="col-student" data-label="Преподаватель">ЧОЛАНУ Людмила<span class="coord-title">ассистент унив.</span></td><td data-label="Конференция">ІІІ Міжнародний симпозіум «Мистецтво як культурно-освітній бренд: проблеми та пріоритети розвитку»<span class="coord-title">Чернівецький національний університет імені Юрія Федьковича</span></td><td data-label="Место и даты"><span class="scope-tag scope-abroad">За рубежом</span> Черновцы, Украина (онлайн)<span class="coord-title">17–19.11.2026</span></td><td data-label="Доклад / роль">Пленарный доклад: Сучасний український театр у культурному житті молдовського міста Бельці</td></tr>
+          <tr><td class="col-num">17.</td><td class="col-student" data-label="Преподаватель">ЧОЛАНУ Людмила<span class="coord-title">ассистент унив.</span></td><td data-label="Конференция">Workshop tematic «Українські студії поза кордонами» (Conferința Internațională a FLLS)<span class="coord-title">Бухарестский университет, Facultatea de Limbi și Literaturi Străine</span></td><td data-label="Место и даты"><span class="scope-tag scope-abroad">За рубежом</span> Бухарест, Румыния<span class="coord-title">19–21.11.2026</span></td><td data-label="Доклад / роль">Секционный доклад: Від родинного мовлення до літературної мови: з досвіду викладання української мови у БДУ ім. Алеку Руссо</td></tr>
+          <tr><td class="col-num">18.</td><td class="col-student" data-label="Преподаватель">ЧОЛАНУ Людмила<span class="coord-title">ассистент унив.</span></td><td data-label="Конференция">Conferința Științifică Internațională „Relații moldo-ucrainene: limbă, istorie și cultură”<span class="coord-title">USARB; MEC RM; Черновицкий национальный университет им. Ю. Федьковича</span></td><td data-label="Место и даты"><span class="scope-tag scope-rm">РМ</span> Бельцы, РМ<span class="coord-title">10.12.2026</span></td><td data-label="Доклад / роль">Секционный доклад: До історії становлення українознавчих студій у БДУ імені Алеку Руссо (1991–2014)</td></tr>
+          <tr><td class="col-num">19.</td><td class="col-student" data-label="Преподаватель">ДОЛГОВ Вячеслав<span class="coord-title">доктор, конференциар унив.</span></td><td data-label="Конференция">8th International Scientific and Practical Conference “Modern Perspectives on Global Scientific Solutions”<span class="coord-title">European Open Science Space</span></td><td data-label="Место и даты"><span class="scope-tag scope-abroad">За рубежом</span> Берген, Норвегия (онлайн)<span class="coord-title">18–20.05.2026</span></td><td data-label="Доклад / роль">Доклад: Міфологема «лабіринт» як одиниця оцінювального етапу засвоєння давньогрецької міфології у виші</td></tr>
+          <tr><td class="col-num">20.</td><td class="col-student" data-label="Преподаватель">ДОЛГОВ Вячеслав<span class="coord-title">доктор, конференциар унив.</span></td><td data-label="Конференция">International Scientific and Practical Conference “Science in the Era of Globalization”<span class="coord-title">European Open Science Space / naukainfo.com</span></td><td data-label="Место и даты"><span class="scope-tag scope-abroad">За рубежом</span> Цюрих, Швейцария (онлайн)<span class="coord-title">22–24.05.2026</span></td><td data-label="Доклад / роль">Доклад: Художня роль бінарної опозиції «гора / долина (місто)» в романі Н. Абгарян «З неба впало три яблука»</td></tr>
+          <tr><td class="col-num">21.</td><td class="col-student" data-label="Преподаватель">ДОЛГОВ Вячеслав<span class="coord-title">доктор, конференциар унив.</span></td><td data-label="Конференция">Conferința științifică internațională „Tradiție și inovare în cercetarea științifică”, ediția a XV-a<span class="coord-title">Бельцкий государственный университет им. Алеку Руссо (USARB)</span></td><td data-label="Место и даты"><span class="scope-tag scope-rm">РМ</span> Бельцы, РМ<span class="coord-title">09.10.2026</span></td><td data-label="Доклад / роль">Доклад: Мистика и реальность в романе Н. Абгарян «С неба упали три яблока»</td></tr>
+          <tr><td class="col-num">22.</td><td class="col-student" data-label="Преподаватель">ДОЛГОВ Вячеслав<span class="coord-title">доктор, конференциар унив.</span></td><td data-label="Конференция">Conferința științifico-practică internațională „Spațiul științifico-educațional”, ediția a VI-a<span class="coord-title">Комратский государственный университет</span></td><td data-label="Место и даты"><span class="scope-tag scope-rm">РМ</span> Комрат, РМ<span class="coord-title">06.11.2026</span></td><td data-label="Доклад / роль">Доклад: Традиции магического реализма в романе Н. Абгарян «С неба упали три яблока»</td></tr>
+          <tr><td class="col-num">23.</td><td class="col-student" data-label="Преподаватель">ДОЛГОВ Вячеслав<span class="coord-title">доктор, конференциар унив.</span></td><td data-label="Конференция">Conferința științifică internațională „Probleme de filologie: aspecte teoretice și practice”, ediția a XIII-a<span class="coord-title">Бельцкий государственный университет им. Алеку Руссо (USARB)</span></td><td data-label="Место и даты"><span class="scope-tag scope-rm">РМ</span> Бельцы, РМ<span class="coord-title">03.12.2026</span></td><td data-label="Доклад / роль">Доклад: Аллюзии и реминисценции в рассказе Т. Н. Толстой «Соня»</td></tr>
+          <tr><td class="col-num">24.</td><td class="col-student" data-label="Преподаватель">ГОРЛЕНКО Фёдор<span class="coord-title">доктор, лектор унив.</span></td><td data-label="Конференция">Conferința științifică internațională „Tradiție și inovare în cercetarea științifică”, ediția a XV-a<span class="coord-title">Бельцкий государственный университет им. Алеку Руссо (USARB)</span></td><td data-label="Место и даты"><span class="scope-tag scope-rm">РМ</span> Бельцы, РМ<span class="coord-title">09–10.10.2026</span></td><td data-label="Доклад / роль">Доклад: Дидактический потенциал учебника в формировании культуроведческой компетенции</td></tr>
+          <tr><td class="col-num">25.</td><td class="col-student" data-label="Преподаватель">ИГНАТЕНКО Диана<span class="coord-title">доктор, лектор унив.</span></td><td data-label="Конференция">Міжнародний круглий стіл «Безпека та європейська інтеграція Чорноморського регіону: Україна – Молдова»<span class="coord-title">Інститут світової політики; Ukrainian Center of Peacebuilding</span></td><td data-label="Место и даты"><span class="scope-tag scope-abroad">За рубежом</span> Киев, Украина (онлайн)<span class="coord-title">16.04.2026</span></td><td data-label="Доклад / роль">Пленарный доклад: Перспективи розвитку двостороннього співробітництва у сфері освіти і науки</td></tr>
+          <tr><td class="col-num">26.</td><td class="col-student" data-label="Преподаватель">ИГНАТЕНКО Диана<span class="coord-title">доктор, лектор унив.</span></td><td data-label="Конференция">IV Всеукраїнська науково-практична конференція з міжнародною участю «Теорія та практика аналізу художнього тексту»<span class="coord-title">Південноукраїнський національний педагогічний університет ім. К. Д. Ушинського</span></td><td data-label="Место и даты"><span class="scope-tag scope-abroad">За рубежом</span> Одесса, Украина (онлайн)<span class="coord-title">20–21.04.2026</span></td><td data-label="Доклад / роль">Пленарный доклад: Українська мова в поліетнічному суспільстві Республіки Молдова: від народного мовлення до художнього тексту</td></tr>
+          <tr><td class="col-num">27.</td><td class="col-student" data-label="Преподаватель">ИГНАТЕНКО Диана<span class="coord-title">доктор, лектор унив.</span></td><td data-label="Конференция">XIV Всеукраїнська науково-практична конференція «Подільська регіональна лексикологія: стан та перспективи»<span class="coord-title">Вінницький державний педагогічний університет ім. М. Коцюбинського</span></td><td data-label="Место и даты"><span class="scope-tag scope-abroad">За рубежом</span> Винница, Украина (онлайн)<span class="coord-title">24.04.2026</span></td><td data-label="Доклад / роль">Пленарный доклад: Таємниці літери «щ» у фольклорних текстах півночі Республіки Молдова</td></tr>
+          <tr><td class="col-num">28.</td><td class="col-student" data-label="Преподаватель">ИГНАТЕНКО Диана<span class="coord-title">доктор, лектор унив.</span></td><td data-label="Конференция">ІІІ Міжнародна науково-практична конференція «Мова та література в мультикультурному дискурсі»<span class="coord-title">Луганський національний університет імені Тараса Шевченка</span></td><td data-label="Место и даты"><span class="scope-tag scope-abroad">За рубежом</span> Lubnî, Украина (онлайн)<span class="coord-title">30.04–01.05.2026</span></td><td data-label="Доклад / роль">Пленарный доклад: Переклад як спосіб міжетнічної комунікації: сучасний досвід українців у Республіці Молдова</td></tr>
+          <tr><td class="col-num">29.</td><td class="col-student" data-label="Преподаватель">ИГНАТЕНКО Диана<span class="coord-title">доктор, лектор унив.</span></td><td data-label="Конференция">Дев’яті міжнародні наукові читання пам’яті чл.-кор. НАН України Ю. О. Карпенка<span class="coord-title">Одеський національний університет імені І. І. Мечникова</span></td><td data-label="Место и даты"><span class="scope-tag scope-abroad">За рубежом</span> Одесса, Украина (онлайн)<span class="coord-title">24–25.09.2026</span></td><td data-label="Доклад / роль">Секционный доклад: Потенціал власних імен у створенні образів-персонажів у повісті-казці В. Нестайка</td></tr>
+          <tr><td class="col-num">30.</td><td class="col-student" data-label="Преподаватель">ИГНАТЕНКО Диана<span class="coord-title">доктор, лектор унив.</span></td><td data-label="Конференция">Conferința Științifică Internațională „Tradiție și inovare în cercetarea științifică”, ediția a XV-a<span class="coord-title">Бельцкий государственный университет им. Алеку Руссо (USARB)</span></td><td data-label="Место и даты"><span class="scope-tag scope-rm">РМ</span> Бельцы, РМ<span class="coord-title">09–10.10.2026</span></td><td data-label="Доклад / роль">Секционный доклад: Вечорничні парованки як унікальний жанр фольклору українців півночі Молдови</td></tr>
+          <tr><td class="col-num">31.</td><td class="col-student" data-label="Преподаватель">ИГНАТЕНКО Диана<span class="coord-title">доктор, лектор унив.</span></td><td data-label="Конференция">Міжнародна науково-практична конференція «Виховання дітей в Європейському Союзі»<span class="coord-title">Хмельницька гуманітарно-педагогічна академія</span></td><td data-label="Место и даты"><span class="scope-tag scope-abroad">За рубежом</span> Hmelnîțkîi, Украина (онлайн)<span class="coord-title">14.10.2026</span></td><td data-label="Доклад / роль">Пленарный доклад: З досвіду збереження національної свідомості українців у полікультурному середовищі Республіки Молдова</td></tr>
+          <tr><td class="col-num">32.</td><td class="col-student" data-label="Преподаватель">ИГНАТЕНКО Диана<span class="coord-title">доктор, лектор унив.</span></td><td data-label="Конференция">V Міжнародна науково-практична конференція «Нова українська школа: від теорії до практики»<span class="coord-title">КЗ «Інститут післядипломної педагогічної освіти Чернівецької області»</span></td><td data-label="Место и даты"><span class="scope-tag scope-abroad">За рубежом</span> Черновцы, Украина (онлайн)<span class="coord-title">05.11.2026</span></td><td data-label="Доклад / роль">Пленарный доклад: Становлення ромського народознавства у школах Республіки Молдова: вплив української народознавчої традиції</td></tr>
+          <tr><td class="col-num">33.</td><td class="col-student" data-label="Преподаватель">ИГНАТЕНКО Диана<span class="coord-title">доктор, лектор унив.</span></td><td data-label="Конференция">ІІІ Міжнародний симпозіум «Мистецтво як культурно-освітній бренд: проблеми та пріоритети розвитку»<span class="coord-title">Чернівецький національний університет імені Юрія Федьковича</span></td><td data-label="Место и даты"><span class="scope-tag scope-abroad">За рубежом</span> Черновцы, Украина (онлайн)<span class="coord-title">17–19.11.2026</span></td><td data-label="Доклад / роль">Пленарный доклад: Сучасний український театр у культурному житті молдовського міста Бельці</td></tr>
+          <tr><td class="col-num">34.</td><td class="col-student" data-label="Преподаватель">ИГНАТЕНКО Диана<span class="coord-title">доктор, лектор унив.</span></td><td data-label="Конференция">Workshop tematic «Українські студії поза кордонами» (Conferința Internațională a FLLS)<span class="coord-title">Бухарестский университет, Facultatea de Limbi și Literaturi Străine</span></td><td data-label="Место и даты"><span class="scope-tag scope-abroad">За рубежом</span> Бухарест, Румыния<span class="coord-title">19–21.11.2026</span></td><td data-label="Доклад / роль">Секционный доклад: Територія українського слова: Центр української мови як простір збереження культури та ідентичності</td></tr>
+          <tr><td class="col-num">35.</td><td class="col-student" data-label="Преподаватель">ИГНАТЕНКО Диана<span class="coord-title">доктор, лектор унив.</span></td><td data-label="Конференция">Conferința Științifică Internațională „Relații moldo-ucrainene: limbă, istorie și cultură”<span class="coord-title">USARB; MEC RM; Черновицкий национальный университет им. Ю. Федьковича</span></td><td data-label="Место и даты"><span class="scope-tag scope-rm">РМ</span> Бельцы, РМ<span class="coord-title">10.12.2026</span></td><td data-label="Доклад / роль">Секционный доклад: Українсько-молдовський освітній діалог: здобутки та перспективи розвитку вищої освіти українців Молдови</td></tr>
+          <tr><td class="col-num">36.</td><td class="col-student" data-label="Преподаватель">ПАРАХОНЬКО Людмила<span class="coord-title">доктор, лектор унив.</span></td><td data-label="Конференция">International Conference „Romanian as a Foreign Language: Linguistic and Intercultural Perspectives”, Edition I<span class="coord-title">Международный университет «Danubius» (Галац)</span></td><td data-label="Место и даты"><span class="scope-tag scope-abroad">За рубежом</span> Галац, Румыния (онлайн)<span class="coord-title">26.01.2026*</span></td><td data-label="Доклад / роль">Онлайн-доклад: Cultural Relations between Fidelity and Adaptation: Linguistic and Intercultural Perspectives in Translations of Works by N. V. Gogol</td></tr>
+          <tr><td class="col-num">37.</td><td class="col-student" data-label="Преподаватель">ПАРАХОНЬКО Людмила<span class="coord-title">доктор, лектор унив.</span></td><td data-label="Конференция">7th International Scientific and Practical Conference “International Experience in Scientific Research”<span class="coord-title">Sci-conf.com.ua / BoScience Publisher</span></td><td data-label="Место и даты"><span class="scope-tag scope-abroad">За рубежом</span> Chicago, США (онлайн)<span class="coord-title">19–21.02.2026</span></td><td data-label="Доклад / роль">Онлайн-доклад: Parenthetical Constructions in “The Master and Margarita”: A Linguopoetic and Cognitive Analysis</td></tr>
+          <tr><td class="col-num">38.</td><td class="col-student" data-label="Преподаватель">ПАРАХОНЬКО Людмила<span class="coord-title">доктор, лектор унив.</span></td><td data-label="Конференция">8th International Scientific and Practical Conference “Modern Science: Trends, Challenges, Solutions”<span class="coord-title">Sci-conf.com.ua / Cognum Publishing House</span></td><td data-label="Место и даты"><span class="scope-tag scope-abroad">За рубежом</span> Liverpool, Regatul Unit (онлайн)<span class="coord-title">12–14.03.2026</span></td><td data-label="Доклад / роль">Онлайн-доклад: Rendering Russian Cultural Realia in the English Translation of N. V. Gogol’s “Dead Souls”</td></tr>
+          <tr><td class="col-num">39.</td><td class="col-student" data-label="Преподаватель">ПАРАХОНЬКО Людмила<span class="coord-title">доктор, лектор унив.</span></td><td data-label="Конференция">VIII Международная научно-практическая конференция «Актуальные проблемы русского языка и методики его преподавания»<span class="coord-title">ОГУ им. И. С. Тургенева</span></td><td data-label="Место и даты"><span class="scope-tag scope-abroad">За рубежом</span> Oriol, Россия (онлайн)<span class="coord-title">20.03.2026</span></td><td data-label="Доклад / роль">Онлайн-доклад: Категории добра и зла в художественном дискурсе (на материале романа М. А. Булгакова «Мастер и Маргарита»)</td></tr>
+          <tr><td class="col-num">40.</td><td class="col-student" data-label="Преподаватель">ПАРАХОНЬКО Людмила<span class="coord-title">доктор, лектор унив.</span></td><td data-label="Конференция">10th International Scientific and Practical Conference “International Experience in Scientific Research”<span class="coord-title">Sci-conf.com.ua / BoScience Publisher</span></td><td data-label="Место и даты"><span class="scope-tag scope-abroad">За рубежом</span> Chicago, США (онлайн)<span class="coord-title">14–16.05.2026</span></td><td data-label="Доклад / роль">Онлайн-доклад: Prospects for the Study of the Gender Aspect in the Artistic Translation of Charlotte Brontë’s Novel “Jane Eyre”</td></tr>
+          <tr><td class="col-num">41.</td><td class="col-student" data-label="Преподаватель">ПАРАХОНЬКО Людмила<span class="coord-title">доктор, лектор унив.</span></td><td data-label="Конференция">Simpozionul Internațional „Româna ca limbă străină. Limbă și cultură: entități în continuă rearmonizare”, ediția a III-a<span class="coord-title">Universitatea „Makedonía”</span></td><td data-label="Место и даты"><span class="scope-tag scope-abroad">За рубежом</span> Salonic, Греция (онлайн)<span class="coord-title">29–30.05.2026</span></td><td data-label="Доклад / роль">Онлайн-доклад: The Translation of the Concept of “Evil” in “The Master and Margarita” by Mikhail Bulgakov</td></tr>
+          <tr><td class="col-num">42.</td><td class="col-student" data-label="Преподаватель">ПАРАХОНЬКО Людмила<span class="coord-title">доктор, лектор унив.</span></td><td data-label="Конференция">1st International Scientific and Practical Conference “Modern Science: Challenges and Prospects”<span class="coord-title">Sci-conf.com.ua / Cognum Publishing House</span></td><td data-label="Место и даты"><span class="scope-tag scope-abroad">За рубежом</span> Londra, Regatul Unit (онлайн)<span class="coord-title">28–30.08.2026</span></td><td data-label="Доклад / роль">Онлайн-доклад: The Semiotics of Parenthesis in K. G. Paustovsky’s Autobiographical Prose</td></tr>
+          <tr><td class="col-num">43.</td><td class="col-student" data-label="Преподаватель">ПАРАХОНЬКО Людмила<span class="coord-title">доктор, лектор унив.</span></td><td data-label="Конференция">13th International Scientific and Practical Conference “Innovations of Modern Science and Education”<span class="coord-title">Sci-conf.com.ua / Perfect Publishing</span></td><td data-label="Место и даты"><span class="scope-tag scope-abroad">За рубежом</span> Ванкувер, Канада (онлайн)<span class="coord-title">10–12.09.2026</span></td><td data-label="Доклад / роль">Онлайн-доклад: Conceptualization of Embodiment in Russian Phraseology: A Cognitive-Discursive Perspective</td></tr>
+          <tr><td class="col-num">44.</td><td class="col-student" data-label="Преподаватель">ПАРАХОНЬКО Людмила<span class="coord-title">доктор, лектор унив. (с А. Парахонько)</span></td><td data-label="Конференция">Conferința științifică internațională „Universitas Europaea: spre o societate a cunoașterii”<span class="coord-title">ULIM</span></td><td data-label="Место и даты"><span class="scope-tag scope-rm">РМ</span> Кишинёв, РМ<span class="coord-title">15–16.10.2026</span></td><td data-label="Доклад / роль">Доклад: Structura conceptului de shell-boundness în „Despre dragoste” de Anton Cehov</td></tr>
+          <tr><td class="col-num">45.</td><td class="col-student" data-label="Преподаватель">ПАРАХОНЬКО Людмила<span class="coord-title">доктор, лектор унив. (с А. Парахонько)</span></td><td data-label="Конференция">International Conference ICCR 2026 „New Trends and Methods in Education”<span class="coord-title">Университет «Dunărea de Jos» (Галац)</span></td><td data-label="Место и даты"><span class="scope-tag scope-rm">РМ</span> Кишинёв, РМ<span class="coord-title">12–14.11.2026</span></td><td data-label="Доклад / роль">Доклад: Specifics of Comprehending Implicit Conditional Relations in the School Russian Language Curriculum</td></tr>
+          <tr><td class="col-num">46.</td><td class="col-student" data-label="Преподаватель">СИРОТА Елена<span class="coord-title">доктор, конференциар унив.</span></td><td data-label="Конференция">2nd International Scientific Online Colloquium on Translation and Interpreting Studies<span class="coord-title">Бельцкий государственный университет им. Алеку Руссо (USARB)</span></td><td data-label="Место и даты"><span class="scope-tag scope-rm">РМ</span> Бельцы, РМ (онлайн)<span class="coord-title">24.01.2026</span></td><td data-label="Доклад / роль">Доклад: Сопоставительный анализ вербализации концепта «обман» в русской и английской картинах мира</td></tr>
+          <tr><td class="col-num">47.</td><td class="col-student" data-label="Преподаватель">СИРОТА Елена<span class="coord-title">доктор, конференциар унив.</span></td><td data-label="Конференция">A LIV-a Conferință Internațională de Filologie Științifică „L. A. Verbițkaia”<span class="coord-title">Universitatea de Stat din Sankt-Petersburg</span></td><td data-label="Место и даты"><span class="scope-tag scope-abroad">За рубежом</span> Санкт-Петербург, Россия (онлайн)<span class="coord-title">24–30.03.2026</span></td><td data-label="Доклад / роль">Доклад: Дифференциация этико-акцентологических концептов «ложь» и «обман» в рамках когнитивного подхода</td></tr>
+          <tr><td class="col-num">48.</td><td class="col-student" data-label="Преподаватель">СИРОТА Елена<span class="coord-title">доктор, конференциар унив.</span></td><td data-label="Конференция">Congresul Internațional „Cercetare – Inovare – Antreprenoriat Inovativ”, ediția a IV-a<span class="coord-title">UPSC „Ion Creangă” din Chișinău</span></td><td data-label="Место и даты"><span class="scope-tag scope-rm">РМ</span> Кишинёв, РМ<span class="coord-title">20–21.06.2026</span></td><td data-label="Доклад / роль">Доклад: Инновационные образовательные технологии как отражение специфики компетентностной модели вузовского образования</td></tr>
+          <tr><td class="col-num">49.</td><td class="col-student" data-label="Преподаватель">СИРОТА Елена<span class="coord-title">доктор, конференциар унив.</span></td><td data-label="Конференция">Al III-lea Forum Internațional de Lingvistică și Cultură (RUDN)<span class="coord-title">Institutul Limbii Ruse, RUDN „Patrice Lumumba”</span></td><td data-label="Место и даты"><span class="scope-tag scope-abroad">За рубежом</span> Москва, Россия (онлайн)<span class="coord-title">01–03.10.2026</span></td><td data-label="Доклад / роль">Доклад: Сопоставительный анализ особенностей лингвокультурных концептов «скупость» и «жадность»</td></tr>
+          <tr><td class="col-num">50.</td><td class="col-student" data-label="Преподаватель">СИРОТА Елена<span class="coord-title">доктор, конференциар унив.</span></td><td data-label="Конференция">Conferința științifică internațională „Tradiție și inovare în cercetarea științifică”, ediția a XV-a<span class="coord-title">Бельцкий государственный университет им. Алеку Руссо (USARB)</span></td><td data-label="Место и даты"><span class="scope-tag scope-rm">РМ</span> Бельцы, РМ<span class="coord-title">09–10.10.2026</span></td><td data-label="Доклад / роль">Доклад: Художественный концепт: дискуссионные проблемы, специфика содержания, объективация</td></tr>
+          <tr><td class="col-num">51.</td><td class="col-student" data-label="Преподаватель">СИРОТА Елена<span class="coord-title">доктор, конференциар унив.</span></td><td data-label="Конференция">A XIV-a Conferință Științifică Internațională „Coduri naționale în limbă și literatură”<span class="coord-title">Universitatea de Stat „N. I. Lobacevski” din Nijni Novgorod</span></td><td data-label="Место и даты"><span class="scope-tag scope-abroad">За рубежом</span> Nijni Novgorod, Россия (онлайн)<span class="coord-title">22–24.10.2026</span></td><td data-label="Доклад / роль">Доклад: Вербализация эмотивных концептов в языковой картине мира русского этноса на основе концепта «счастье»</td></tr>
+          <tr><td class="col-num">52.</td><td class="col-student" data-label="Преподаватель">СИРОТА Елена<span class="coord-title">доктор, конференциар унив.</span></td><td data-label="Конференция">A VI-a Conferință Științifico-Practică Internațională „Spațiul științifico-educațional”<span class="coord-title">Комратский государственный университет</span></td><td data-label="Место и даты"><span class="scope-tag scope-rm">РМ</span> Комрат, РМ<span class="coord-title">06.11.2026</span></td><td data-label="Доклад / роль">Доклад: Концепт «вина» в языковой картине мира русского этноса: лингвокогнитивный и дидактический аспекты</td></tr>
+          <tr><td class="col-num">53.</td><td class="col-student" data-label="Преподаватель">СУЗАНСКАЯ Татьяна<span class="coord-title">доктор, конференциар унив.</span></td><td data-label="Конференция">Conferința științifică internațională „Tradiție și inovare în cercetarea științifică”, ediția a XV-a<span class="coord-title">Бельцкий государственный университет им. Алеку Руссо (USARB)</span></td><td data-label="Место и даты"><span class="scope-tag scope-rm">РМ</span> Бельцы, РМ<span class="coord-title">09–10.10.2026</span></td><td data-label="Доклад / роль">Доклад: Формирование исследовательских компетенций у студентов-филологов в процессе изучения дидактики литературы</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- SECTION V: STUDENT RESEARCH -->
+  <section class="sec" id="studenti">
+    <h2>V. Научно-исследовательская деятельность студентов</h2>
+    <p class="group-sub">Участие студентов в международных конференциях (8 позиций / 12 докладов) и 9 студенческих публикаций 2026 года (5 за рубежом, 4 в РМ).</p>
+
+    <h3 style="font-size:22px; margin: 0 0 14px;">Участие студентов в международных научных конференциях</h3>
+    <div class="table-wrap" style="margin-bottom: 36px;">
+      <table>
+        <thead>
+          <tr>
+            <th>№</th>
+            <th>Студент и научный руководитель</th>
+            <th>Конференция и организатор</th>
+            <th>Место и даты</th>
+            <th>Результат</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td class="col-num">1.</td><td class="col-student" data-label="Студент">СЛОБОДЯНИК Дарья<span class="coord-title">Науч. рук.: СИРОТА Елена, д-р, конф. унив.</span></td><td data-label="Конференция">Международная научно-практическая конференция «Слово о слове: исследования молодых учёных-филологов»<span class="coord-title">Астраханский государственный университет им. В. Н. Татищева</span></td><td class="col-date" data-label="Место и даты">Астрахань, Россия (онлайн)<span class="coord-title">09.04.2026</span></td><td data-label="Результат">Научный доклад</td></tr>
+          <tr><td class="col-num">2.</td><td class="col-student" data-label="Студент">ПЕРЕВОЗКИНА Анастасия<span class="coord-title">Науч. рук.: СИРОТА Елена, д-р, конф. унив.</span></td><td data-label="Конференция">Международная научно-практическая конференция «Слово о слове: исследования молодых учёных-филологов»<span class="coord-title">Астраханский государственный университет им. В. Н. Татищева</span></td><td class="col-date" data-label="Место и даты">Астрахань, Россия (онлайн)<span class="coord-title">09.04.2026</span></td><td data-label="Результат">Научный доклад</td></tr>
+          <tr><td class="col-num">3.</td><td class="col-student" data-label="Студент">МУСУРИВСКАЯ Людмила<span class="coord-title">Науч. рук.: ИГНАТЕНКО Диана, д-р, лект. унив.</span></td><td data-label="Конференция">XIV Всеукраїнська науково-практична конференція «Подільська регіональна лексикологія»<span class="coord-title">Винницкий государственный педагогический университет</span></td><td class="col-date" data-label="Место и даты">Винница, Украина (онлайн)<span class="coord-title">24.04.2026</span></td><td data-label="Результат">Доклад и опубликованная статья</td></tr>
+          <tr><td class="col-num">4.</td><td class="col-student" data-label="Студент">ГАЛУЩАК Иван; МУСУРИВСКАЯ Людмила<span class="coord-title">Науч. рук.: ИГНАТЕНКО Диана, д-р, лект. унив.</span></td><td data-label="Конференция">Международная научно-практическая конференция «Ad orbem per linguas / До світу через мови»<span class="coord-title">Киевский национальный лингвистический университет (КНЛУ)</span></td><td class="col-date" data-label="Место и даты">Киев, Украина (онлайн)<span class="coord-title">14–15.05.2026</span></td><td data-label="Результат">2 доклада и 2 опубликованные статьи</td></tr>
+          <tr><td class="col-num">5.</td><td class="col-student" data-label="Студент">ФЕДИШИНА Валентина; ПАНЧЕНКО Анна<span class="coord-title">Науч. рук.: ЧОЛАНУ Людмила, ассист. унив.</span></td><td data-label="Конференция">Международная научно-практическая конференция «Ad orbem per linguas / До світу через мови»<span class="coord-title">Киевский национальный лингвистический университет (КНЛУ)</span></td><td class="col-date" data-label="Место и даты">Киев, Украина (онлайн)<span class="coord-title">14–15.05.2026</span></td><td data-label="Результат">2 доклада и 2 опубликованные статьи</td></tr>
+          <tr><td class="col-num">6.</td><td class="col-student" data-label="Студент">ВИСЛЯНСКАЯ Екатерина<span class="coord-title">Науч. рук.: ДОЛГОВ Вячеслав, д-р, конф. унив.</span></td><td data-label="Конференция">Международная студенческая научная конференция «Interuniversitaria», XXII выпуск<span class="coord-title">Бельцкий государственный университет им. Алеку Руссо (USARB)</span></td><td class="col-date" data-label="Место и даты">Бельцы, РМ<span class="coord-title">15.05.2026</span></td><td data-label="Результат">Доклад: «Художественный текст в системе формирования вдумчивого читателя в гимназическом концентре»</td></tr>
+          <tr><td class="col-num">7.</td><td class="col-student" data-label="Студент">МУСУРИВСКАЯ Людмила; ГАЛУЩАК Иван<span class="coord-title">Науч. рук.: ИГНАТЕНКО Диана, д-р, лект. унив.</span></td><td data-label="Конференция">Международная студенческая научная конференция «Interuniversitaria», XXII выпуск<span class="coord-title">Бельцкий государственный университет им. Алеку Руссо (USARB)</span></td><td class="col-date" data-label="Место и даты">Бельцы, РМ<span class="coord-title">15.05.2026</span></td><td data-label="Результат">2 доклада и 2 опубликованные статьи</td></tr>
+          <tr><td class="col-num">8.</td><td class="col-student" data-label="Студент">ФЕДИШИНА Валентина; ПАНЧЕНКО Анна<span class="coord-title">Науч. рук.: ЧОЛАНУ Людмила, ассист. унив.</span></td><td data-label="Конференция">Международная студенческая научная конференция «Interuniversitaria», XXII выпуск<span class="coord-title">Бельцкий государственный университет им. Алеку Руссо (USARB)</span></td><td class="col-date" data-label="Место и даты">Бельцы, РМ<span class="coord-title">15.05.2026</span></td><td data-label="Результат">2 доклада и 2 опубликованные статьи</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="pub-group">
+      <div class="pub-group-head">
+        <span class="pub-code">Студ.</span>
+        <h3>Студенческие публикации (2026)</h3>
+        <span class="pub-count">9</span>
+      </div>
+      <ol class="pub-list">
+          <li>FEDYSHYNA, Valentyna. Роль звертань у поезіях Тараса Шевченка періоду солдатчини. În: <em>Ad orbem per linguas. До світу через мови: матеріали Міжнародної науково-практичної конференції, 14–15 травня 2026 р.</em> Частина 2. Київ: Видавничий центр КНЛУ, 2026, pp. 728–729. (Conducător științific: Liudmila CIOLANU).</li>
+          <li>GALUȘCEAC, Ivan. Авторські неологізми у пейзажній ліриці Ліни Костенко. În: <em>Ad orbem per linguas. До світу через мови: матеріали Міжнародної науково-практичної конференції, 14–15 травня 2026 р.</em> Частина 2. Київ: Видавничий центр КНЛУ, 2026, pp. 100–102. (Conducător științific: Diana IGNATENCO).</li>
+          <li>MUSURIVSKA, Liudmyla. Дві стихії народного мовлення у житті і творчості Олени Пчілки. În: <em>Подільська регіональна лексикологія: стан та перспективи: матеріали XIV Всеукраїнської науково-практичної конференції (м. Вінниця, 24 квітня 2026 р.)</em>. Відп. ред. І. В. Гороф’янюк. Вінниця: ТОВ «ТВОРИ», 2026, pp. 111–121. ISBN 978-617-8845-18-6. (Conducător științific: Diana IGNATENCO).</li>
+          <li>MUSURIVSKA, Liudmyla. Лексика виховання у творчості Олени Пчілки. În: <em>Ad orbem per linguas. До світу через мови: матеріали Міжнародної науково-практичної конференції, 14–15 травня 2026 р.</em> Частина 2. Київ: Видавничий центр КНЛУ, 2026, pp. 454–456. (Conducător științific: Diana IGNATENCO).</li>
+          <li>PANCHENKO, Anna. Активізація рідковживаної лексики у ліриці Василя Стуса. În: <em>Ad orbem per linguas. До світу через мови: матеріали Міжнародної науково-практичної конференції, 14–15 травня 2026 р.</em> Частина 2. Київ: Видавничий центр КНЛУ, 2026, pp. 504–506. (Conducător științific: Liudmila CIOLANU).</li>
+          <li>ГАЛУЩАК, Іван. Функції природних образів у художній літературі у висвітленні сучасних літературознавців. În: <em>Interuniversitaria: Materialele Conferinței Științifice Internaționale a Studenților, ediția a XXII-a, 15 mai 2026</em>. Bălți: [S. n.], 2026 (CEU US), pp. 132–136. ISBN 978-9975-50-387-7. (Conducător științific: Diana IGNATENCO).</li>
+          <li>МУСУРІВСЬКА, Людмила. Основи українського виховання Олени Пчілки в родині Драгоманових. În: <em>Interuniversitaria: Materialele Conferinței Științifice Internaționale a Studenților, ediția a XXII-a, 15 mai 2026</em>. Bălți: [S. n.], 2026 (CEU US), pp. 128–132. ISBN 978-9975-50-387-7. (Conducător științific: Diana IGNATENCO).</li>
+          <li>ПАНЧЕНКО, Анна. Реалії ХХ століття у біографії Василя Стуса. În: <em>Interuniversitaria: Materialele Conferinței Științifice Internaționale a Studenților, ediția a XXII-a, 15 mai 2026</em>. Bălți: [S. n.], 2026 (CEU US), pp. 146–154. ISBN 978-9975-50-387-7. (Conducător științific: Liudmila CIOLANU).</li>
+          <li>ФЕДИШИНА, Валентина. Висвітлення періоду солдатчини Т. Шевченка у літературній критиці. În: <em>Interuniversitaria: Materialele Conferinței Științifice Internaționale a Studenților, ediția a XXII-a, 15 mai 2026</em>. Bălți: [S. n.], 2026 (CEU US), pp. 141–146. ISBN 978-9975-50-387-7. (Conducător științific: Liudmila CIOLANU).</li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- SECTION VI: STAFF, DOCTORATE, STAGII -->
+  <section class="sec" id="personal">
+    <h2>VI. Кадровый состав, докторантура и повышение квалификации</h2>
+    <p class="group-sub">Структура штатных преподавателей кафедры, руководство докторантурой, членство в редколлегиях и 9 стажировок и мобильностей 2026 года.</p>
+
+    <div class="summary-grid">
+      <div class="summary-block">
+        <h3>Штатный состав преподавателей (USARB)</h3>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th>Категория</th><th style="text-align:right">Число</th><th style="text-align:right">Доля</th></tr>
+            </thead>
+            <tbody>
+              <tr><td data-label="Категория">Доктора наук / конференциары унив.</td><td class="col-val" data-label="Число">4</td><td class="col-center" data-label="Доля">50%</td></tr>
+              <tr><td data-label="Категория">Доктора наук / лекторы унив.</td><td class="col-val" data-label="Число">3</td><td class="col-center" data-label="Доля">37,5%</td></tr>
+              <tr><td data-label="Категория">Ассистенты унив.</td><td class="col-val" data-label="Число">1</td><td class="col-center" data-label="Доля">12,5%</td></tr>
+              <tr class="row-total"><td data-label="Категория">Всего штатных преподавателей</td><td class="col-val" data-label="Число">8</td><td class="col-center" data-label="Доля">100%</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="summary-block">
+        <h3>Возрастная структура персонала</h3>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th>Возрастная группа</th><th style="text-align:right">Число</th><th style="text-align:right">Доля</th></tr>
+            </thead>
+            <tbody>
+              <tr><td data-label="Возраст">31–45 лет</td><td class="col-val" data-label="Число">1</td><td class="col-center" data-label="Доля">12,5%</td></tr>
+              <tr><td data-label="Возраст">46–60 лет</td><td class="col-val" data-label="Число">3</td><td class="col-center" data-label="Доля">37,5%</td></tr>
+              <tr><td data-label="Возраст">60 лет и старше</td><td class="col-val" data-label="Число">4</td><td class="col-center" data-label="Доля">50%</td></tr>
+              <tr class="row-total"><td data-label="Возраст">Всего штатных преподавателей</td><td class="col-val" data-label="Число">8</td><td class="col-center" data-label="Доля">100%</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+
+    <h3 style="font-size:22px; margin: 16px 0 14px;">Научное руководство докторантурой и действующие докторанты (2026)</h3>
+    <div class="table-wrap" style="margin-bottom: 36px;">
+      <table>
+        <thead>
+          <tr>
+            <th>Научный руководитель</th>
+            <th>Специальность (право руководства)</th>
+            <th>Докторант</th>
+            <th>Год рожд. / обучение</th>
+            <th>Форма / учреждение</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="col-student" data-label="Руководитель">СУЗАНСКАЯ Татьяна<span class="coord-title">доктор пед. наук, конференциар унив. (2013; 2019)</span></td>
+            <td data-label="Специальность">532.02; 622.02. Всемирная и сравнительная литература</td>
+            <td class="col-student" data-label="Докторант">БЕЛИБОВА Ирина</td>
+            <td class="col-date" data-label="Годы">1994 / 2023–2027</td>
+            <td data-label="Форма">заочная, РМ, USARB</td>
+          </tr>
+          <tr>
+            <td class="col-student" data-label="Руководитель">СИРОТА Елена<span class="coord-title">доктор филол. наук, конференциар унив. (2011; 2019)</span></td>
+            <td data-label="Специальность">621.01. Общее языкознание (русский язык)</td>
+            <td class="col-student" data-label="Докторант">ЛЮ Цзин (LIU Jing)</td>
+            <td class="col-date" data-label="Годы">2002 / 2026</td>
+            <td data-label="Форма">очная, РМ, USARB</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3 style="font-size:22px; margin: 16px 0 14px;">Членство в редакционных коллегиях зарубежных научных журналов</h3>
+    <div class="table-wrap" style="margin-bottom: 36px;">
+      <table>
+        <thead>
+          <tr>
+            <th>Преподаватель</th>
+            <th>Научный журнал</th>
+            <th>ISSN / статус</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="col-student" data-label="Преподаватель">СИРОТА Елена<span class="coord-title">доктор, конференциар унив.</span></td>
+            <td data-label="Журнал"><a href="https://mhs-journal.ru/" target="_blank" rel="noopener">Modern Humanities Success / Успехи гуманитарных наук</a></td>
+            <td class="col-date" data-label="ISSN">ISSN 2618-7175 · Член редколлегии</td>
+          </tr>
+          <tr>
+            <td class="col-student" data-label="Преподаватель">СИРОТА Елена<span class="coord-title">доктор, конференциар унив.</span></td>
+            <td data-label="Журнал"><a href="https://su-journal.ru/" target="_blank" rel="noopener">Modern Scientist / Современный ученый</a></td>
+            <td class="col-date" data-label="ISSN">ISSN 2541-8459 · Член редколлегии</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3 style="font-size:22px; margin: 16px 0 14px;">Стажировки, научные мобильности и повышение квалификации (9)</h3>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>№</th>
+            <th>Преподаватель</th>
+            <th>Принимающая организация / специальность</th>
+            <th>Программа / цель визита</th>
+            <th>Период</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td class="col-num">1.</td><td class="col-student" data-label="Преподаватель">БРАЖУК Владимир<span class="coord-title">доктор, конференциар унив.</span></td><td data-label="Принимающая организация">РМ, Бельцы, USARB (CFPC)<span class="coord-title">622.02. Всемирная и сравнительная литература</span></td><td data-label="Программа / цель">Курс повышения квалификации «Искусственный интеллект в образовании и исследованиях» (16 часов, 2 кредита; сертификат № 2435)</td><td class="col-date" data-label="Период">22.06–29.06.2026</td></tr>
+          <tr><td class="col-num">2.</td><td class="col-student" data-label="Преподаватель">БРАЖУК Владимир<span class="coord-title">доктор, конференциар унив.</span></td><td data-label="Принимающая организация">РМ, Кишинёв, USM (ERASMUS+ MEDIA, ID 101082889)<span class="coord-title">622.02. Всемирная и сравнительная литература</span></td><td data-label="Программа / цель">Обучающий курс «Защита интеллектуальной собственности в цифровом образовании» (10 часов)</td><td class="col-date" data-label="Период">08.07–17.07.2026</td></tr>
+          <tr><td class="col-num">3.</td><td class="col-student" data-label="Преподаватель">БРАЖУК Владимир<span class="coord-title">доктор, конференциар унив.</span></td><td data-label="Принимающая организация">Румыния, Тыргу-Муреш, UMFST им. Дж. Э. Паладе<span class="coord-title">622.02. Всемирная и сравнительная литература</span></td><td data-label="Программа / цель">Научная мобильность I — EUROTRAD (19 дней; архивно-библиографическое исследование, обработано более 80 источников)</td><td class="col-date" data-label="Период">13.07–31.07.2026</td></tr>
+          <tr><td class="col-num">4.</td><td class="col-student" data-label="Преподаватель">БРАЖУК Владимир<span class="coord-title">доктор, конференциар унив.</span></td><td data-label="Принимающая организация">Румыния, Тыргу-Муреш, UMFST им. Дж. Э. Паладе<span class="coord-title">622.02. Всемирная и сравнительная литература</span></td><td data-label="Программа / цель">Научная мобильность II — EUROTRAD (7 дней; работа в библиотеке BCU, воркшоп, рецензирование статей)</td><td class="col-date" data-label="Период">12.10–18.10.2026</td></tr>
+          <tr><td class="col-num">5.</td><td class="col-student" data-label="Преподаватель">ДОЛГОВ Вячеслав<span class="coord-title">доктор, конференциар унив.</span></td><td data-label="Принимающая организация">Центр «Мир.ру» / Фонд «Русский мир» / «Златоуст» (онлайн)<span class="coord-title">621.04. Лексикология и лексикография; переводоведение</span></td><td data-label="Программа / цель">Курс повышения квалификации «Modern Methods of Russian as a Foreign Language in the Digital Age» (40 часов)</td><td class="col-date" data-label="Период">19.06–23.06.2026</td></tr>
+          <tr><td class="col-num">6.</td><td class="col-student" data-label="Преподаватель">ДОЛГОВ Вячеслав<span class="coord-title">доктор, конференциар унив.</span></td><td data-label="Принимающая организация">РМ, проект ERASMUS+ MEDIA (софинансируется ЕС)<span class="coord-title">621.04. Лексикология и лексикография; переводоведение</span></td><td data-label="Программа / цель">Обучающий курс «Защита интеллектуальной собственности в цифровом образовании» (6 часов)*</td><td class="col-date" data-label="Период">08.06–17.06.2026*</td></tr>
+          <tr><td class="col-num">7.</td><td class="col-student" data-label="Преподаватель">ДОЛГОВ Вячеслав<span class="coord-title">доктор, конференциар унив.</span></td><td data-label="Принимающая организация">РМ, Î.S. Vibe Academy, ROBOCLUB S.R.L., A.O. ADCP<span class="coord-title">621.04. Лексикология и лексикография; переводоведение</span></td><td data-label="Программа / цель">Образовательный марафон «Образовательные платформы» (90 часов, 3 кредита ECTS)</td><td class="col-date" data-label="Период">26.11.2026</td></tr>
+          <tr><td class="col-num">8.</td><td class="col-student" data-label="Преподаватель">СИРОТА Елена<span class="coord-title">доктор, конференциар унив.</span></td><td data-label="Принимающая организация">Россия, Москва, МГЛУ (онлайн)<span class="coord-title">621.01. Общее языкознание (русский язык)</span></td><td data-label="Программа / цель">Повышение квалификации «Перевод как средство межкультурного взаимопонимания» (10 кредитов, 72 часа)</td><td class="col-date" data-label="Период">23.06–05.07.2026</td></tr>
+          <tr><td class="col-num">9.</td><td class="col-student" data-label="Преподаватель">СИРОТА Елена<span class="coord-title">доктор, конференциар унив.</span></td><td data-label="Принимающая организация">Россия, Санкт-Петербург, СПбГУ (онлайн)<span class="coord-title">621.01. Общее языкознание (русский язык)</span></td><td data-label="Программа / цель">Повышение квалификации «Дни РКИ: пространство профессионального развития в условиях современных вызовов» (16 часов)</td><td class="col-date" data-label="Период">21.09–24.09.2026</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- SECTION VII: COOPERATION -->
+  <section class="sec" id="cooperare">
+    <h2>VII. Национальное и международное сотрудничество</h2>
+    <p class="group-sub">Ключевые результаты, достигнутые в институциональном партнёрстве, и предложения на следующий год.</p>
+    <ul class="coop-list">
+      <li><strong>Стратегическое партнёрство с UMFST им. Джордже Эмиля Паладе (Тыргу-Муреш, Румыния):</strong> 2 научные мобильности (26 дней, д-р, конф. унив. Владимир Бражук), соорганизация Международной конференции EUROTRAD (8–9 октября 2026 г.), формирование библиографического корпуса из более чем 100 источников, 4 глубинных интервью с писателями и переводчиками, а также рецензирование 7 статей для сборника конференции.</li>
+      <li><strong>Нови-Садский университет, философский факультет (Сербия):</strong> участие в международной конференции (5 ноября 2026 г.), публикация тезисов и сомодерация секции «Республика Молдова» (5 ноября и 13–14 ноября 2026 г.).</li>
+      <li><strong>Партнёрство с университетами Украины и Румынии (Черновцы, Бухарест, Киев, Винница) и MEC RM:</strong> соорганизация Международной конференции «Молдавско-украинские связи: язык, история и культура» (10 декабря 2026 г.), 3 республиканских конкурсов, 16 докладов преподавателей и 5 студенческих публикаций за рубежом.</li>
+      <li><strong>Междисциплинарное национальное сотрудничество (USM — IMCS, ULIM, UPSC, USC, USARB LLCT):</strong> совместные исследования в области компьютерной лингвистики (1 статья SCOPUS Springer SIST, vol. 481; 1 статья в журнале ACROSS), реализация проектов EUROTRAD и 050101, а также открытое размещение публикаций в RIORA USARB, OJS USARB и Zenodo.</li>
+    </ul>
+    <p class="prose-note"><strong>Предложения:</strong> финансовая поддержка оплаты публикационных сборов в журналах, индексируемых в Web of Science и SCOPUS, а также очного участия преподавателей в международных научных конференциях и программах академической мобильности.</p>
+  </section>
+
+  <!-- NOTE BAND -->
+  <aside class="note-band" id="nota">
+    <h3>Примечание</h3>
+    <p>При сверке индивидуальных отчётов членов кафедры с первичными документами и требованиями шаблона USARB 2026 выявлены следующие моменты, требующие краткого подтверждения на заседании кафедры перед передачей отчёта в научный отдел:</p>
+    <ul>
+      <li><strong>Л. Парахонько — дата конференции в университете «Danubius» и публикация № 9:</strong> в индивидуальном отчёте Л. Парахонько конференция <em>International Conference „Romanian as a Foreign Language: Linguistic and Intercultural Perspectives”, Edition I</em> датирована <strong>26.01.2026</strong>, тогда как в материалах проекта EUROTRAD (В. Бражук) эта же конференция указана за <strong>16.01.2026</strong> — необходимо уточнить точную дату (помечена звёздочкой * в таблице IV). Также при редактуре восстановлено полное название и авторство статьи № 9 (Ванкувер, Канада: <em>Conceptualization of Embodiment in Russian Phraseology: A Cognitive-Discursive Perspective</em>) по данным таблицы конференций; публикация в серии <em>Springer SIST, vol. 481</em> (SCOPUS) размещена в рубрике 2.1.</li>
+      <li><strong>В. Долгов — даты и количество часов курса ERASMUS+ MEDIA:</strong> для курса <em>„Protecția proprietății intelectuale în educația digitală”</em> в отчёте В. Долгова указан период <strong>08.06–17.06.2026</strong> и объём <strong>6 часов</strong> (помечено звёздочкой * в таблице VI), тогда как по сертификату USM (проект ERASMUS+ MEDIA, ID 101082889) этот курс проходил <strong>08.07–17.07.2026</strong> в объёме <strong>10 часов</strong> — требуется сверка по сертификату В. Долгова.</li>
+    </ul>
+  </aside>
+
+  <footer>
+    <span>Кафедра славистики · USARB · Научный отчёт 2026</span>
+    <span>slavistica@usarb.md · ул. Пушкина, 38, корп. III, ауд. 373</span>
+  </footer>
+</main>
+
+<div id="bottom"></div>
+<nav class="nav-arrows" aria-label="Навигация по странице">
+  <a id="nav-up" class="nav-arrow is-hidden" href="#top" title="Наверх" aria-label="Наверх">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><polygon points="12,6.5 4,14.5 4,17.2 12,9.2 20,17.2 20,14.5"/></svg>
+  </a>
+  <a id="nav-down" class="nav-arrow" href="#bottom" title="Вниз" aria-label="Вниз">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><polygon points="12,17.5 4,9.5 4,6.8 12,14.8 20,6.8 20,9.5"/></svg>
+  </a>
+</nav>
+
+<script>
+(function() {
+  const up = document.getElementById('nav-up');
+  const down = document.getElementById('nav-down');
+  function update() {
+    const y = window.scrollY;
+    const max = document.documentElement.scrollHeight - window.innerHeight;
+    up.classList.toggle('is-hidden', y < 220);
+    down.classList.toggle('is-hidden', max - y < 220);
+  }
+  window.addEventListener('scroll', update, { passive: true });
+  window.addEventListener('resize', update);
+  update();
+})();
+</script>
+</body>
+</html>
