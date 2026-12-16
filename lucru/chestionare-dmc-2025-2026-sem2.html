@@ -1,0 +1,1175 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Оценка качества преподавания (DMC) · II семестр 2025–2026 · Кафедра славистики USARB</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Google+Sans+Code:wght@400;500&family=Inter:wght@400;500;600;700&family=Lora:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --paper: #FAFAFA;
+    --band: #F0F0EF;
+    --ink: #191A1A;
+    --ink2: #2E3030;
+    --mute: #5E6362;
+    --hair: #E3E4E3;
+    --rule: #C5C7C6;
+    --accent: #7A1F33;
+    --accent-text: #7A1F33;
+    --link: #166935;
+    --link-hover: #0E4723;
+    --bar-always: #166935;
+    --bar-often: #79AD8B;
+    --bar-rare: #B8BCBA;
+    --bar-never: #7A1F33;
+    --pad-x: clamp(24px, 8vw, 112px);
+  }
+
+  * {
+    box-sizing: border-box;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    margin: 0;
+    padding: 56px var(--pad-x) 88px;
+    background: var(--paper);
+    color: var(--ink2);
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    font-size: 16px;
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .wrap {
+    max-width: 1440px;
+    margin: 0 auto;
+  }
+
+  a {
+    color: var(--link);
+    text-decoration: none;
+    transition: color 0.15s ease;
+  }
+
+  a:hover {
+    color: var(--link-hover);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+
+  /* Header */
+  .doc-top {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 12px 24px;
+    padding-bottom: 16px;
+    border-bottom: 1px solid var(--hair);
+    margin-bottom: 32px;
+    font-size: 13px;
+    color: var(--mute);
+  }
+
+  .doc-inst {
+    font-family: 'Google Sans Code', monospace;
+    font-size: 12px;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: var(--mute);
+  }
+
+  .doc-tag {
+    font-family: 'Google Sans Code', monospace;
+    font-size: 12px;
+    letter-spacing: 0.04em;
+    color: var(--accent-text);
+    font-weight: 500;
+  }
+
+  header.hero {
+    padding-bottom: 32px;
+    border-bottom: 2px solid var(--ink);
+  }
+
+  .kicker {
+    font-family: 'Google Sans Code', monospace;
+    font-size: 12.5px;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--accent-text);
+    margin: 0 0 12px;
+  }
+
+  h1 {
+    font-family: 'Lora', Georgia, serif;
+    font-weight: 600;
+    font-size: clamp(28px, 3.2vw, 42px);
+    line-height: 1.2;
+    color: var(--ink);
+    margin: 0 0 14px;
+    max-width: 28ch;
+  }
+
+  .subtitle {
+    font-size: 16px;
+    color: var(--mute);
+    margin: 0;
+    max-width: 74ch;
+  }
+
+  /* Quick Nav */
+  .toc-nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 24px;
+    padding: 18px 0;
+    border-bottom: 1px solid var(--hair);
+    font-size: 14px;
+    font-weight: 500;
+  }
+
+  /* KPI Strip */
+  .kpi-strip {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    margin-top: 32px;
+  }
+
+  .kpi-card {
+    background: var(--band);
+    border-top: 2px solid var(--rule);
+    padding: 22px 22px 20px;
+  }
+
+  .kpi-num {
+    font-family: 'Lora', Georgia, serif;
+    font-size: clamp(28px, 2.6vw, 38px);
+    font-weight: 600;
+    line-height: 1.1;
+    color: var(--accent-text);
+    margin-bottom: 8px;
+  }
+
+  .kpi-label {
+    font-size: 13.5px;
+    line-height: 1.45;
+    color: var(--ink2);
+  }
+
+  .kpi-sub {
+    display: block;
+    margin-top: 4px;
+    font-size: 12.5px;
+    color: var(--mute);
+  }
+
+  /* Confidentiality Note */
+  .note-band {
+    margin-top: 28px;
+    padding: 18px 24px;
+    background: var(--band);
+    border-left: 3px solid var(--accent);
+    font-size: 14.5px;
+    line-height: 1.6;
+    color: var(--ink2);
+  }
+
+  .note-band strong {
+    color: var(--ink);
+  }
+
+  /* Sections */
+  section {
+    margin-top: 68px;
+  }
+
+  .sec-head {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 12px 24px;
+    padding-bottom: 14px;
+    border-bottom: 1px solid var(--rule);
+    margin-bottom: 28px;
+  }
+
+  .sec-num {
+    font-family: 'Google Sans Code', monospace;
+    font-size: 12px;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--accent-text);
+    display: block;
+    margin-bottom: 4px;
+  }
+
+  h2 {
+    font-family: 'Lora', Georgia, serif;
+    font-weight: 600;
+    font-size: clamp(22px, 2.2vw, 28px);
+    line-height: 1.25;
+    color: var(--ink);
+    margin: 0;
+  }
+
+  h3 {
+    font-family: 'Lora', Georgia, serif;
+    font-weight: 600;
+    font-size: 19px;
+    line-height: 1.3;
+    color: var(--ink);
+    margin: 0 0 10px;
+  }
+
+  .sec-lead {
+    margin: 0 0 24px;
+    max-width: 78ch;
+    color: var(--ink2);
+  }
+
+  /* Legend */
+  .legend {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px 22px;
+    font-size: 13px;
+    color: var(--mute);
+    margin-bottom: 20px;
+  }
+
+  .legend-item {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .swatch {
+    width: 12px;
+    height: 12px;
+    display: inline-block;
+    flex-shrink: 0;
+  }
+
+  /* Stacked Horizontal Bar Chart */
+  .chart-list {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    margin-bottom: 36px;
+  }
+
+  .bar-row {
+    display: grid;
+    grid-template-columns: minmax(220px, 340px) 1fr 84px;
+    align-items: center;
+    gap: 16px;
+  }
+
+  .bar-row.is-total {
+    padding-top: 14px;
+    border-top: 1px solid var(--rule);
+  }
+
+  .bar-label {
+    font-size: 14.5px;
+    line-height: 1.35;
+    color: var(--ink);
+    font-weight: 500;
+  }
+
+  .bar-label small {
+    display: block;
+    font-size: 12.5px;
+    font-weight: 400;
+    color: var(--mute);
+    margin-top: 2px;
+  }
+
+  .bar-track {
+    height: 22px;
+    background: var(--hair);
+    display: flex;
+    overflow: hidden;
+    width: 100%;
+  }
+
+  .bar-seg {
+    height: 100%;
+    transition: opacity 0.15s ease;
+    position: relative;
+  }
+
+  .bar-seg.always { background: var(--bar-always); }
+  .bar-seg.often { background: var(--bar-often); }
+  .bar-seg.rare { background: var(--bar-rare); }
+  .bar-seg.never { background: var(--bar-never); }
+
+  .bar-val {
+    font-family: 'Google Sans Code', monospace;
+    font-size: 14px;
+    font-weight: 500;
+    color: var(--ink);
+    text-align: right;
+    white-space: nowrap;
+  }
+
+  .bar-row.is-total .bar-val {
+    color: var(--accent-text);
+    font-weight: 600;
+  }
+
+  /* Filter Tabs */
+  .filter-bar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 24px;
+  }
+
+  .filter-btn {
+    appearance: none;
+    background: transparent;
+    border: 1px solid var(--rule);
+    color: var(--ink2);
+    font-family: 'Inter', sans-serif;
+    font-size: 13.5px;
+    font-weight: 500;
+    padding: 8px 14px;
+    cursor: pointer;
+    transition: all 0.15s ease;
+  }
+
+  .filter-btn:hover {
+    border-color: var(--link);
+    color: var(--link);
+  }
+
+  .filter-btn.active {
+    background: var(--link);
+    border-color: var(--link);
+    color: #FFFFFF;
+  }
+
+  /* Criteria Cards / Bars */
+  .crit-grid {
+    display: flex;
+    flex-direction: column;
+    border-top: 1px solid var(--rule);
+  }
+
+  .crit-item {
+    display: grid;
+    grid-template-columns: 52px minmax(220px, 1.35fr) minmax(180px, 1fr) 150px;
+    align-items: center;
+    gap: 14px 18px;
+    padding: 15px 4px;
+    border-bottom: 1px solid var(--hair);
+  }
+
+  .crit-item.hidden {
+    display: none;
+  }
+
+  .crit-code {
+    font-family: 'Google Sans Code', monospace;
+    font-size: 13px;
+    font-weight: 500;
+    color: var(--accent-text);
+  }
+
+  .crit-name {
+    font-size: 14.5px;
+    line-height: 1.4;
+    color: var(--ink);
+  }
+
+  .crit-meta {
+    font-family: 'Google Sans Code', monospace;
+    font-size: 12.5px;
+    color: var(--mute);
+    text-align: right;
+    white-space: nowrap;
+  }
+
+  .crit-meta strong {
+    color: var(--ink);
+    font-size: 13.5px;
+    display: block;
+  }
+
+  .crit-item .bar-track {
+    height: 16px;
+  }
+
+  .badge-top {
+    display: inline-block;
+    font-family: 'Google Sans Code', monospace;
+    font-size: 11px;
+    color: var(--link);
+    margin-left: 6px;
+  }
+
+  .badge-focus {
+    display: inline-block;
+    font-family: 'Google Sans Code', monospace;
+    font-size: 11px;
+    color: var(--accent-text);
+    margin-left: 6px;
+  }
+
+  /* Data Table (brand-compliant responsive) */
+  table.brand-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14.5px;
+  }
+
+  table.brand-table thead th {
+    background: var(--band);
+    color: var(--ink);
+    font-weight: 600;
+    text-align: left;
+    padding: 14px 18px;
+    border-top: 1px solid var(--rule);
+    border-bottom: 1px solid var(--rule);
+  }
+
+  table.brand-table th.num,
+  table.brand-table td.num {
+    text-align: right;
+    font-variant-numeric: tabular-nums;
+    white-space: nowrap;
+  }
+
+  table.brand-table tbody td {
+    padding: 16px 18px;
+    border-bottom: 1px solid var(--hair);
+    vertical-align: top;
+    color: var(--ink2);
+  }
+
+  table.brand-table tbody tr.total-row td {
+    background: var(--band);
+    font-weight: 600;
+    color: var(--ink);
+    border-top: 1px solid var(--rule);
+    border-bottom: 1px solid var(--rule);
+  }
+
+  .td-label-mobile {
+    display: none;
+    font-size: 12px;
+    color: var(--mute);
+    font-weight: 500;
+    margin-right: 6px;
+  }
+
+  /* Insights 3-Column Grid */
+  .insights-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+  }
+
+  .insight-card {
+    background: var(--band);
+    border-top: 2px solid var(--ink);
+    padding: 24px;
+  }
+
+  .insight-card p {
+    margin: 0;
+    font-size: 14.5px;
+    line-height: 1.6;
+    color: var(--ink2);
+  }
+
+  .quote-inline {
+    display: block;
+    margin-top: 10px;
+    padding-left: 12px;
+    border-left: 2px solid var(--accent);
+    font-family: 'Lora', Georgia, serif;
+    font-style: italic;
+    color: var(--ink);
+  }
+
+  /* Resolution Box */
+  .resolution-box {
+    background: var(--band);
+    border-left: 3px solid var(--ink);
+    padding: 28px 32px;
+  }
+
+  .resolution-box ol {
+    margin: 0;
+    padding-left: 20px;
+  }
+
+  .resolution-box li {
+    margin-bottom: 12px;
+    font-size: 15.5px;
+    line-height: 1.6;
+    color: var(--ink2);
+  }
+
+  .resolution-box li:last-child {
+    margin-bottom: 0;
+  }
+
+  /* Footer */
+  footer {
+    margin-top: 72px;
+    padding-top: 22px;
+    border-top: 1px solid var(--rule);
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 10px 24px;
+    font-size: 13px;
+    color: var(--mute);
+  }
+
+  /* Floating Navigation Chevrons (USARB Slavistics Brand Style) */
+  .nav-chevrons {
+    position: fixed;
+    right: 20px;
+    bottom: 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    z-index: 100;
+  }
+
+  .nav-chev {
+    appearance: none;
+    background: transparent;
+    border: none;
+    padding: 6px;
+    cursor: pointer;
+    color: var(--ink);
+    opacity: 0.48;
+    transition: opacity 0.18s ease, color 0.18s ease, transform 0.18s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .nav-chev:hover {
+    opacity: 1;
+    color: var(--link-hover);
+  }
+
+  .nav-chev.is-hidden {
+    opacity: 0;
+    pointer-events: none;
+  }
+
+  /* Landscape tablets (861px–1120px) */
+  @media (max-width: 1120px) {
+    body {
+      padding: 48px 32px 80px;
+    }
+    .kpi-strip {
+      grid-template-columns: repeat(2, 1fr);
+    }
+    .insights-grid {
+      grid-template-columns: 1fr;
+    }
+    table.brand-table thead th,
+    table.brand-table tbody td {
+      padding: 14px 12px;
+    }
+  }
+
+  /* Phones & portrait tablets (<= 860px) */
+  @media (max-width: 860px) {
+    body {
+      padding: 36px 20px 72px;
+    }
+    .kpi-strip {
+      grid-template-columns: 1fr;
+      gap: 12px;
+    }
+    .bar-row {
+      grid-template-columns: 1fr;
+      gap: 6px;
+    }
+    .bar-val {
+      text-align: left;
+    }
+    .crit-item {
+      grid-template-columns: 44px 1fr;
+      gap: 8px 10px;
+    }
+    .crit-item .bar-track {
+      grid-column: 1 / -1;
+    }
+    .crit-meta {
+      grid-column: 1 / -1;
+      text-align: left;
+      display: flex;
+      gap: 12px;
+      align-items: baseline;
+    }
+    /* Convert table into stacked editorial cards */
+    table.brand-table thead {
+      display: none;
+    }
+    table.brand-table,
+    table.brand-table tbody,
+    table.brand-table tr,
+    table.brand-table td {
+      display: block;
+      width: 100%;
+    }
+    table.brand-table tbody tr {
+      padding: 14px 0;
+      border-bottom: 1px solid var(--rule);
+    }
+    table.brand-table tbody tr.total-row {
+      background: var(--band);
+      padding: 14px 14px;
+    }
+    table.brand-table tbody td {
+      padding: 4px 0;
+      border-bottom: none;
+      text-align: left !important;
+      white-space: normal !important;
+    }
+    table.brand-table tbody td:first-child {
+      font-weight: 600;
+      color: var(--ink);
+      margin-bottom: 6px;
+    }
+    table.brand-table tbody td.col-coord {
+      margin-top: 6px;
+      padding-top: 8px;
+      border-top: 1px dashed var(--hair);
+    }
+    .td-label-mobile {
+      display: inline;
+    }
+    .resolution-box {
+      padding: 20px 20px;
+    }
+  }
+
+  /* Print */
+  @media print {
+    body {
+      background: #FFFFFF;
+      padding: 0;
+      font-size: 11pt;
+    }
+    .nav-chevrons,
+    .filter-bar,
+    .toc-nav {
+      display: none !important;
+    }
+    .crit-item.hidden {
+      display: grid !important;
+    }
+    section {
+      margin-top: 28px;
+    }
+    .kpi-card,
+    .insight-card,
+    .resolution-box,
+    .note-band {
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div class="doc-top">
+    <span class="doc-inst">Universitatea de Stat „Alecu Russo” din Bălți · Кафедра славистики</span>
+    <span class="doc-tag">Протокол № 3 · 16 декабря 2026 г. · Вопрос 2</span>
+  </div>
+
+  <header class="hero">
+    <p class="kicker">Анкета Отдела менеджмента качества (DMC) USARB</p>
+    <h1>Результаты оценки студентами качества преподавания во II семестре 2025–2026 учебного года</h1>
+    <p class="subtitle">Обобщённые данные по кафедре славистики на основании официальных отчётов Отдела менеджмента качества (Departamentul de Management al Calității) от 15 декабря 2026 года.</p>
+  </header>
+
+  <nav class="toc-nav" aria-label="Разделы отчёта">
+    <a href="#blocks">1. Итоги по 5 блокам</a>
+    <a href="#criteria">2. Все 13 критериев</a>
+    <a href="#sample">3. Структура выборки и выводы</a>
+    <a href="#resolution">4. Проект решения</a>
+  </nav>
+
+  <div class="kpi-strip">
+    <div class="kpi-card">
+      <div class="kpi-num">102</div>
+      <div class="kpi-label">заполненных анкет<span class="kpi-sub">7 преподавателей · 22 курса · 1 326 оценок</span></div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-num">97,6%</div>
+      <div class="kpi-label">положительных оценок<span class="kpi-sub">1 294 из 1 326 («Всегда» + «Часто»)</span></div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-num">88,7%</div>
+      <div class="kpi-label">высшая оценка «Всегда»<span class="kpi-sub">1 176 ответов · 0% уклонений</span></div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-num">100% / 0</div>
+      <div class="kpi-label">I цикл / II цикл обучения<span class="kpi-sub">102 лиценциат · 0 магистратура</span></div>
+    </div>
+  </div>
+
+  <div class="note-band">
+    <strong>Принцип конфиденциальности:</strong> в соответствии с регламентом Отдела менеджмента качества индивидуальные отчёты являются конфиденциальными и направляются каждому преподавателю лично. На данной странице и на заседании кафедры славистики результаты представлены в обобщённом обезличенном виде.
+  </div>
+
+  <!-- SECTION 1: 5 BLOCKS -->
+  <section id="blocks">
+    <div class="sec-head">
+      <div>
+        <span class="sec-num">Раздел 01</span>
+        <h2>Сводные результаты по пяти блокам анкеты DMC</h2>
+      </div>
+    </div>
+
+    <p class="sec-lead">По всем пяти содержательным блокам анкеты доля положительных оценок превышает 96%, достигая максимума в организации учебной деятельности (98,7%), отношениях «преподаватель — студент» (98,5%) и прозрачности оценивания (98,5%).</p>
+
+    <div class="legend" aria-label="Условные обозначения шкалы оценок">
+      <span class="legend-item"><span class="swatch" style="background: var(--bar-always);"></span>Всегда (<em>Întotdeauna</em>)</span>
+      <span class="legend-item"><span class="swatch" style="background: var(--bar-often);"></span>Довольно часто (<em>Destul de des</em>)</span>
+      <span class="legend-item"><span class="swatch" style="background: var(--bar-rare);"></span>Довольно редко (<em>Destul de rar</em>)</span>
+      <span class="legend-item"><span class="swatch" style="background: var(--bar-never);"></span>Никогда (<em>Niciodată</em>)</span>
+    </div>
+
+    <div class="chart-list" role="img" aria-label="Диаграмма распределения оценок по пяти блокам анкеты">
+      <div class="bar-row">
+        <div class="bar-label">A. Качество содержания<small>2 критерия · 204 оценки</small></div>
+        <div class="bar-track" title="Всегда: 184 (90,2%), Часто: 12 (5,9%), Редко: 4 (2,0%), Никогда: 4 (2,0%)">
+          <div class="bar-seg always" style="width: 90.20%;"></div>
+          <div class="bar-seg often" style="width: 5.88%;"></div>
+          <div class="bar-seg rare" style="width: 1.96%;"></div>
+          <div class="bar-seg never" style="width: 1.96%;"></div>
+        </div>
+        <div class="bar-val">96,1%</div>
+      </div>
+
+      <div class="bar-row">
+        <div class="bar-label">B. Качество презентации<small>4 критерия · 408 оценок</small></div>
+        <div class="bar-track" title="Всегда: 358 (87,7%), Часто: 36 (8,8%), Редко: 8 (2,0%), Никогда: 6 (1,5%)">
+          <div class="bar-seg always" style="width: 87.75%;"></div>
+          <div class="bar-seg often" style="width: 8.82%;"></div>
+          <div class="bar-seg rare" style="width: 1.96%;"></div>
+          <div class="bar-seg never" style="width: 1.47%;"></div>
+        </div>
+        <div class="bar-val">96,6%</div>
+      </div>
+
+      <div class="bar-row">
+        <div class="bar-label">C. Организация деятельности<small>3 критерия · 306 оценок</small></div>
+        <div class="bar-track" title="Всегда: 273 (89,2%), Часто: 29 (9,5%), Редко: 1 (0,3%), Никогда: 3 (1,0%)">
+          <div class="bar-seg always" style="width: 89.22%;"></div>
+          <div class="bar-seg often" style="width: 9.48%;"></div>
+          <div class="bar-seg rare" style="width: 0.33%;"></div>
+          <div class="bar-seg never" style="width: 0.98%;"></div>
+        </div>
+        <div class="bar-val">98,7%</div>
+      </div>
+
+      <div class="bar-row">
+        <div class="bar-label">D. Отношения «преп. — студ.»<small>2 критерия · 204 оценки</small></div>
+        <div class="bar-track" title="Всегда: 182 (89,2%), Часто: 19 (9,3%), Редко: 1 (0,5%), Никогда: 2 (1,0%)">
+          <div class="bar-seg always" style="width: 89.22%;"></div>
+          <div class="bar-seg often" style="width: 9.31%;"></div>
+          <div class="bar-seg rare" style="width: 0.49%;"></div>
+          <div class="bar-seg never" style="width: 0.98%;"></div>
+        </div>
+        <div class="bar-val">98,5%</div>
+      </div>
+
+      <div class="bar-row">
+        <div class="bar-label">E. Оценивание / экзамен<small>2 критерия · 204 оценки</small></div>
+        <div class="bar-track" title="Всегда: 179 (87,7%), Часто: 22 (10,8%), Редко: 1 (0,5%), Никогда: 2 (1,0%)">
+          <div class="bar-seg always" style="width: 87.75%;"></div>
+          <div class="bar-seg often" style="width: 10.78%;"></div>
+          <div class="bar-seg rare" style="width: 0.49%;"></div>
+          <div class="bar-seg never" style="width: 0.98%;"></div>
+        </div>
+        <div class="bar-val">98,5%</div>
+      </div>
+
+      <div class="bar-row is-total">
+        <div class="bar-label">Итого по кафедре славистики<small>13 критериев · 1 326 оценок</small></div>
+        <div class="bar-track" title="Всегда: 1 176 (88,7%), Часто: 118 (8,9%), Редко: 15 (1,1%), Никогда: 17 (1,3%)">
+          <div class="bar-seg always" style="width: 88.69%;"></div>
+          <div class="bar-seg often" style="width: 8.90%;"></div>
+          <div class="bar-seg rare" style="width: 1.13%;"></div>
+          <div class="bar-seg never" style="width: 1.28%;"></div>
+        </div>
+        <div class="bar-val">97,6%</div>
+      </div>
+    </div>
+
+    <table class="brand-table">
+      <thead>
+        <tr>
+          <th>Блок критериев</th>
+          <th class="num">Оценок</th>
+          <th class="num">«Всегда»</th>
+          <th class="num">«Довольно часто»</th>
+          <th class="num">«Редко» / «Никогда»</th>
+          <th class="num">Позит., %</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>A. Качество содержания</td>
+          <td class="num"><span class="td-label-mobile">Оценок:</span>204</td>
+          <td class="num"><span class="td-label-mobile">«Всегда»:</span>184 (90,2%)</td>
+          <td class="num"><span class="td-label-mobile">«Часто»:</span>12 (5,9%)</td>
+          <td class="num"><span class="td-label-mobile">Редко / Ник.:</span>4 / 4</td>
+          <td class="num col-coord"><span class="td-label-mobile">Позитивных:</span><strong>96,1%</strong></td>
+        </tr>
+        <tr>
+          <td>B. Качество презентации</td>
+          <td class="num"><span class="td-label-mobile">Оценок:</span>408</td>
+          <td class="num"><span class="td-label-mobile">«Всегда»:</span>358 (87,7%)</td>
+          <td class="num"><span class="td-label-mobile">«Часто»:</span>36 (8,8%)</td>
+          <td class="num"><span class="td-label-mobile">Редко / Ник.:</span>8 / 6</td>
+          <td class="num col-coord"><span class="td-label-mobile">Позитивных:</span><strong>96,6%</strong></td>
+        </tr>
+        <tr>
+          <td>C. Организация учебной деятельности</td>
+          <td class="num"><span class="td-label-mobile">Оценок:</span>306</td>
+          <td class="num"><span class="td-label-mobile">«Всегда»:</span>273 (89,2%)</td>
+          <td class="num"><span class="td-label-mobile">«Часто»:</span>29 (9,5%)</td>
+          <td class="num"><span class="td-label-mobile">Редко / Ник.:</span>1 / 3</td>
+          <td class="num col-coord"><span class="td-label-mobile">Позитивных:</span><strong>98,7%</strong></td>
+        </tr>
+        <tr>
+          <td>D. Отношения «преподаватель — студент»</td>
+          <td class="num"><span class="td-label-mobile">Оценок:</span>204</td>
+          <td class="num"><span class="td-label-mobile">«Всегда»:</span>182 (89,2%)</td>
+          <td class="num"><span class="td-label-mobile">«Часто»:</span>19 (9,3%)</td>
+          <td class="num"><span class="td-label-mobile">Редко / Ник.:</span>1 / 2</td>
+          <td class="num col-coord"><span class="td-label-mobile">Позитивных:</span><strong>98,5%</strong></td>
+        </tr>
+        <tr>
+          <td>E. Оценивание / экзамен</td>
+          <td class="num"><span class="td-label-mobile">Оценок:</span>204</td>
+          <td class="num"><span class="td-label-mobile">«Всегда»:</span>179 (87,7%)</td>
+          <td class="num"><span class="td-label-mobile">«Часто»:</span>22 (10,8%)</td>
+          <td class="num"><span class="td-label-mobile">Редко / Ник.:</span>1 / 2</td>
+          <td class="num col-coord"><span class="td-label-mobile">Позитивных:</span><strong>98,5%</strong></td>
+        </tr>
+        <tr class="total-row">
+          <td>Итого по кафедре (13 критериев)</td>
+          <td class="num"><span class="td-label-mobile">Оценок:</span>1 326</td>
+          <td class="num"><span class="td-label-mobile">«Всегда»:</span>1 176 (88,7%)</td>
+          <td class="num"><span class="td-label-mobile">«Часто»:</span>118 (8,9%)</td>
+          <td class="num"><span class="td-label-mobile">Редко / Ник.:</span>15 / 17</td>
+          <td class="num col-coord"><span class="td-label-mobile">Позитивных:</span>97,6%</td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <!-- SECTION 2: ALL 13 CRITERIA -->
+  <section id="criteria">
+    <div class="sec-head">
+      <div>
+        <span class="sec-num">Раздел 02</span>
+        <h2>Детализация по всем 13 критериям оценки (N = 102)</h2>
+      </div>
+    </div>
+
+    <p class="sec-lead">Используйте фильтр по блокам для быстрого разбора отдельных параметров во время обсуждения. Меткой <strong>лидер</strong> отмечены критерии с результатом 99,0% положительных оценок; меткой <strong>фокус</strong> — показатели ниже среднего по кафедре (95,1%).</p>
+
+    <div class="filter-bar" role="tablist" aria-label="Фильтр критериев по блокам">
+      <button class="filter-btn active" data-block="all" type="button">Все 13 критериев</button>
+      <button class="filter-btn" data-block="A" type="button">A. Содержание</button>
+      <button class="filter-btn" data-block="B" type="button">B. Презентация</button>
+      <button class="filter-btn" data-block="C" type="button">C. Организация</button>
+      <button class="filter-btn" data-block="D" type="button">D. Отношения</button>
+      <button class="filter-btn" data-block="E" type="button">E. Оценивание</button>
+    </div>
+
+    <div class="crit-grid" id="critGrid">
+      <!-- A -->
+      <div class="crit-item" data-block="A">
+        <div class="crit-code">A.1</div>
+        <div class="crit-name">Курс / семинар выстроен логично, ясно и мотивирующе</div>
+        <div class="bar-track" title="Всегда: 93, Часто: 6, Редко: 1, Никогда: 2">
+          <div class="bar-seg always" style="width: 91.18%;"></div>
+          <div class="bar-seg often" style="width: 5.88%;"></div>
+          <div class="bar-seg rare" style="width: 0.98%;"></div>
+          <div class="bar-seg never" style="width: 1.96%;"></div>
+        </div>
+        <div class="crit-meta"><strong>97,1% позит.</strong>93 / 6 / 1 / 2</div>
+      </div>
+
+      <div class="crit-item" data-block="A">
+        <div class="crit-code">A.2</div>
+        <div class="crit-name">Курс содержит полезную информацию для будущей профессии <span class="badge-focus">[фокус]</span></div>
+        <div class="bar-track" title="Всегда: 91, Часто: 6, Редко: 3, Никогда: 2">
+          <div class="bar-seg always" style="width: 89.22%;"></div>
+          <div class="bar-seg often" style="width: 5.88%;"></div>
+          <div class="bar-seg rare" style="width: 2.94%;"></div>
+          <div class="bar-seg never" style="width: 1.96%;"></div>
+        </div>
+        <div class="crit-meta"><strong>95,1% позит.</strong>91 / 6 / 3 / 2</div>
+      </div>
+
+      <!-- B -->
+      <div class="crit-item" data-block="B">
+        <div class="crit-code">B.1</div>
+        <div class="crit-name">Объяснения преподавателя ясны и понятны</div>
+        <div class="bar-track" title="Всегда: 89, Часто: 11, Редко: 1, Никогда: 1">
+          <div class="bar-seg always" style="width: 87.25%;"></div>
+          <div class="bar-seg often" style="width: 10.78%;"></div>
+          <div class="bar-seg rare" style="width: 0.98%;"></div>
+          <div class="bar-seg never" style="width: 0.98%;"></div>
+        </div>
+        <div class="crit-meta"><strong>98,0% позит.</strong>89 / 11 / 1 / 1</div>
+      </div>
+
+      <div class="crit-item" data-block="B">
+        <div class="crit-code">B.2</div>
+        <div class="crit-name">Удовлетворённость методами и средствами преподавания <span class="badge-focus">[фокус]</span></div>
+        <div class="bar-track" title="Всегда: 89, Часто: 8, Редко: 4, Никогда: 1">
+          <div class="bar-seg always" style="width: 87.25%;"></div>
+          <div class="bar-seg often" style="width: 7.84%;"></div>
+          <div class="bar-seg rare" style="width: 3.92%;"></div>
+          <div class="bar-seg never" style="width: 0.98%;"></div>
+        </div>
+        <div class="crit-meta"><strong>95,1% позит.</strong>89 / 8 / 4 / 1</div>
+      </div>
+
+      <div class="crit-item" data-block="B">
+        <div class="crit-code">B.3</div>
+        <div class="crit-name">Желание изучать другую дисциплину у этого преподавателя <span class="badge-focus">[фокус]</span></div>
+        <div class="bar-track" title="Всегда: 87, Часто: 10, Редко: 2, Никогда: 3">
+          <div class="bar-seg always" style="width: 85.29%;"></div>
+          <div class="bar-seg often" style="width: 9.80%;"></div>
+          <div class="bar-seg rare" style="width: 1.96%;"></div>
+          <div class="bar-seg never" style="width: 2.94%;"></div>
+        </div>
+        <div class="crit-meta"><strong>95,1% позит.</strong>87 / 10 / 2 / 3</div>
+      </div>
+
+      <div class="crit-item" data-block="B">
+        <div class="crit-code">B.4</div>
+        <div class="crit-name">Стимулирование самостоятельного и критического мышления</div>
+        <div class="bar-track" title="Всегда: 93, Часто: 7, Редко: 1, Никогда: 1">
+          <div class="bar-seg always" style="width: 91.18%;"></div>
+          <div class="bar-seg often" style="width: 6.86%;"></div>
+          <div class="bar-seg rare" style="width: 0.98%;"></div>
+          <div class="bar-seg never" style="width: 0.98%;"></div>
+        </div>
+        <div class="crit-meta"><strong>98,0% позит.</strong>93 / 7 / 1 / 1</div>
+      </div>
+
+      <!-- C -->
+      <div class="crit-item" data-block="C">
+        <div class="crit-code">C.1</div>
+        <div class="crit-name">Обеспечение учебными материалами (конспекты, PPT, аудио, видео) <span class="badge-top">[лидер]</span></div>
+        <div class="bar-track" title="Всегда: 94, Часто: 7, Редко: 0, Никогда: 1">
+          <div class="bar-seg always" style="width: 92.16%;"></div>
+          <div class="bar-seg often" style="width: 6.86%;"></div>
+          <div class="bar-seg never" style="width: 0.98%;"></div>
+        </div>
+        <div class="crit-meta"><strong>99,0% позит.</strong>94 / 7 / 0 / 1</div>
+      </div>
+
+      <div class="crit-item" data-block="C">
+        <div class="crit-code">C.2</div>
+        <div class="crit-name">Создание атмосферы уважения и доверия на занятиях <span class="badge-top">[лидер]</span></div>
+        <div class="bar-track" title="Всегда: 91, Часто: 10, Редко: 0, Никогда: 1">
+          <div class="bar-seg always" style="width: 89.22%;"></div>
+          <div class="bar-seg often" style="width: 9.80%;"></div>
+          <div class="bar-seg never" style="width: 0.98%;"></div>
+        </div>
+        <div class="crit-meta"><strong>99,0% позит.</strong>91 / 10 / 0 / 1</div>
+      </div>
+
+      <div class="crit-item" data-block="C">
+        <div class="crit-code">C.3</div>
+        <div class="crit-name">Разумный объём заданий для самостоятельной работы</div>
+        <div class="bar-track" title="Всегда: 88, Часто: 12, Редко: 1, Никогда: 1">
+          <div class="bar-seg always" style="width: 86.27%;"></div>
+          <div class="bar-seg often" style="width: 11.76%;"></div>
+          <div class="bar-seg rare" style="width: 0.98%;"></div>
+          <div class="bar-seg never" style="width: 0.98%;"></div>
+        </div>
+        <div class="crit-meta"><strong>98,0% позит.</strong>88 / 12 / 1 / 1</div>
+      </div>
+
+      <!-- D -->
+      <div class="crit-item" data-block="D">
+        <div class="crit-code">D.1</div>
+        <div class="crit-name">Поощрение участия студентов, открытость к вопросам и выступлениям</div>
+        <div class="bar-track" title="Всегда: 92, Часто: 8, Редко: 1, Никогда: 1">
+          <div class="bar-seg always" style="width: 90.20%;"></div>
+          <div class="bar-seg often" style="width: 7.84%;"></div>
+          <div class="bar-seg rare" style="width: 0.98%;"></div>
+          <div class="bar-seg never" style="width: 0.98%;"></div>
+        </div>
+        <div class="crit-meta"><strong>98,0% позит.</strong>92 / 8 / 1 / 1</div>
+      </div>
+
+      <div class="crit-item" data-block="D">
+        <div class="crit-code">D.2</div>
+        <div class="crit-name">Уважительное отношение к студентам <span class="badge-top">[лидер]</span></div>
+        <div class="bar-track" title="Всегда: 90, Часто: 11, Редко: 0, Никогда: 1">
+          <div class="bar-seg always" style="width: 88.24%;"></div>
+          <div class="bar-seg often" style="width: 10.78%;"></div>
+          <div class="bar-seg never" style="width: 0.98%;"></div>
+        </div>
+        <div class="crit-meta"><strong>99,0% позит.</strong>90 / 11 / 0 / 1</div>
+      </div>
+
+      <!-- E -->
+      <div class="crit-item" data-block="E">
+        <div class="crit-code">E.1</div>
+        <div class="crit-name">Критерии и формы оценивания обозначены с начала курса <span class="badge-top">[лидер]</span></div>
+        <div class="bar-track" title="Всегда: 91, Часто: 10, Редко: 0, Никогда: 1">
+          <div class="bar-seg always" style="width: 89.22%;"></div>
+          <div class="bar-seg often" style="width: 9.80%;"></div>
+          <div class="bar-seg never" style="width: 0.98%;"></div>
+        </div>
+        <div class="crit-meta"><strong>99,0% позит.</strong>91 / 10 / 0 / 1</div>
+      </div>
+
+      <div class="crit-item" data-block="E">
+        <div class="crit-code">E.2</div>
+        <div class="crit-name">Объективность оценивания знаний студентов</div>
+        <div class="bar-track" title="Всегда: 88, Часто: 12, Редко: 1, Никогда: 1">
+          <div class="bar-seg always" style="width: 86.27%;"></div>
+          <div class="bar-seg often" style="width: 11.76%;"></div>
+          <div class="bar-seg rare" style="width: 0.98%;"></div>
+          <div class="bar-seg never" style="width: 0.98%;"></div>
+        </div>
+        <div class="crit-meta"><strong>98,0% позит.</strong>88 / 12 / 1 / 1</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 3: SAMPLE & KEY OBSERVATIONS -->
+  <section id="sample">
+    <div class="sec-head">
+      <div>
+        <span class="sec-num">Раздел 03</span>
+        <h2>Обобщённый профиль выборки и ключевые наблюдения</h2>
+      </div>
+    </div>
+
+    <div class="insights-grid">
+      <div class="insight-card">
+        <h3>Ровный высокий уровень (92,3% – 100%)</h3>
+        <p>Четверо из семи преподавателей получили <strong>100% положительных оценок</strong> без единого критического отзыва (причём в двух отчётах зафиксирован абсолютный максимум — 100% «Всегда» по всем 13 критериям). По наиболее массовому массиву (30 анкет на двух факультетах) получено 97,4% положительных оценок при нуле отметок «Никогда». Единичные оценки «Никогда» в двух оставшихся отчётах (94,9% и 92,3%) носят характер статистического выброса.</p>
+      </div>
+
+      <div class="insight-card">
+        <h3>Охват циклов и факультетов</h3>
+        <p>Все 102 анкеты поступили исключительно от студентов <strong>I цикла (лиценциат)</strong>: 89 анкет с факультета словесности и 13 анкет с факультета педагогических наук, психологии и искусств. От студентов <strong>II цикла (магистратура)</strong> в отчётах DMC за II семестр не зафиксировано ни одной анкеты — этот пробел частично закрывает внутренняя анкета кафедры (вопрос 3 повестки).</p>
+      </div>
+
+      <div class="insight-card">
+        <h3>Открытый вопрос и предложения</h3>
+        <p>Из 102 заполненных анкет только одна содержит письменный комментарий (критических замечаний нет). Низкая активность студентов в текстовом поле снижает диагностическую ценность опроса и требует разъяснительной работы со стороны кураторов.<span class="quote-inline">«Totul este destul de bine și nu necesită îmbunătățire»</span></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 4: RESOLUTION -->
+  <section id="resolution">
+    <div class="sec-head">
+      <div>
+        <span class="sec-num">Раздел 04</span>
+        <h2>Предложения в проект решения заседания (Протокол № 3)</h2>
+      </div>
+    </div>
+
+    <div class="resolution-box">
+      <ol>
+        <li>Принять к сведению обобщённый отчёт по итогам анкетирования Отдела менеджмента качества (DMC) за II семестр 2025–2026 учебного года и признать уровень удовлетворённости студентов качеством преподавания на кафедре славистики высоким (<strong>97,6%</strong> положительных оценок).</li>
+        <li>Рекомендовать преподавателям при обновлении куррикулумов и планов семинарских занятий на 2026–2027 учебный год усилить прикладную направленность курсов и разнообразие интерактивных методов обучения (критерии A.2 и B.2).</li>
+        <li>Кураторам академических групп и преподавателям, ведущим занятия на II цикле (магистратура), провести разъяснительную работу со студентами о важности участия в общеуниверситетском анкетировании DMC и заполнения поля письменных предложений.</li>
+        <li>Учесть выводы анкетирования DMC совместно с результатами внутренней анкеты кафедры (вопрос 3) при утверждении перечня мер по улучшению качества учебного процесса (вопрос 5 повестки дня).</li>
+      </ol>
+    </div>
+  </section>
+
+  <footer>
+    <span>Кафедра славистики · БГУ им. Алеку Руссо (USARB), Бэлць</span>
+    <span>Источник: индивидуальные отчёты DMC USARB от 15.12.2026 (обобщённые данные)</span>
+  </footer>
+
+</div>
+
+<!-- Floating Navigation Chevrons -->
+<div class="nav-chevrons" aria-label="Навигация по странице">
+  <button class="nav-chev is-hidden" id="btnTop" type="button" title="Наверх" aria-label="Прокрутить наверх">
+    <svg width="24" height="16" viewBox="0 0 24 16" fill="currentColor" aria-hidden="true">
+      <polygon points="12,1 23,13 20.5,15.2 12,6 3.5,15.2 1,13"/>
+    </svg>
+  </button>
+  <button class="nav-chev" id="btnBottom" type="button" title="Вниз" aria-label="Прокрутить вниз">
+    <svg width="24" height="16" viewBox="0 0 24 16" fill="currentColor" aria-hidden="true">
+      <polygon points="12,15 1,3 3.5,0.8 12,10 20.5,0.8 23,3"/>
+    </svg>
+  </button>
+</div>
+
+<script>
+  // Block filter for 13 criteria
+  const filterBtns = document.querySelectorAll('.filter-btn');
+  const critItems = document.querySelectorAll('#critGrid .crit-item');
+
+  filterBtns.forEach(btn => {
+    btn.addEventListener('click', () => {
+      filterBtns.forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      const blk = btn.dataset.block;
+      critItems.forEach(item => {
+        if (blk === 'all' || item.dataset.block === blk) {
+          item.classList.remove('hidden');
+        } else {
+          item.classList.add('hidden');
+        }
+      });
+    });
+  });
+
+  // Floating navigation chevrons
+  const btnTop = document.getElementById('btnTop');
+  const btnBottom = document.getElementById('btnBottom');
+
+  function updateChevrons() {
+    const y = window.scrollY;
+    const h = window.innerHeight;
+    const docH = document.documentElement.scrollHeight;
+    btnTop.classList.toggle('is-hidden', y <= 180);
+    btnBottom.classList.toggle('is-hidden', y + h >= docH - 120);
+  }
+
+  btnTop.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+  btnBottom.addEventListener('click', () => window.scrollTo({ top: document.documentElement.scrollHeight, behavior: 'smooth' }));
+  window.addEventListener('scroll', updateChevrons, { passive: true });
+  window.addEventListener('resize', updateChevrons);
+  updateChevrons();
+</script>
+</body>
+</html>
